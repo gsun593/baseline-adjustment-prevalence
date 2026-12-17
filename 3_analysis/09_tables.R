@@ -53,7 +53,7 @@ write_rows(prevalence$row, "prevalence.tex")
 vr_of <- function(subset) pct(vr_summary$mean_VR[vr_summary$subset == subset])
 # Each sensitivity row names the input it changes and that input's new value.
 labels <- c(main = "Main estimate",
-            industry_spending_as_reported = "\\quad Industry spending: as reported",
+            industry_spending_as_reported = "\\quad Industry spending: classified Phase 3",
             pi2_low = "\\quad $\\pi_2$: lower bound of 95\\% CI",
             pi2_high = "\\quad $\\pi_2$: upper bound of 95\\% CI",
             vr_low = sprintf("\\quad $VR$: %s\\%% (study population)", vr_of("Phase 3 / 2-3 change-endpoint population")),
