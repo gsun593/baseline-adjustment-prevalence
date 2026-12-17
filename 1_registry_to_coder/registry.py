@@ -89,8 +89,6 @@ def change_primary_outcomes(st):
 # level outcomes that only mention a change in passing. An outcome passes if its unit says
 # 'change', or its title names a change-type measure, or (title not time-to-event / rate /
 # proportion) its title signals a change from baseline, or its description clearly states one.
-# Blind audit (data/regex_audit_labels.csv): of 150 random kept trials, 148 were labelled change;
-# of the 134 dropped trials (census), 117 were labelled not-change, 11 unclear, 6 change.
 
 # title signals a change from baseline
 TITLE_CHANGE = re.compile(

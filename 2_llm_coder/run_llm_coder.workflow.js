@@ -1,10 +1,10 @@
 export const meta = {
-  name: 'llm-second-coder-scaleup',
+  name: 'llm-second-coder',
   description: 'Blind LLM second coder: one agent per trial codes baseline adjustment from SAP/docs/publications',
   phases: [{ title: 'Code', detail: 'one blind agent per trial, writes data/llm_coder/out/<NCT>.json' }],
 }
 // args: { root: absolute path of analysis/prevalence/, ncts: the NCT numbers to code, in llm_order
-//         (data/llm_coder/sample.csv) }. The scale-up run passed llm_order 51-295.
+//         (data/llm_coder/sample.csv) }.
 const ROOT = args.root.replace(/\/?$/, '/')
 const BRIEF = ROOT + '2_llm_coder/agent_brief.md'
 const SCHEMA = {
@@ -25,7 +25,7 @@ const res = await pipeline(ncts, (nct, _o, i) =>
     `Your trial is ${nct}. Read and follow ${BRIEF} exactly (substitute ${nct} for <NCT> and ${ROOT} for <ROOT>). ` +
     `Write the full JSON object to ${ROOT}data/llm_coder/out/${nct}.json as the brief says (§5). ` +
     `Then return only the short summary: nct, code, confidence, source, and json_written = true once the file is written.`,
-    { label: `${51 + i} ${nct}`, phase: 'Code', schema: SCHEMA, agentType: 'general-purpose' }
+    { label: `${i + 1} ${nct}`, phase: 'Code', schema: SCHEMA, agentType: 'general-purpose' }
   )
 )
 const done = res.filter(Boolean)

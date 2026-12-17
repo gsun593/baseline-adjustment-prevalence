@@ -14,14 +14,15 @@
 # reported but not in the denominator. Trials dropped from samples and population alike:
 # registry status TERMINATED, and trials that fail the tightened change definition.
 #
-# Intervals: Wilson for single proportions; for the weighted estimates a stratified bootstrap
-# (resample codes within each coded cell, 4,000 reps).
+# Intervals: Wilson for single proportions. For the weighted estimates, stratified Jeffreys
+# intervals: in each of 10,000 draws, every coded cell's rate is drawn from its Jeffreys
+# posterior, Beta(UNADJ + 1/2, ADJ + 1/2), and the weighted estimate recomputed; the interval is
+# the 2.5th to 97.5th percentile of the draws. Unlike a bootstrap, this gives cells coded 0/n
+# (industry adj 0/27, industry ambiguous 0/12) their sampling uncertainty.
 # Sensitivity range (point estimates only): vague SAPs as UNCLEAR, undecided codes as ADJ or
 # as UNADJ, and the one empty cell (industry x other) at 0% or 100%.
 # pi2_enrollment: the same cell rates weighted by enrollment instead of trial counts (for the
-# cost model's equal-cost-per-participant end, script 05), with its own bootstrap interval.
-# Note: cells coded 0/n (industry adj 0/27, industry ambiguous 0/12) have no bootstrap
-# variance, so the industry interval understates uncertainty somewhat.
+# cost model's equal-cost-per-participant end, script 05), with its own interval.
 #
 # Run from 3_analysis/. Writes output/blockA.csv, output/blockB.csv, output/pi2.csv,
 # output/pi2_sensitivity.csv, output/contrasts.csv, output/strata.csv.
@@ -31,7 +32,7 @@ library(tidyr)
 library(readr)
 
 set.seed(1)
-n_reps <- 4000
+n_reps <- 10000
 
 trials <- read_csv("../data/trials.csv", show_col_types = FALSE)
 codes <- read_csv("../data/codes.csv", show_col_types = FALSE)
@@ -188,13 +189,18 @@ mechanical <- population |>
   summarise(pi2_posted_mechanical = sum(trials[mech_class == "unadj"]) / sum(trials))
 
 
-# ---- bootstrap ------------------------------------------------------------------------
-bootstrap <- replicate(n_reps, simplify = FALSE, {
-  coded |>
-    group_by(industry, mech_class) |>
-    slice_sample(prop = 1, replace = TRUE) |>
-    ungroup() |>
-    pi2_from_codes()
+# ---- stratified Jeffreys draws ---------------------------------------------------------
+# each coded cell's rate, and each sponsor's pooled posted-analysis rate (for the empty cell),
+# drawn from its Jeffreys posterior; a cell with no ADJ or UNADJ code stays empty (pooled rate)
+jeffreys <- function(counts) if_else(counts$ADJ + counts$UNADJ > 0,
+                                     rbeta(nrow(counts), counts$UNADJ + 0.5, counts$ADJ + 0.5), NA_real_)
+count_codes <- function(data) summarise(data, UNADJ = sum(code %in% "UNADJ"), ADJ = sum(code %in% "ADJ"), .groups = "drop")
+cell_counts <- coded |> group_by(industry, mech_class) |> count_codes()
+pooled_counts <- coded |> filter(mech_class != "no_analysis") |> group_by(industry) |> count_codes()
+
+draws <- replicate(n_reps, simplify = FALSE, {
+  pi2_from_rates(cell_counts |> mutate(rate = jeffreys(cell_counts)) |> select(industry, mech_class, rate),
+                 pooled_counts |> mutate(pooled_rate = jeffreys(pooled_counts)) |> select(industry, pooled_rate))
 }) |>
   bind_rows(.id = "rep")
 
@@ -206,9 +212,9 @@ interval <- function(draws, column) {
 
 pi2_table <- estimate |>
   left_join(mechanical, by = "industry") |>
-  left_join(interval(bootstrap, pi2) |> rename(pi2_low = low, pi2_high = high), by = "sponsor") |>
-  left_join(interval(bootstrap, pi2_posted) |> rename(pi2_posted_low = low, pi2_posted_high = high), by = "sponsor") |>
-  left_join(interval(bootstrap, pi2_enrollment) |> rename(pi2_enrollment_low = low, pi2_enrollment_high = high),
+  left_join(interval(draws, pi2) |> rename(pi2_low = low, pi2_high = high), by = "sponsor") |>
+  left_join(interval(draws, pi2_posted) |> rename(pi2_posted_low = low, pi2_posted_high = high), by = "sponsor") |>
+  left_join(interval(draws, pi2_enrollment) |> rename(pi2_enrollment_low = low, pi2_enrollment_high = high),
             by = "sponsor") |>
   select(sponsor, trials, unadj_trials, pi2, pi2_low, pi2_high,
          pi2_posted, pi2_posted_low, pi2_posted_high, pi2_posted_mechanical, pi2_no_analysis,
@@ -224,8 +230,8 @@ cat(sprintf("Non-industry share of non-adjusting trials: %.0f%% (share of trials
             100 * non_industry$trials / all_trials$trials))
 
 
-# ---- contrasts (bootstrap percentile intervals) --------------------------------------
-wide <- bootstrap |>
+# ---- contrasts (intervals from the same draws) -----------------------------------------
+wide <- draws |>
   select(rep, sponsor, pi2, pi2_posted, pi2_no_analysis) |>
   pivot_wider(names_from = sponsor, values_from = c(pi2, pi2_posted, pi2_no_analysis))
 mech <- setNames(mechanical$pi2_posted_mechanical, sponsor_name(mechanical$industry))

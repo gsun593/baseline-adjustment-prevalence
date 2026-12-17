@@ -1,10 +1,9 @@
 """Step 1. Build the blind inputs for the LLM second coder (see instructions.md).
 
 Which trials: every in-scope hand-coded trial, i.e. Block A main draws plus Block B,
-excluding registry-TERMINATED trials (295 trials), in a fixed random order:
-  llm_order 1-50    pilot: 50 trials drawn with seed 20261210 from the in-scope trials
-                    of the original waves, sorted by NCT
-  llm_order 51-295  scale-up: all remaining in-scope trials, seed '20261210-ext'
+excluding registry-TERMINATED trials (295 trials), in a fixed random order (llm_order):
+50 trials drawn with seed 20261210 from the trials of the original sampling waves, then all
+remaining trials, shuffled with seed '20261210-ext'.
 
 Per trial, data/llm_coder/inputs/<NCT>/ holds ONLY what the coder may see:
   sap.txt            the page-marked SAP text (copy of data/sap_marked/<NCT>.txt)  [rule S1]
@@ -46,15 +45,13 @@ def coding_order():
     in_scope = pd.concat([block_A, block_B], ignore_index=True)
     in_scope = in_scope[in_scope.nct.map(trials.status) != "TERMINATED"]
 
-    # pilot: drawn when only the original waves existed
+    # 50 trials from the original sampling waves, then everything else
     original = in_scope[in_scope.wave == "orig"][["nct", "block"]].sort_values("nct")
-    pilot = shuffled(original, 20261210).head(50)
-
-    # scale-up: everything else
-    rest = in_scope[~in_scope.nct.isin(pilot.nct)][["nct", "block"]].sort_values("nct")
+    first = shuffled(original, 20261210).head(50)
+    rest = in_scope[~in_scope.nct.isin(first.nct)][["nct", "block"]].sort_values("nct")
     rest = shuffled(rest, "20261210-ext")
 
-    order = pd.concat([pilot, rest], ignore_index=True)
+    order = pd.concat([first, rest], ignore_index=True)
     order.insert(1, "llm_order", range(1, len(order) + 1))
     return order
 

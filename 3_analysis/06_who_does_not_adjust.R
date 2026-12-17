@@ -10,25 +10,18 @@
 # 2. Whether those observables predict non-adjustment where it is observed: the mechanical
 #    'unadj' class among posted trials, and the hand codes in Block A. If they did, and the
 #    groups differed on them, extrapolating from sap_only to no_sap would be biased.
-# 3. Breakdown by disease area (top-level MeSH category; a trial can be in several areas):
-#    trials, share posting an analysis, share mechanically 'unadj' among those posting, and
-#    the estimated pi2 of each area: the hand-coded rates of each sponsor x posted-class cell
-#    (as in script 02) applied to the area's own mix of cells. Area differences therefore come
-#    from the mix of sponsors and posted analyses, not from area-specific hand codes.
 # Era: primary completion on or after January 2017, when the ClinicalTrials.gov final rule
 # (42 CFR 11) began requiring the protocol and SAP to be posted.
 #
-# Run from 3_analysis/. Writes output/profile.csv, output/by_observables.csv, output/by_condition.csv.
+# Run from 3_analysis/. Writes output/profile.csv, output/by_observables.csv.
 
 library(dplyr, warn.conflicts = FALSE)
-library(tidyr)
 library(readr)
 
 trials <- read_csv("../data/trials.csv", show_col_types = FALSE)
 codes <- read_csv("../data/codes.csv", show_col_types = FALSE)
 sample_A <- read_csv("../data/sample_blockA.csv", show_col_types = FALSE)
 sample_B <- read_csv("../data/sample_blockB.csv", show_col_types = FALSE)
-areas <- read_csv("../data/condition_areas.csv", show_col_types = FALSE)
 
 population <- trials |>
   filter(phase_group %in% c("Phase 3", "Phase 2/3"), status != "TERMINATED", change_primary) |>
@@ -100,39 +93,3 @@ by_observables <- bind_rows(by_observables, lapply(c("era", "size"), \(by)
 print(by_observables, n = Inf, width = Inf)
 write_csv(by_observables, "output/by_observables.csv")
 
-
-# ---- 3. by disease area -----------------------------------------------------------------
-unadj_rate <- function(code) sum(code %in% "UNADJ") / sum(code %in% c("ADJ", "UNADJ"))
-in_scope <- population$nct
-
-coded <- bind_rows(sample_A |> filter(set == "main") |> mutate(mech_class = "no_analysis"),
-                   sample_B) |>
-  filter(nct %in% in_scope) |>
-  left_join(codes, by = "nct")
-
-cell_rates <- coded |>
-  group_by(industry, mech_class) |>
-  summarise(rate = unadj_rate(code), .groups = "drop")
-pooled_rates <- coded |>
-  filter(mech_class != "no_analysis") |>
-  group_by(industry) |>
-  summarise(pooled_rate = unadj_rate(code))
-
-by_condition <- population |>
-  inner_join(areas, by = "nct", relationship = "many-to-many") |>
-  left_join(cell_rates, by = c("industry", "mech_class")) |>
-  left_join(pooled_rates, by = "industry") |>
-  mutate(rate = coalesce(rate, pooled_rate)) |>
-  group_by(area) |>
-  summarise(trials = n(),
-            pct_industry = mean(industry),
-            pct_posted = mean(group == "posted"),
-            pct_mechanical_unadj_of_posted = mean(posted_class[group == "posted"] == "unadj"),
-            estimated_pi2 = mean(rate),
-            estimated_pi2_industry = mean(rate[industry]),
-            estimated_pi2_non_industry = mean(rate[!industry])) |>
-  arrange(desc(trials))
-
-cat("\nBy disease area (a trial can be in several areas)\n")
-print(by_condition, n = Inf, width = Inf)
-write_csv(by_condition, "output/by_condition.csv")

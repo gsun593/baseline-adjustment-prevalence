@@ -8,7 +8,8 @@ Input   coder/codes_*.json            the newest export from the HTML coder
                                       'human slip (LLM second coder)'
         data/codes/evidence_additions.csv  evidence approved by the coder after export
                                       (OCR of SAP pages where the coder had recorded only a
-                                      location, and replacement evidence), one row each
+                                      location, replacement evidence, and three quotes typed
+                                      into the coder after the first export), one row each
                                       (nct, label, ev_page, ev_quote, source, date)
 
 Rules for corrections
@@ -21,7 +22,9 @@ Rules for corrections
     independent agreement uses the code as first coded.
   * Evidence additions replace the evidence; the old evidence moves to the notes.
 
-Output  the export, updated in place (a one-time backup goes to data/codes/)
+Output  the export, updated in place (a one-time backup goes to data/codes/; the backup kept is
+        of the first export, 2026-12-15T03:21, and re-running this script on it reproduces
+        data/codes.csv exactly)
         coder/codes_seed.js           the same codes, merged into the browser coder on load
                                       (an entry replaces the browser's copy only if newer)
         data/codes.csv                one row per sampled trial:
@@ -108,8 +111,9 @@ def add_evidence(codes, additions, now):
         entry = codes[row.nct]
         if entry.get("ev_quote") != row.ev_quote:
             old = (str(entry.get("ev_page") or "") + " " + str(entry.get("ev_quote") or "")).strip()
-            entry["notes"] = (entry.get("notes", "").rstrip()
-                              + f" [{row.date} evidence replaced; source: {row.source}; previous evidence: {old[:300]}]").strip()
+            if old:   # evidence entered where there was none needs no note
+                entry["notes"] = (entry.get("notes", "").rstrip()
+                                  + f" [{row.date} evidence replaced; source: {row.source}; previous evidence: {old[:300]}]").strip()
             entry["ev_page"], entry["ev_quote"], entry["updated"] = row.ev_page, row.ev_quote, now
             print(f"{row.nct}: evidence replaced ({row.source})")
 

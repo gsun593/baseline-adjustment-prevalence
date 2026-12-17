@@ -42,14 +42,14 @@ data/                  inputs and intermediate files shared by the three parts
 
 | Script | Result |
 |---|---|
-| `01_change_endpoint_prevalence.R` | pi1 by sponsor, with the plausible interval from the definition audit |
-| `02_nonadjustment_prevalence.R` | Block A and B tables, weighted pi2 with bootstrap intervals, contrasts, sensitivity range |
+| `01_change_endpoint_prevalence.R` | pi1 by sponsor, by trials and by enrollment |
+| `02_nonadjustment_prevalence.R` | Block A and B tables, weighted pi2 with stratified Jeffreys intervals, contrasts, sensitivity range |
 | `03_coder_agreement.R` | human vs LLM agreement and Cohen's kappa, before and after reconciliation (in-scope trials, and all double-coded trials) |
 | `04_variance_reduction.R` | variance reduction from registry SDs (r and K both estimated); by disease area and follow-up length |
 | `05_cost_and_power.R` | annual savings by sponsor as a range (equal cost per trial / per participant), each input varied one at a time at both ends; power gain (spending sources in the script header) |
-| `06_who_does_not_adjust.R` | profile of trials with and without an SAP, with and without a posted analysis; non-adjustment by era, size, blinding; by disease area |
+| `06_who_does_not_adjust.R` | profile of trials with and without an SAP, with and without a posted analysis; non-adjustment by era, size, blinding |
 | `07_trial_table.R` | every coded trial with its code, the LLM's code and the evidence: `output/trial_table.csv` (internal labels) and `output/additional_file_3.csv` (the paper's Additional file 3, with the author's exclusion reasons from `data/codes/exclusion_reasons.csv`) |
-| `08_other_phases.R` | all phases, descriptive (registry only; Additional file 4); Phase 2 extrapolation of pi2 and savings (not in the paper; supports the response to reviewers on other phases) |
+| `08_other_phases.R` | all phases, descriptive (registry only; Additional file 4) |
 | `09_tables.R` | numeric rows of the paper's Tables 1-2, the strata table of Additional file 2, and the tables of Additional file 4 (`af4_*.tex`) as LaTeX (`output/tables/*.tex`), which the manuscript (`trials.tex`) and the additional files read in; captions, headers and notes are in those files |
 
 ## Key definitions
@@ -70,6 +70,11 @@ Python 3.9.6 (`requirements.txt`); `pdftotext` (poppler 26.04.0), `tesseract` 5.
 R 4.5.2 with dplyr 1.1.4, tidyr 1.3.2, readr 2.1.6 (`3_analysis/install_packages.R`);
 `run_all.R` writes `output/session_info.txt`.
 
+The samples are drawn with Python's `random` module, seeded with the values in
+`03_draw_samples.py`. Re-running that script under Python 3.9.6 with the snapshot of
+2026-12-07 regenerates the coded samples exactly; string seeding and `random.shuffle` have
+been stable since Python 3.2, but other versions have not been tested.
+
 ## What is in this repository
 
 Everything except the registry download, the SAP documents, and files derived from them,
@@ -87,12 +92,16 @@ record was last updated. `--from-list` downloads exactly these trials and report
 updated since; for those, the version used here is in the record's history of changes on
 ClinicalTrials.gov. Sponsors can also remove SAP documents.
 
+To reproduce the paper, use `--from-list`. Running `01_download_registry.py` with no option
+runs the query afresh: it downloads the trials that match it today and overwrites
+`data/snapshot_trials.csv` with them, so the paper's list is then recoverable only from git.
+
 Part 3, and with it every number in the paper, runs from the files in this repository alone
-and is deterministic (the bootstrap is seeded). Its inputs from parts 1 and 2 are included as
+and is deterministic (the random draws for the intervals are seeded). Its inputs from parts 1 and 2 are included as
 frozen records: the trial table (`data/trials.csv`), the samples, the hand codes and the
 coder-approved corrections, evidence, and exclusion reasons
 (`1_registry_to_coder/coder/codes_*.json`, `data/codes/`), the LLM coder outputs
-(`data/llm_coder/out/`, which a rerun would not reproduce exactly), the regex audit labels,
+(`data/llm_coder/out/`, which a rerun would not reproduce exactly),
 the per-arm standard deviations (`data/vr_arms.csv`), and `data/condition_areas.csv`
 (fetched 2026-12-15).
 

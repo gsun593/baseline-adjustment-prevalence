@@ -27,7 +27,7 @@
 # enrollment is dominated by a few mass public-health trials with low cost per participant,
 # so its lower end is especially loose.)
 # Sensitivity: each remaining input is varied one at a time, at both ends of the range:
-# Phase 3 industry spending as reported (unclassified R&D not allocated); pi2 at its bootstrap
+# Phase 3 industry spending as reported (unclassified R&D not allocated); pi2 at its Jeffreys
 # bounds; VR at the change-endpoint-population and all-trials means; variable-cost share 75%.
 # output/cost.csv has one row per scenario and sponsor column, for each end of the range.
 #

@@ -11,3 +11,20 @@ NCT05740813,B46,"sap.txt p.23; HEALEY Master Protocol (NCT04297683, Prot_000.pdf
 (Master Protocol s11.2.2) The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R for placebo participants and a proportional slowing in the rate of progression for active treatment participants at each time point.
 [...]
 The model incorporates participant-level random effects in the baseline value of the ALSFRS-R (intercept) and in the rate of progression (slope)","R-SAP and Master Protocol (quotes verified by LLM second coder for B46/B55), approved by coder",2026-12-16
+NCT03805100,A232,,"The change in BCVA letters at Week 8 compared to Baseline using the ETDRS protocol
+will be analyzed using a mixed model for repeated measures (MMRM). An MMRM
+approach will be fitted with geographical region of the country where enrolled, visit, eye
+color (light iris vs dark iris), treatment, and treatment-by-visit interaction as fixed effects,
+with the Baseline BCVA letters and Baseline BCVA letters-by-visit interaction as
+covariates. The treatment differences from the model at Week 8 will be evaluated and a
+95% or 90% two-sided CI for the least squares mean difference between groups will be
+calculated. To prove the 2 products to be biosimilar, the confidence limits for this
+difference have to be within the equivalence margin of ±3.5 letters. The primary analysis
+for assessment of biosimilarity will be based on the primary estimand.",entered by coder in the coding tool after the first export,2026-12-15
+NCT04659863,B75,,"The primary analysis will summarize change from baseline using summary statistics to
+characterize change from baseline in LDL-C by treatment group and the difference between
+treatment groups along with 95% CI at the Day 330 time point. No formal hypothesis testing is planned. The individual patients' data on the percentage change in LDL-C from baseline at Day
+330 will be listed and depicted by waterfall plots. ",entered by coder in the coding tool after the first export,2026-12-15
+NCT03552575,B112,,"All efficacy outcomes will be analysed using regression analysis models that are
+adjusted for the baseline value of the outcome in question and whether or not taking
+diuretics at baseline",entered by coder in the coding tool after the first export,2026-12-15

@@ -1,6 +1,6 @@
-# Brief for each LLM-coder subagent (same as the pilot prompt, with one addition)
+# Brief for each LLM-coder subagent
 
-<!-- Used verbatim for the scale-up run (llm_order 51-295); only the path of the instructions file was updated when the folder was reorganised, and the absolute project path (the run used the author's local path) is now the placeholder <ROOT>, filled in by the workflow. -->
+<!-- The absolute project path is the placeholder <ROOT>, filled in by the workflow. -->
 
 You are a blind second coder for a research project on clinical-trial statistical analysis plans. Code exactly one trial: the NCT given in your task (written `<NCT>` below). Paths are relative to
 `<ROOT>` (the `analysis/prevalence/` folder).
