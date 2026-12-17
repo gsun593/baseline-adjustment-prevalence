@@ -10,7 +10,7 @@ Two documents, exactly as each coder saw them:
                     folder.
 
 The text is converted, not edited: Markdown -> LaTeX with pandoc, then non-ASCII characters
-are replaced by their LaTeX equivalents. JCE.tex reads both files with \\input.
+are replaced by their LaTeX equivalents. additional_file_2.tex reads both files with \\input.
 
 Run from 2_llm_coder/. Requires pandoc. Writes ../additional_files/{author_rules,llm_rules}.tex.
 """

@@ -50,7 +50,7 @@ data/                  inputs and intermediate files shared by the three parts
 | `06_who_does_not_adjust.R` | profile of trials with and without an SAP, with and without a posted analysis; non-adjustment by era, size, blinding; by disease area |
 | `07_trial_table.R` | every coded trial with its code, the LLM's code and the evidence: `output/trial_table.csv` (internal labels) and `output/additional_file_3.csv` (the paper's Additional file 3, with the author's exclusion reasons from `data/codes/exclusion_reasons.csv`) |
 | `08_other_phases.R` | all phases, descriptive (registry only; Additional file 4); Phase 2 extrapolation of pi2 and savings (not in the paper; supports the response to reviewers on other phases) |
-| `09_tables.R` | numeric rows of the paper's Tables 1-2, the strata table of Additional file 2, and the tables of Additional file 4 (`af4_*.tex`) as LaTeX (`output/tables/*.tex`), which `JCE.tex` reads in; captions, headers and notes are in `JCE.tex` |
+| `09_tables.R` | numeric rows of the paper's Tables 1-2, the strata table of Additional file 2, and the tables of Additional file 4 (`af4_*.tex`) as LaTeX (`output/tables/*.tex`), which the manuscript (`trials.tex`) and the additional files read in; captions, headers and notes are in those files |
 
 ## Key definitions
 

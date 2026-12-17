@@ -1,7 +1,7 @@
 # Numeric rows of the paper's tables, as LaTeX tabular bodies.
 #
 # Each file holds only the rows (cells separated by &, rows ended by \\). The caption, column
-# headers and notes are written in JCE.tex, which \input's these files, so the numbers in the
+# headers and notes are written in trials.tex and the additional files, which \input's these files, so the numbers in the
 # paper come straight from the analysis outputs.
 #
 #   output/tables/prevalence.tex   Table 1: change endpoints and non-adjustment, by sponsor type
