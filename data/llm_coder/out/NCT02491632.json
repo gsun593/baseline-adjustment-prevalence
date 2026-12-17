@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02491632",
+  "endpoint_coded": "Change in FACIT-F levels from baseline to Day 8 and Day 29",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary change endpoint is a within-arm change (registry: Wilcoxon signed rank test, baseline vs Day 8/Day 29) and the protocol describes a non-comparative feasibility trial; no between-arm comparison of FACIT-F change is planned as the primary analysis.",
+  "evidence": [
+    {"page": 12, "file": "sap.txt", "quote": "The key secondary end point of the study is the difference between the FACIT-F subscale score at baseline and at 8 days. We will estimate the mean difference in FACIT-F scores with 95% confidence intervals."},
+    {"page": 12, "file": "sap.txt", "quote": "As this study is designed to be a non-comparative trial to assess feasibility, adherence and satisfaction"}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol's primary objective is feasibility; the FACIT-F change endpoint is analysed as a within-group mean difference (baseline vs Day 8) with 95% CIs, and the registry description confirms a within-arm Wilcoxon signed rank test. The trial is explicitly non-comparative, so the registered change endpoint is not a between-arm comparison of change (EXCLUDE per §2 step 1/§4); the vague mention of linear mixed effects longitudinal models specifies no between-arm primary contrast. DESCRIPTIVE was the closest alternative."
+}

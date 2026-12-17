@@ -1,0 +1,18 @@
+{
+  "nct": "NCT01177137",
+  "endpoint_coded": "Change in Tinnitus Questionnaire (TQ) From Baseline to 3, 6, 12, and 18 Months",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 345, "file": "sap.txt", "quote": "Mean TQ scores will be compared between two treatment groups using Generalized Estimating Equations (GEE) as implemented in STATA, SAS or R. The basic model is as follows:"},
+    {"page": 345, "file": "sap.txt", "quote": "The parameter of interest is ãg, with ã1 representing the difference between Group 1 (full TRT) and Group 3 (SC). (G represents a dummy variable for Groups)."},
+    {"page": 345, "file": "sap.txt", "quote": "ô captures the effect of time; T1 hs the values of 0, 3, 6, 12, and 18."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis (MOP Ch. 23.3.2.1) is a GEE model of TQ scores at times 0, 3, 6, 12 and 18 months with terms for clinical center, audiologist, treatment group, time and personality measures (STAI, PANAS); baseline TQ enters only as the time-0 observation and the treatment group main effect leaves each arm its own baseline, with no baseline TQ covariate. The ANCOVA adjusting for baseline TQ is described under Secondary Efficacy Analyses (18-month comparison), so it is ignored, and the vague 'potentially influential baseline variables' / 'other factors as necessary' do not name baseline TQ. Coded UNADJ from the SAP (S1); confidence medium because the model is loosely specified (no group x time term)."
+}

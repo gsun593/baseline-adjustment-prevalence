@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05046795",
+  "endpoint_coded": "Trough FEV1 on Day 85: Change from Baseline (Day 1, pre-dose) trough FEV1 on Day 85",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 30, "file": "sap.txt", "quote": "(MMRM) analysis including changes from baseline trough FEV1 measurements on Days 29,"},
+    {"page": 30, "file": "sap.txt", "quote": "and baseline FEV1 as a covariate. A time effect (visit) and its interaction terms with treatment"},
+    {"page": 27, "file": "sap.txt", "quote": "A covariate for baseline FEV1 will be included in all FEV1 analysis models."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v2.0 section 4.10.2.1) is an MMRM on change from baseline trough FEV1 at Days 29, 57 and 85 with fixed effects including treatment and baseline FEV1 as a covariate, plus visit-by-baseline FEV1 interaction. Baseline of the outcome enters as a continuous covariate unconditionally, so ADJ under rule S1."
+}

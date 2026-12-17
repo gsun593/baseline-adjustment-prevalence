@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04955626",
+  "endpoint_coded": "SSC: Geometric Mean Fold-Rise (GMFR) of SARS-CoV-2 Reference-Strain-Neutralizing Titers From Baseline to 1 Month After the Booster Dose (Substudy C)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 76, "file": "sap.txt", "quote": "There is no formal hypothesis testing. All statistical analyses will be descriptive."},
+    {"page": 63, "file": "sap.txt", "quote": "Removed the between group comparison statements and only described GMT, GMFR and seroresponse rate in each group at specified timepoints."},
+    {"page": 81, "file": "sap.txt", "quote": "The GMFRs and the associated 2-sided 95% CIs from baseline to each subsequent time point after the third dose will be provided using the statistical methods described in Section 5.2.2."}
+  ],
+  "confidence": "high",
+  "rationale": "The final Substudy C SAP (v4, 25 Sep 2023) specifies the primary immunogenicity analysis of reference-strain GMFR as per-group GMFRs with 95% CIs only. Version history states the between-group comparison and hypothesis testing were removed and all analyses are descriptive, so no between-arm test or estimate is planned (DESCRIPTIVE, decided by S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03355469",
+  "endpoint_coded": "Change in Fasting Unscaled Flow Mediated Dilation (FMD) of the Brachial Artery, Week 16 - Week 0",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "Pre and post test data will be compared\nstatistically."},
+    {"page": 14, "file": "sap.txt", "quote": "A two-way repeated measures analysis of\nvariance (ANOVA) will be used to assess time course differences (group x test)."},
+    {"page": 15, "file": "sap.txt", "quote": "The same statistical approach for secondary analysis will be conducted as the primary variable\nanalysis."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of FMD is a two-way repeated measures ANOVA (group x test) on pre and post data, with Bonferroni post-hoc group comparisons. Baseline enters only as one level of the time factor, with arm-specific baseline means and no baseline covariate, so the treatment contrast is the difference in mean change. Decided from the SAP alone (S1)."
+}

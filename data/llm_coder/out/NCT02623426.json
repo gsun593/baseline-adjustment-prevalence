@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02623426",
+  "endpoint_coded": "Proportion of Baseline Central Subfield Thickness Observed at 12 Weeks (change in central subfield thickness from baseline to 12 weeks on a relative/log scale)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 60, "file": "sap.txt", "quote": "The mean structure will include treatment effects, a time indicator for weeks 4, 8, 12, 16, 20, and 24, and time-by-treatment interaction terms. The interaction term for 12 weeks represents the difference in change in log retinal thickness from baseline."},
+    {"page": 60, "file": "sap.txt", "quote": "In addition, the models will be adjusted for the stratification variable used during randomization (presence or absence of concomitant systemic corticosteroid and/or immunosuppressive therapy)."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (protocol v1.8 section 9.2) is a GEE longitudinal linear model of log retinal thickness with a treatment main effect, time indicators for post-baseline weeks (baseline as reference time level), and time-by-treatment interactions, so the week-12 interaction is the difference in mean change with arm-specific baselines. The only covariate is the randomization stratification variable (concomitant systemic therapy), not baseline thickness. Per the UNADJ rule for longitudinal models with a treatment main effect and baseline only as a time point, decided at S1."
+}

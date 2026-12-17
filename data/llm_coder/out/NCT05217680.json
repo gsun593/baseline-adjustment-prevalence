@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05217680",
+  "endpoint_coded": "Best Corrected Visual Acuity (ETDRS): mean change from baseline to final (12 months) between treatments",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 93, "file": "sap.txt", "quote": "For the primary variable, the Student's t-test statistic will be estimated for the mean difference once the values have been adjusted with respect to their baseline value within each individual. In the event that assumptions regarding normality and homogeneity of variances are not met, the non-parametric Mann-Whitney U test will be presented."},
+    {"page": 80, "file": "sap.txt", "quote": "the average value of the change in best-corrected visual acuity between the baseline value and the value at one year of treatment will be used. A correction of the values will be made due to a covariance analysis, adjusting according to the best-corrected visual acuity at baseline."}
+  ],
+  "confidence": "low",
+  "rationale": "The SAP's 'Analysis for the primary variable' section (9.3.2) specifies a Student's t-test on within-patient change scores (UNADJ), but the primary endpoint definition (6.5.1) states a covariance analysis adjusting for baseline BCVA (ADJ), so the SAP contradicts itself. No other posted documents exist, the registry description is neutral, and the only registry-linked results paper (PMID 40750915, PMC12315349) is a blinded, drug-agnostic interim analysis with no between-arm comparison; web search found no primary results paper. Coded UNCLEAR because no rung of the ladder resolves the conflict."
+}

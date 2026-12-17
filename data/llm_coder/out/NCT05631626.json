@@ -1,0 +1,25 @@
+{
+  "nct": "NCT05631626",
+  "endpoint_coded": "Change in PERMP-C scores from baseline (pre-dose) at Visit 8 to Hour 16 at Visit 8 (SAP: mean change from pre-dose over the day during Visit 8)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 20,
+      "quote": "s c or e will b e a n al y z e d b y usi n g a n A n al ysis of C o v ari a n c e ( A N C O V A) m o d el wit h tr e at m e nt",
+      "file": "sap.txt"
+    },
+    {
+      "page": 20,
+      "quote": "gr o u p as a fi x e d eff e ct a n d b as eli n e P E R M P- C s c or e as a c o v ari at e f or t h e mI T T p o p ul ati o n.",
+      "file": "sap.txt"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 8.2 (primary endpoint, version 2.0) specifies an ANCOVA on the change from baseline in PERMP-C with treatment group as a fixed effect and baseline PERMP-C score as a covariate in the mITT population. Baseline of the outcome is an explicit continuous covariate, so ADJ under rule S1."
+}

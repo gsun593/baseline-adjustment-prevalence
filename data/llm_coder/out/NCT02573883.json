@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02573883",
+  "endpoint_coded": "Change in SkinDEX-29 Score (baseline to six months)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "Chi square or Fisher’s exact, two-sample t-test and Mann Whitney U will be\nused to compare categorical, continuous, and non-parametric variables, respectively."},
+    {"page": 9, "file": "sap.txt", "quote": "Two-way ANOVA analysis of mean Skindex-29 score improvement based on prior\nsteroid exposure and treatment group will be performed."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's statistical analysis section compares continuous outcomes with a two-sample t-test (or Mann-Whitney U) and plans a two-way ANOVA of Skindex-29 improvement by treatment group and prior steroid exposure. Neither analysis includes baseline Skindex-29 as a covariate; prior steroid exposure is not the outcome's baseline. Decided from the SAP alone (S1)."
+}

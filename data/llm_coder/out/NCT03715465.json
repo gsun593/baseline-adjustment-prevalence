@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03715465",
+  "endpoint_coded": "Change From Baseline Time of Dim Light Melatonin Onset (DLMO) at 4 Weeks",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "quote": "Change in DLMO from pre- to post-treatment will be calculated in minutes for each participant. A 2-tailed t-test will evaluate the difference between the change in DLMO between the two groups.", "file": "sap.txt"},
+    {"page": 22, "quote": "Treatment groups will be compared on pre-treatment demographic and clinical variables using t-tests, chi-square tests, and Fisher’s exact tests as appropriate. Variables that emerge as potential confounders from this analysis will be controlled for in the final analyses.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The protocol's primary analysis (Section 9.2.1) is a 2-tailed t-test comparing change in DLMO between the two groups, with no baseline covariate. The only covariate adjustment mentioned is conditional on variables emerging as confounders from baseline comparisons, which counts as no adjustment under rule S4 (conditional = true). Decided from the SAP/protocol alone (S1)."
+}

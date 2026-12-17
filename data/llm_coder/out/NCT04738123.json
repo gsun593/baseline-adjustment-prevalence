@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04738123",
+  "endpoint_coded": "Change From Baseline in Positive and Negative Syndrome Scale (PANSS) Total Score at Week 5",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 365, "file": "sap.txt", "quote": "The difference between KarXT and placebo at Week 5 will be estimated using an MMRM. The model will include the change from baseline PANSS total scores at Week 2, Week 3, Week 4, and Week 5 as the response."},
+    {"page": 365, "file": "sap.txt", "quote": "Fixed effects will include the treatment group (KarXT or placebo), visit, and the interaction between the treatment group and visit, site, age, sex, and baseline PANSS total score."}
+  ],
+  "confidence": "high",
+  "rationale": "The posted document is the protocol with amendments; the latest version (Final v1.2, page 365) specifies the primary analysis as an MMRM on change from baseline in PANSS total score. Baseline PANSS total score is listed as a fixed effect (continuous covariate), consistent across all earlier protocol versions. Coded ADJ from the posted document under S1."
+}

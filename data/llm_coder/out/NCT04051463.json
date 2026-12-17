@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04051463",
+  "endpoint_coded": "Change in Central Corneal Thickness: central corneal thickness at 1 month after randomization minus baseline [1 month]",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 7, "quote": "A sample size of 13 eyes per arm would provide 80% power to detect a 70-micron betweengroup difference in central corneal thickness reduction, assuming a 2-tailed alpha of 0.05 and a standard deviation of 60 microns."},
+    {"file": "sap.txt", "page": 7, "quote": "Statistical analysis will be conducted on an intent-to-treat basis (i.e. all randomized subjects will be included in the analysis). Data will be analyzed with Statistical Analysis Software (SAS Version 9.4, SAS Institute, Cary, NC)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol/SAP (section 3.2) names the primary outcome and gives only a power calculation, the ITT principle and the software; no test or model for the primary CCT change comparison is described. No other posted documents exist and the registry description is silent on the model (S2). The registry-linked publication (PMID 33737034) abstract reports only mean differences with 95% CIs, and the full text was paywalled and could not be fetched, so S3 does not resolve it, giving NO_METHODS."
+}

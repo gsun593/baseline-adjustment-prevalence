@@ -1,0 +1,16 @@
+{
+  "nct": "NCT01885182",
+  "endpoint_coded": "The Change of BFI-Bowel Function Index at visit8 (week 4 or early discontinuation)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "The analysis of the primary endpoint uses an ANCOVA comparing the treatments at final visit\nusing LOCF for missing values, adjusted for baseline observation."}
+  ],
+  "confidence": "high",
+  "rationale": "The first registered change endpoint is BFI change at visit 8; SAP section 7.1 specifies the primary analysis as an ANCOVA comparing treatments at final visit (LOCF), adjusted for baseline observation. Baseline BFI enters as a covariate, so ADJ under rule S1. MMRM is listed only as sensitivity analysis and was ignored."
+}

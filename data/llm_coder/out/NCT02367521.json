@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02367521",
+  "endpoint_coded": "Mean Clinical Global Improvement- Severity/Improvement Scale Score (CGI-I/CGI-S) at baseline, 4, 8, 12, and 16 weeks",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 17, "quote": "Random effects models will also be used to compare the two groups\nover time, controlling for baseline variables found to be statistically significant between the two groups,\nand the coefficient of interest, such as the interaction between time and treatment assignment. Similar\nanalysis will be done for the CGI-I and BSS scores."},
+    {"file": "sap.txt", "page": 17, "quote": "Random effects models will be used to evaluate the efficacy of the\nintervention as assessed by HAMD and PHQ9 with comparison of the slopes of the rTMS (Experimental)\nand sham treatment groups (Control)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary effectiveness analysis for CGI-I is a random effects model comparing groups over time (slopes / time x treatment interaction), with baseline as a time level and no baseline-of-outcome covariate specified. The only adjustment is for baseline variables 'found to be statistically significant between the two groups', which is conditional adjustment and counts as UNADJ under rule S4. Caveat: CGI-I is itself a rating of improvement with no baseline value (only CGI-S at baseline), so EXCLUDE (not a true change-from-baseline endpoint) is a plausible alternative."
+}

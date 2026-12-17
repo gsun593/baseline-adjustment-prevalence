@@ -1,0 +1,17 @@
+{
+  "nct": "NCT00253422",
+  "endpoint_coded": "Progression-free Survival (time from randomisation to progression or death)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event outcome (progression-free survival), not a continuous change-from-baseline comparison; it was picked up only because the progression definition refers to changes in lesion size.",
+  "evidence": [
+    {"page": 6, "quote": "1. To compare the progression-free survival of patients treated with\nFaslodex plus concomitant Arimidex (F+A) versus Faslodex (F) alone.", "file": "sap.txt"},
+    {"page": 26, "quote": "In order to detect a hazard ratio of ≤0.73 for F +A compared to F, approximately 440 events\nare required to have occurred in the trial.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary endpoint is progression-free survival, a time-to-event outcome analysed via hazard ratios, not a continuous change from baseline. Per the EXCLUDE rule for time-to-event outcomes where the event is defined relative to baseline, the trial is out of scope."
+}

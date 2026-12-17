@@ -1,0 +1,1408 @@
+label,nct,block,sponsor_type,sponsor,phase,enrollment,conditions,primary_outcome,posted_analysis_class,code,second_coder_code,evidence_source,evidence_location,evidence_quote
+A1,NCT02251431,A: no posted analysis,Non-industry,Baylor Research Institute,PHASE3,57,Type 2 Diabetes Mellitus; Chronic Kidney Disease; Left Ventricular Diastolic Dysfunction,Galectin-3,,UNADJ,UNCLEAR,human coder,NA,"Univariate statistics will be reported in means with standard deviations
+or counts with proportions as appropriate with comparisons by one-way analysis of variance or
+Chi-square (Exact) for dichotomous variables. Bivariate statistics will include Pearson’s
+correlation for continuous variables. Those subjects on insulin at baseline will be considered an
+a priori subgroup for analysis."
+A4,NCT03817580,A: no posted analysis,Industry,"Professional Disposables International, Inc.",PHASE3,170,Bacterial Microflora Reduction,Change in Bacterial Microflora on the Inguinal Area,,ADJ,ADJ,human coder,NA,"A linear regression model for each body area (abdomen and groin) and each posttreatment sampling time point of immediate efficacy (30 seconds and 10 minutes
+post-application) will be used. In the model, the dependent variable used will be the
+post-treatment bacterial count (log10 CFU/cm2
+) and predictors will be the treatment
+as a fixed effect and the Baseline as a covariate. The ATE corrected for Baseline will
+be estimated from the model and compared to non-inferiority criteria."
+A5,NCT02984644,A: no posted analysis,Non-industry,The University of Texas Health Science Center at San Antonio,PHASE3,30,Type II; Diabetes,Measurement of the Change in Plasma Glucose (mg/dL): Study 1,,UNADJ,UNCLEAR,human coder,NA,"The glucosuria-stimulated increase in EGP will be compared among the three studies with
+ANOVA"
+A6,NCT02819284,A: no posted analysis,Industry,"Kala Pharmaceuticals, Inc.",PHASE3,909,Dry Eye Syndromes; Keratoconjunctivitis Sicca,Change From Baseline/Visit 2 (Day 1) in Bulbar Conjunctival Hyperemia at Visit 4 (Day 15),,ADJ,NO_METHODS,human coder,NA,"Need to go to FDA site
+
+All primary endpoints were analyzed using the analysis of covariance (ANCOVA) model with
+baseline value as covariate and treatment group and the randomization strata as fixed factors. In
+the Phase 2 study, the two primary endpoints were tested hierarchically (sign first and symptom
+second). In Study 006, the four primary endpoints were tested using the parallel gatekeeping
+method with recycling unspent α, details of this method are presented in Appendix 3. In Study
+007, the two primary endpoints were tested using the Bonferroni correction. In Study 011, the two
+primary efficacy endpoints were tested using the Hochberg step-up procedure."
+A9,NCT04036253,A: no posted analysis,Industry,Bio Sidus SA,PHASE3,43,Anemia of Chronic Kidney Disease,Efficacy Evaluation Through Change in Hemoglobin Levels,,ADJ,UNCLEAR,human coder,NA,"Inferential statistics will be performed through intergroup analysis analysis using ANCOVA
+covariance analysis comparing each treatment group (patients treated with HEMAX PFS versus those
+treated with EPREX/ ERYPO®) or the statistical “t” Student test for independent samples considering
+5% significance level.
+An additional intragroup analysis evaluating the variations in hemoglobin (increase from baseline to
+the average of the visits between weeks 8 and 12) adjusted for the baseline value, using a
+significance level of 5% will be performed"
+A12,NCT02585843,A: no posted analysis,Non-industry,Columbia University,PHASE2/PHASE3,20,Heart Failure,Change in Body Weight,,EXCLUDE,UNADJ,human coder,NA,NA
+A13,NCT03422198,A: no posted analysis,Non-industry,University of Utah,PHASE3,188,Endometrial Clear Cell Adenocarcinoma; Endometrial Endometrioid Adenocarcinoma; Endometrial Serous Adenocarcinoma,Change in Quality of Life From Baseline to 1 Month,,UNADJ,UNADJ,human coder,NA,A two sample t test will be used for the primary analysis
+A14,NCT03150589,A: no posted analysis,Industry,"Samsung Bioepis Co., Ltd.",PHASE3,705,Age-Related Macular Degeneration,Change From Baseline in Best Corrected Visual Acuity (BCVA),,ADJ,ADJ,human coder,NA,"an analysis of covariance model with the baseline BCVA as a
+covariate and region (or pooled centres) and treatment group as factors"
+A15,NCT03537014,A: no posted analysis,Industry,Resilient Pharmaceuticals,PHASE3,100,Posttraumatic Stress Disorder,Change From Baseline to Primary Endpoint in Clinician Administered PTSD Scale for DSM-V (CAPS-5),,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.18; sap.txt p.19,"model are the continuous baseline CAPS-5 Total Severity Score and the binary variable
+[...]
+model CAPS = X T X*T Baseline_CAPS DS Site / s DDFM=SATTERTH ;"
+A17,NCT04314362,A: no posted analysis,Industry,Azura Ophthalmics,PHASE2/PHASE3,32,Meibomian Gland Dysfunction,Primary Efficacy for MGD: Change From Baseline to Month 3 in Meibomian Gland Secretion Score (MGS),,UNADJ,UNADJ,human coder,NA,"In general, continuous data will be summarized with descriptive statistics (number of patients,
+mean, standard deviation, median, minimum, and maximum) and will be analyzed using analysis
+of variance (ANOVA) techniques or 2-sample t-tests for between-group comparisons, and paired
+t-tests for within-group analyses. Categorical variables will be summarized by sample size (N),
+frequency count, and percent, and they will be analyzed using Pearson’s chi-square test or Fisher’s
+exact test (if the expected cell count is less than 5 in 25% or more of the cells). Ordinal variables
+will be analyzed using the Cochran-Mantel-Haenszel (CMH) or the Wilcoxon rank-sum test for
+between-treatment comparisons and the sign-rank test for within-treatment comparisons"
+A18,NCT03439254,A: no posted analysis,Industry,Intercept Pharmaceuticals,PHASE3,919,Compensated Cirrhosis; Nonalcoholic Steatohepatitis,OLE Phase: Change From Baseline to Month 12 in Liver Stiffness Measurement (LSM),,EXCLUDE,DESCRIPTIVE,human coder,NA,NA
+A20,NCT01959347,A: no posted analysis,Non-industry,NICHD Pelvic Floor Disorders Network,PHASE3,480,"Urinary Incontinence, Stress; Urinary Incontinence, Urge",Change From Baseline UDI Total Score,,UNADJ,UNADJ,human coder,NA,"Indicator variables for the study stratification factors of site and severity of baseline UUI (with a
+cut-off of ≥4 urge incontinence episodes on 3-day diary) will be included as covariates in most
+efficacy analyses performed for this study (details in section 9). Additionally, demographic and
+baseline characteristics for subjects and clinicians will be compared between study arms using
+analysis of covariance techniques for continuous measures, Mantel-Haenszel mean score test
+using standardized midrank scores for ordinal measures, and Cochran Mantel-Haenszel chisquare tests for general association for categorical measures. If sample sizes allow, these analyses
+will control for the study stratification factors. If these analyses suggest that substantial
+differences exist among arms, the use as covariates of these parameters on which the arms differ
+will be explored in secondary exploratory analyses of the efficacy data."
+A21,NCT04738123,A: no posted analysis,Industry,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",PHASE3,256,Schizophrenia; Schizophrenia; Psychosis,Change From Baseline in Positive and Negative Syndrome Scale (PANSS) Total Score at Week 5,,ADJ,ADJ,human coder,NA,"
+change from baseline to Week 5 in PANSS positive score, PANSS negative score, PANSS
+Negative Marder Factor score, CGI-S, and percentage of PANSS responders will be performed
+only if the primary endpoint is significant at the 0.05 alpha level (P ≤ 0.05), and testing would
+continue through a pre-ordered list of key secondary efficacy endpoints. If at any point P > 0.05,
+then formal statistical testing would stop. This will control the overall Type 1 error rate across all
+hypotheses/endpoints being tested. Table 7 outlines the testing procedure.
+Table 7 Statistical Testing Procedure
+KarXT vs Placebo
+1. Change from baseline in PANSS total score at Week 5
+2. Change from baseline in PANSS positive score at Week 5
+3. Change from baseline in PANSS negative score at Week 5
+4. Change from baseline in PANSS Negative Marder Factor score at Week 5
+5. Change from baseline in CGI-S score at Week 5
+6. Percentage of PANSS responders (a 30% change in PANSS total score) at Week 5
+14.4 Efficacy Analysis
+Analysis of the Primary Efficacy Endpoint
+The primary efficacy endpoint of the study is the change from baseline in PANSS total score at
+Week 5. The difference between KarXT and placebo at Week 5 will be estimated using a mixed
+model for repeated measures (MMRM). The model will include the change from baseline
+PANSS total scores at Week 2, Week 3, Week 4, and Week 5 as the response. The treatment
+difference at Week 5 will be estimated using contrasts. The MMRM will include the treatment
+group (KarXT or placebo), visit, and the interaction between the treatment group and visit as
+fixed factors. Site, age, sex, and baseline PANSS total score will be used as covariates in the
+model. Low-enrolling sites will be pooled, if necessary, for modeling purposes. The algorithm
+for pooling sites will be specified in the SAP."
+A22,NCT00799812,A: no posted analysis,Industry,C. R. Bard,PHASE3,335,Topical Antisepsis,log10 Reductions From Baseline for Each Test Parameter in CFU (Colony Forming Unit)/cm2 on Inguinal and Abdominal Sites,,ADJ,ADJ,human coder,NA,"Differences between the test products will be evaluated at the 10-minute and
+6-hour post treatment evaluations using analysis of covariance techniques with
+the average combined screening baseline and treatment day baseline log 10 CFU
+as the covariate"
+A23,NCT03359811,A: no posted analysis,Non-industry,M.D. Anderson Cancer Center,PHASE3,75,Peritoneal Cancer,Efficacy of TEA vs 4Q-TAP in QoR at Postoperative Day (POD)2,,UNCLEAR,UNADJ,human coder,NA,"Change scores within treatment arms will be
+summarized using the mean and 95%CIs. Linear regression analysis will be
+used to assess QoR-15 change scores between treatment arms while adjusting
+for select covariates of interest."
+A24,NCT05874037,A: no posted analysis,Non-industry,Washington University School of Medicine,PHASE2/PHASE3,191,Long COVID,Change in Total Symptom Scores,,UNADJ,UNADJ,second coder (verified quote; same code),sap.txt p.12; sap.txt p.13,"Appropriate contrasts in the mixed effect model will then compute the average across the weeks in the placebo group during the lead-in period and for the endpoint period weeks in order to estimate the average change. Similarly, the average in the treatment group will be estimated.
+[...]
+In the models, we will also include covariates sex and participation type (in-person vs remote) since these variables were stratified in the randomization protocol."
+A25,NCT02067975,A: no posted analysis,Non-industry,"University of Maryland, Baltimore",PHASE2/PHASE3,93,Schizophrenia,Change in Verbal Memory Scores From Baseline to 4 Hours Post-Treatment,,ADJ,ADJ,human coder,NA,"Analysis plan: To facilitate comparison of the magnitude of effects across the six
+cognitive tests from the MCCB, we will utilize the MCCB T-scores for each test. For each
+cognitive measure, we will fit a mixed model for repeated measures ANCOVA: poststudy drug score on i-th day = pre-study drug score on i-th day +treatment on i-th day +
+day + treatment x day, where day (=1,2) is an indicator of whether the scores were
+collected on the first or second day of testing."
+A26,NCT02936843,A: no posted analysis,Non-industry,University of Michigan,PHASE2/PHASE3,61,Type 1 Diabetes; Peripheral Neuropathy,Skin Biopsy - Intraepidermal Nerve Fiber Density (IENFD) - Distal Thigh,,ADJ,ADJ,human coder,NA,"A general linear model will be fitted to the change in IENFD score with factors for treatment
+group, baseline HbA1c (≤8.0 or >8.0%), and baseline IEFND as fixed covariates."
+A27,NCT03263494,A: no posted analysis,Non-industry,Jaeb Center for Health Research,PHASE3,153,Type 1 Diabetes Mellitus,Change in HbA1c From Baseline to 26 Weeks Adjusted for Baseline,,ADJ,ADJ,human coder,sap.txt p.61; sap.txt p.61,"Primary analysis will be done using direct likelihood. A longitudinal linear regression model
+will be fit with the central laboratory HbA1c value at baseline, 13 weeks and 26 weeks as the
+dependent variable.
+[...]
+This model adjusts for
+baseline HbA1c by forcing the treatment groups to have the same mean value at baseline."
+A28,NCT05126901,A: no posted analysis,Industry,Shield Therapeutics,PHASE3,65,Anemia; Iron-deficiency,Change in Hemoglobin Concentration,,ADJ,ADJ,human coder,NA,"The efficacy of ferric maltol will be assessed via the change in Hb concentration from baseline
+to Week 12 using a mixed model for repeated measures (MMRM) approach. The analysis will
+include fixed effects for treatment, visit, and treatment-by-visit interaction, along with a covariate
+of the baseline value as a continuous covariate."
+A29,NCT03761784,A: no posted analysis,Industry,"Sol-Gel Technologies, Ltd.",PHASE3,424,Acne Vulgaris,Change From Baseline in Inflammatory Lesion Counts on the Face at Week 12,,ADJ,ADJ,human coder,NA,"Baseline lesion count will be a covariate for the primary efficacy endpoint for acne lesion counts.
+No other covariates are planned to be used in the analyses for this study."
+A30,NCT03984188,A: no posted analysis,Non-industry,University of Miami,PHASE3,100,COPD; COPD Exacerbation; COPD Exacerbation Acute,Change in St. George Respiratory Questionnaire (SGRQ) Scores,,ADJ,ADJ,human coder,NA,"From paper: https://onlinelibrary.wiley.com/doi/10.1111/j.1440-1843.2006.00897.x,
+""The differences between treatment groups in change from baseline lung function and baseline SGRQ scores were estimated by an analysis of covariance (ancova) adjusting for baseline values and age"""
+A31,NCT02946073,A: no posted analysis,Industry,Braeburn Pharmaceuticals,PHASE3,1053,Chronic Lower Back Pain; Chronic Pain,Change From Baseline in Weekly Average of (Daily) Average Pain Intensity (WAAPI) and the Primary Timepoint Will be Week 12 of the Double-Blind Phase.,,ADJ,ADJ,human coder,NA,"WAAPI over time will be performed by longitudinal data analysis using mixed-model repeated measures
+(MMRM) methods. All post-randomization baseline observations will be utilized; missing values will
+remain as missing (i.e. no attempt will be made to impute missing values, and only observed values will
+be used in the data analysis). The model will include treatment, post-baseline weeks, treatment by week
+interaction as fixed effects, and baseline WAAPI as the covariate."
+A32,NCT05683249,A: no posted analysis,Industry,"Neurocentria, Inc.",PHASE2/PHASE3,223,ADHD,Change From Baseline in Permanent Product Measure of Performance (PERMP) - Number of Math Problems Answered Correctly (PERMP-C),,ADJ,ADJ,human coder,NA,"Summary statistics (mean, SD, median, minimum, maximum) for the primary efficacy endpoint
+will be reported for the change from Baseline to Week 6 for each of the treatment groups. The
+primary efficacy endpoint will be analyzed using a restricted maximum likelihood (REML)-
+based mixed model for repeated measures (MMRM) with fixed effects for treatment group
+(NRCT-101SR and placebo), time (Week 3 and Week 6), the treatment-by-visit interaction; sex
+and baseline PERMP-C value will be included as a fixed covariates and site (possibly pooled) as
+a random effect."
+A33,NCT04864834,A: no posted analysis,Industry,Sandoz,PHASE3,485,Neovascular Age-related Macular Degeneration,Best-Corrected Visual Acuity (BCVA) Will be Assessed Using the ETDRS Testing Charts at an Initial Distance of 4 Meters. The Change From Baseline in BCVA in Letters is Defined as Difference Between BCVA Score Between Week 8 and Baseline.,,ADJ,ADJ,human coder,NA,"ANCOVA will be performed, and the model will include treatment as a factor, and Baseline
+BCVA and age as continuous covariates"
+A34,NCT03292640,A: no posted analysis,Industry,"Dr. Reddy's Laboratories Limited, India",PHASE3,547,Acne Vulgaris,Absolute Change in the Inflammatory Lesion Counts on the Face,,ADJ,ADJ,human coder,NA,"Change in inflammatory lesion counts on the face from baseline to Week 12 – will be
+analyzed using a two-way analysis of covariance (ANCOVA) model with factors of
+treatment group, site/analysis center, treatment*center interaction, baseline IGA and a
+covariate of baseline inflammatory lesion count."
+A35,NCT03331185,A: no posted analysis,Non-industry,University of Manitoba,PHASE2/PHASE3,26,Alveolar Bone Loss; Tooth Loss,Overall Horizontal Change in Alveolar Ridge Width,,UNADJ,UNCLEAR,human coder,NA,"To compare groups at T1 and T2, independent
+samples t-tests were used"
+A36,NCT03717194,A: no posted analysis,Non-industry,Soo Lim,PHASE3,102,Type2 Diabetes; Heart Failure,Left Ventricular Global Longitudinal Strain (LVGLS),,UNADJ,UNADJ,human coder,NA,"Only includes baseline in case of significant pre differences:
+
+For echocardiographic parameters with significant or borderline differences at baseline, an Analysis of Covariance (ANCOVA) model, adjusted for baseline values, was employed to provide accurate estimates of treatment effects."
+A37,NCT03037931,A: no posted analysis,Industry,"American Regent, Inc.",PHASE3,3065,Heart Failure; Iron-deficiency,Change in 6MWT (Six Minute Walk Test) Distance,,UNADJ,UNADJ,human coder,NA,"The main comparison will be conducted using the Wilcoxon-Mann-Whitney test. The null
+hypothesis being tested is that a randomly chosen participant in the treatment arm is equally likely
+to be ranked better or worse than a randomly chosen participant in the control group. The twosided alternative is that the participant is not equally likely to be ranked better or worse. In
+addition to performing the test we will estimate the probability that a participant in the treatment
+arm has a better rank than a participant in the control arm and its corresponding confidence
+interval."
+A38,NCT01642901,A: no posted analysis,Non-industry,Thomas Jefferson University,PHASE3,16,Spinal Cord Injury,Change in Areal Bone Mineral Density at Hip,,ADJ,ADJ,human coder,NA,"Fixed effects will
+be included for treatment assignment, time, treatment by time interaction, and baseline BMD level"
+A39,NCT05514535,A: no posted analysis,Industry,Novo Nordisk A/S,PHASE3,573,"Diabetes Mellitus, Type 2; Obesity",Change in Glycated Haemoglobin (HbA1c) [Noninferiority],,ADJ,ADJ,human coder,NA,"For each group an analysis of covariance (ANCOVA) with SGLT-2 inhibitor use (Y/N) and region
+as factors and baseline HbA1c as a covariate will be fitted to the observed end of treatment values."
+A41,NCT04298229,A: no posted analysis,Non-industry,Vanderbilt University Medical Center,PHASE3,240,"Heart Failure; Diabetes Mellitus, Type 2","Cumulative Change in Weight (Kilograms) Per 40mg of IV Furosemide Equivalents, Adjusted for Baseline Weight",,ADJ,ADJ,human coder,NA,"Adjusting covariates will be pre-specified and include baseline weight. Baseline weight will be fit with
+restricted cubic splines with 3 knots to relax the linearity assumptions."
+A42,NCT02455336,A: no posted analysis,Non-industry,VA Office of Research and Development,PHASE2/PHASE3,23,Spinal Cord Injury; Dyslipidemia,Triglyceride Concentration (Percent Change From Baseline),,UNADJ,UNADJ,human coder,NA,"Separate 2 (group: treatment, control) X 3 (visit: baseline, Mo2,
+Mo4) mixed-model repeated measures ANOVA (RMANOVA) will be performed to determine
+if differences were present for serum lipoprotein profile [e.g., HDL-C, LDL-C, VLDL-C, TG,
+TC], glucose, insulin, and the TG/HDL-C, LDL-C/HDL-C and TC/HDL-C ratios."
+A44,NCT03289650,A: no posted analysis,Non-industry,Lorenzo Gallon,PHASE3,29,End Stage Renal Disease; Rejection of Renal Transplant,Change in Kidney Transplant Function From 2 Weeks Post Transplant Through 12 Months Post Transplant,,UNADJ,UNADJ,human coder,NA,"For the primary objective, we hypothesize that subjects receiving LCP-Tacro/Envarsus® XR
+will exhibit significantly greater graft function and lower frequency / abundance of AlloSeq
+pre-identified donor-reactive T cell clones in the graft, peripheral blood and /or urine at 3 and
+12 month post-transplant as compared to the standard of care tacrolimus group. A variety of
+covariance structures (first order regressive, compound symmetry, Toeplitz, variance
+components, unstructured) will be carefully examined and compared using the best fitting
+statistics, such as Akaike’s Information (AIC) and Bayesian Information Criteria (BIC). These
+statistics are likelihood functions and can be compared across models. If, in spite of
+randomization, distributions of subjects’ baseline characteristics are found to be different
+between the two experimental groups, these variables will be entered as covariates in the
+statistical analysis."
+A46,NCT03069677,A: no posted analysis,Non-industry,University of Pennsylvania,PHASE3,160,Anxiety; Peripheral Nerve Block,Change in STAI-6 Scores From Post to Pre.,,UNADJ,UNADJ,human coder,NA,"Repeated measurements (STAI-6 scores) will be analyzed by using the t-test or Mann-Whitney U-test as
+appropriate."
+A47,NCT05178810,A: no posted analysis,Industry,Ferrer Internacional S.A.,PHASE3,313,Amyotrophic Lateral Sclerosis,Change From Baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale - Revised (ALSFRS-R) Score After 48 Weeks.,,ADJ,ADJ,human coder,NA,"The model will include factors for treatment, time, treatment-by-time interaction, the stratification factor concomitant use of riluzole (yes/no), baseline ALSFRS-R score and the stratification factor slope of disease progression as fixed effects"
+A48,NCT03772665,A: no posted analysis,Industry,Kubota Vision Inc.,PHASE3,194,Stargardt Disease,"Mean Rate of Change in Total Area of Macular Atrophy, as Measured by Fundus Autofluorescence (FAF)",,UNADJ,NO_METHODS,human coder,NA,"These estimates
+are based on using a Student’s t-test and assuming a common
+standard deviation of 0.90 mm2
+per year and a 0.049 two-sided
+significance leve"
+A49,NCT03554018,A: no posted analysis,Non-industry,Montefiore Medical Center,PHASE3,120,Low Back Pain,Change in Functional Impairment as Measured by the Roland Morris Disability Questionnaire,,UNADJ,UNADJ,human coder,NA,"An intention-to-treat analysis will be performed among all patients for whom primary outcome data is
+available. The primary outcome will be a comparison of the change in RMDQ between baseline and
+one week. The mean difference between groups will be reported with 95%CI—if this 95%CI does not
+cross zero, the result will be considered statistically significant. For patients with missing 7 day followup data, we will perform two sensitivity analyses in which we assume universally good outcomes
+among all patients with missing data in one arm and universally bad arms among those with missing
+data in the other; we will the reverse these assumptions. Secondary outcomes will be reported as rates
+with 95%CI. The between group difference will be reported with 95%CI. A per protocol efficacy
+analysis will be conducted among those patients who use the investigational medication at least once"
+A50,NCT03463915,A: no posted analysis,Non-industry,"Olivia Cardenas-Trowers, M.D.",PHASE3,90,Interstitial Cystitis; Bladder Pain Syndrome,Change From Baseline in Treatment Response as Measured by the Total Score on the O'Leary-Sant Questionnaire,,UNADJ,UNADJ,human coder,NA,"The data will be analyzed in consultation with a department-committed biostatistician
+utilizing SPSS statistical software. Categorical variables (e.g. 'yes"" to certain questions
+on the PFDI) will be compared using chi-square tests (or Fisher's exact test when
+appropriate). Continuous variables (such as primary outcome) will be compared using ttests, and changes in continuous outcomes over time (e.g. change from baseline to 8-
+week O'Leary-Sant score) will be compared with paired t-tests. A regression analysis
+will be performed to determine the impact of various relevant cofactors (e.g. patient age,
+presence of other chronic disorders, level of OAB symptoms) on the relationship between
+group assignment and treatment outcomes."
+A53,NCT02688985,A: no posted analysis,Industry,"Genentech, Inc.",PHASE3,131,"Relapsing Multiple Sclerorsis; Multiple Sclerosis, Primary Progressive",Change in Levels of NfL (Neurofilament Light) in CSF From Treatment Baseline to Post-Treatment With Ocrelizumab,,EXCLUDE,EXCLUDE,human coder,"NCT02688985_SAP_001.pdf p.16 (s4.4.1, OCR)","For RMS cohort arm 1-3, the following values at treatment baseline and post-baseline visits, and changes and percent changes from treatment baseline to post-baseline visits will be summarized by arm: Levels of NfL in CSF; Number of CD19 + B cells in CSF; Number of CD3+T cells in CSF"
+A55,NCT02367521,A: no posted analysis,Non-industry,Johns Hopkins University,PHASE2/PHASE3,70,TBI Depression,Mean Clinical Global Improvement- Severity/Improvement Scale Score (CGI-I/CGI-S),,UNADJ,UNADJ,human coder,NA,controlling for baseline variables found to be statistically significant between the two groups
+A56,NCT04144413,A: no posted analysis,Industry,Santen SAS,PHASE3,350,Dry Eye Disease With Severe Keratitis,The Correlation Between Mean Change From Baseline in Corneal Fluorescein Staining (CFS) Score and Symptom Assessment iN Dry Eye (SANDE) Symptoms Score at Each Visit.,,EXCLUDE,EXCLUDE,human coder,NA,NA
+A57,NCT03946111,A: no posted analysis,Non-industry,Yale University,PHASE2/PHASE3,3,Binge-Eating Disorder; Obesity,Change in Binge-Eating Frequency,,EXCLUDE,UNADJ,human coder,NA,NA
+A59,NCT05219968,A: no posted analysis,Industry,Lyra Therapeutics,PHASE3,196,Chronic Sinusitis; Chronic Rhinosinusitis (Diagnosis),Change From Baseline (CFBL) in the 7-day Average Composite Score of 3 Cardinal Symptoms (3CS) in Participants Without Nasal Polyps.,,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.27; sap.txt p.27,"The primary analysis to test difference between LYR-210 and sham in the mean change from baseline in 3CS score at week 24 will be performed on the ITT Analysis Set without nasal polyp using a mixed model with repeated measures (MMRM).
+[...]
+The MMRM will use change from baseline as the dependent variable, and include the fixed, categorical effects of treatment, visit, tteatment-by-visit interaction, and covariates of baseline score and baseline score-by-visit interaction."
+A60,NCT03751631,A: no posted analysis,Industry,Eyenovia Inc.,PHASE3,70,Mydriasis,Change in Pupil Diameter From Baseline,,ADJ,ADJ,human coder,NA,model deltaPD = subject*eye period treatment carry baselinePD iris / s;
+A61,NCT05487300,A: no posted analysis,Non-industry,University of Utah,PHASE2/PHASE3,40,Parkinson Disease; Orthostatic Hypotension,Change in Systolic Blood Pressure From Supine to Tilt at 3 Minutes,,UNADJ,UNADJ,human coder,NA,"Summary statistics will be used to describe demographic and clinical variables. A sample size
+of 40 will achieve a power of 80% and a level of significance of 5%, for detecting a mean of 8
+mmHg in ΔSBP-3’ between the ON and OFF states with a within subject standard deviation of
+20 mmHg based on published data on the effect of levodopa on supine and standing blood
+pressure in people with PD. The main statistical analysis will be conducted using mixedeffects regression models (linear mixed models), which will allow for the correlation of
+repeated measures within subjects. The response variable in our models will be ΔSBP-3’, and
+the primary predictors will be the ON vs. OFF levodopa state and the period (visit 2 versus
+visit 3). A random intercept will be included for each subject to account for the within-subject
+correlation. For analyses of secondary outcomes, we will fit a mixed effect model and adjust
+the p value for multiple comparisons using the Hochberg multiple comparison procedure.
+Changes in blood pressure and heart rate with active standing and indices of baroreflex
+cardiovagal and sympathetic noradrenergic function OFF levodopa will be compared between
+PD+OH and PD−OH with Student t tests."
+A62,NCT03761849,A: no posted analysis,Industry,Hoffmann-La Roche,PHASE3,899,Huntingtons Disease,Change From Baseline in the Composite Unified Huntington's Disease Rating Scale (cUHDRS) Score-Z Score,,ADJ,ADJ,human coder,NA,"4.4.1 Covariate Adjustment
+Unless otherwise noted, analyses of efficacy endpoints (primary, secondary, and
+exploratory) will include the following covariates in the model:
+ Treatment: Placebo, RO7234292 Q8W, and RO7234292 Q16W
+ CAG at baseline
+ CAG-Age Product (CAP) at baseline (defined as (CAG-33.66)*age)
+ Age at baseline
+For continuous endpoint the baseline of the endpoint will also be included in the model
+unless stated otherwise"
+A63,NCT03937882,A: no posted analysis,Industry,"ReGenTree, LLC",PHASE3,700,Dry Eye Syndromes; Dry Eye,Change From Baseline in Inferior Corneal Staining Change From Pre-CAE®(Controlled Adverse Environment) to Post-CAE® at Day 15 (Visit 4) Using the Ora Calibra® Scale,,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.23; sap.txt p.24; sap.txt p.25,"Changes from baseline in pre­CAE® to post­CAE® change in inferior corneal fluorescein staining will be compared between 0.1% RGN­259 and placebo using an analysis of covariance (ANCOVA) model that adjusts for baseline pre­CAE® to post­CAE® change and study site.
+[...]
+MODEL CFB = SITE BASELINE TREATMENT / SOLUTION COVB;
+[...]
+BASELINE is the baseline pre­CAE® to post­CAE® change in inferior corneal fluorescein staining score in the study eye"
+A64,NCT02637427,A: no posted analysis,Non-industry,"Rutgers, The State University of New Jersey",PHASE3,57,Blood Coagulation Disorders; Hemorrhage,Change in Hemoglobin Level,,UNADJ,UNADJ,human coder,NA,"The change in hemoglobin level will be compared
+according to assigned plasma strategy using a Wilcoxon rank sum test with an alpha level of
+0.05."
+A65,NCT03087773,A: no posted analysis,Non-industry,Medical University of Graz,PHASE3,476,Acute Myocardial Infarction,Changes of Nt-proBNP (N-terminales Pro Brain Natriuretic Peptide) Levels,,ADJ,ADJ,human coder,NA,"The primary efficacy endpoint is the change in NT-proBNP from baseline to week 26. This
+primary endpoint will be analysed on the ITT population using a linear mixed effect model
+(LMEM) where the dependent variable is the NT-proBNP and the fixed effects are treatment,
+visit, treatment by visit interaction, the stratification factors Sex andT2DM and the level of
+NT-proBNP at baseline."
+A66,NCT03737240,A: no posted analysis,Non-industry,Emory University,PHASE3,145,Diabetes Mellitus,Change in Hemoglobin A1c (HbA1c),,UNADJ,UNADJ,human coder,NA,"This is a randomized, open-label study. We will first compare the primary outcome (i. e.
+885 change in HbA1c from baseline to after 26 weeks of treatment) between the two study groups
+886 using nonparametric and parametric two-sample tests, such as Wilcoxon tests and t-tests. A
+887 logarithm transformation may be employed to make the data better conform to the normality
+888 assumption. We will apply standard variable selection and model checking procedures to decide
+889 the final model."
+A67,NCT03691844,A: no posted analysis,Industry,Amzell,PHASE2/PHASE3,444,"Osteoarthritis, Knee",WOMAC Pain Sub-score,,ADJ,ADJ,human coder,NA,"The analysis will include covariates of baseline value (WOMAC pain sub-score),
+treatment, timepoint, sex, country, the subject characteristic of unilateral/bilateral knee OA at
+baseline (defined by whether one or both knees meet the requirements for target knee selection)
+and treatment-by-timepoint interaction."
+A69,NCT04499924,A: no posted analysis,Industry,Seagen Inc.,PHASE2/PHASE3,17,Gastric Adenocarcinoma; Gastroesophageal Junction Adenocarcinoma; Esophageal Adenocarcinoma,Maximum Percentage Change From Baseline in Weight,,EXCLUDE,EXCLUDE,human coder,NA,NA
+A71,NCT05062330,A: no posted analysis,Industry,"Aldeyra Therapeutics, Inc.",PHASE3,361,Dry Eye,Schirmer Test Mean Change From Baseline,,ADJ,ADJ,human coder,sap.txt p.37; sap.txt p.header,"10.4.5 Primary Efficacy Analysis
+[...]
+The least squares mean (standard error) was derived from a mixed model repeated measures analysis of change from baseline, with baseline as a covariate, and time point and treatment group as factors."
+A73,NCT05569174,A: no posted analysis,Industry,Novartis Pharmaceuticals,PHASE3,62,Tendinopathy,Change From Baseline in the Western Ontario Rotator Cuff (WORC) Patient Reported Outcome (PRO) Percentage Score at Week 24,,ADJ,ADJ,human coder,NA,"The primary endpoint (change from Baseline in WORC percentage score at Week 24) will be
+analyzed by a mixed model for repeated measures (MMRM) including all WORC scores
+available. Between-treatment differences in the change from Baseline in WORC percentage
+score will be evaluated using MMRM with treatment group and analysis visits (up to week 24)
+as factors, and Baseline WORC percentage score as continuous covariate."
+A74,NCT02325466,A: no posted analysis,Non-industry,Icahn School of Medicine at Mount Sinai,PHASE3,70,Peripheral Artery Disease; Type 2 Diabetes,Mean Change in Low Shear Blood Viscosity,,UNADJ,UNADJ,human coder,NA,"All statistical analyses will be performed using SAS (Statistical Analyses System, Cary, NC).
+Our statistical considerations assume that there is no carryover effect between treatments. In
+order to verify this assumption, dependent t-tests will be conducted to compare day 1 and
+week 6 measures of blood viscosity, and dependent t-tests will be conducted to compare day 1
+and week 12 measures for blood viscosity."
+A75,NCT04123405,A: no posted analysis,Industry,Sandoz,PHASE3,944,Rhinosinusitis,"Mean Change From Baseline in the Daily Major Symptom Score (MSS) Over the Entire Treatment Period, Full Analysis Set",,ADJ,ADJ,human coder,NA,"proc glm data=primary;
+class treatment center;
+model mss=treatment center baseline_mss;
+estimate 'Group X vs D' treatment 1 -1 ;
+where treatment='X' or treatment='D';
+run;
+The analysis wil"
+A76,NCT02497001,A: no posted analysis,Industry,"Pearl Therapeutics, Inc.",PHASE3,1902,COPD,FEV1 AUC0-4,,ADJ,ADJ,human coder,NA,"The model will include treatment, visit, treatment by visit interaction, and ICS use
+at Screening as categorical covariates and baseline FEV1, baseline eosinophil count, and percent
+reversibility to Ventolin HFA as continuous covariates."
+A77,NCT01934972,A: no posted analysis,Non-industry,University of Arizona,PHASE3,30,Bipolar Disorder,Change From Baseline in Cognitive Functioning,,UNADJ,UNADJ,human coder,NA,"The interaction between time (i.e., baseline vs. 6-month)
+and treatment condition (DCS vs. placebo) on our primary
+outcome variable (MCCB composite cognition score) will
+be assessed using a repeated measures ANOVA"
+A78,NCT06175273,A: no posted analysis,Non-industry,Corey Hawes,PHASE2/PHASE3,20,Pediatric Cancer; Nutrition Related Cancer; Nutrition Aspect of Cancer,Body Composition,,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.2; sap.txt p.2,"Changes in weight and muscle parameters from baseline to follow-up (3 and 6 months) were summarized as mean change ± standard deviation and analyzed using paired Wilcoxon signed-rank tests.
+[...]
+Given the pilot nature of this randomized controlled trial (N=17), the primary focus was on estimating effect sizes and assessing feasibility trends alongside hypothesis testing."
+A79,NCT03764735,A: no posted analysis,Industry,"Mitotech, SA",PHASE3,452,Dry Eye Syndrome,Central Corneal Staining Change From Baseline,,UNADJ,UNCLEAR,human coder,NA,"Redacted in SAP, but from paper:
+Two-sided two-sample t tests were calculated for levels of significance. A level of statistical significance of 0.05 was used for differences between the SkQ1 treatments and placebo. Wilcoxon rank sum tests were used to compare each dose of SkQ1 ophthalmic solution and placebo and for count or rank-based data, including symptom scores at individual time points.
+https://link.springer.com/article/10.1007/s12325-015-0274-5"
+A80,NCT03168321,A: no posted analysis,Industry,"Bausch Health Americas, Inc.",PHASE3,813,Acne Vulgaris,Absolute Change in Mean Lesion Counts at Week 12,,ADJ,ADJ,human coder,NA,"Tests of lesion count superiority will be based on an ANCOVA with factors of treatment and
+analysis center and the respective Baseline lesion count as a covariate or on ranked data submitted to an
+ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a
+covariate"
+A81,NCT03160521,A: no posted analysis,Industry,Rovi Pharmaceuticals Laboratories,PHASE3,438,Acute Schizophrenia,PANSS Total Score Mean Change From Baseline to Endpoint,,ADJ,ADJ,human coder,NA,"An MMRM will be fitted for patients in the mITT population with country where enrolled, visit,
+treatment, and treatment-by visit interaction as fixed effects and baseline PANSS total score as a
+covariate"
+A82,NCT05286762,A: no posted analysis,Industry,Cingulate Therapeutics,PHASE3,103,ADHD; Attention Deficit Hyperactivity Disorder; ADHD - Combined Type,The Primary Efficacy Analysis Will Analyze the Mean Change From Baseline (Pre-dose) at Visit 2 of Attention Deficit Hyperactivity Disorder Rating Scale 5 (ADHD-RS-5) Scores to ADHD-RS-5 at Visit 8.,,ADJ,ADJ,human coder,NA,"The estimate of the difference between CTx-1301 (active) and placebo will be analyzed using
+a mixed-effects model for repeated measures (MMRM) with change from baseline as the
+dependent variable, visit, treatment group, age group, and the interaction of visit and treatment
+group as fixed effects with baseline ADHD-RS-5 as a covariate."
+A83,NCT03204786,A: no posted analysis,Non-industry,Stanford University,PHASE2/PHASE3,157,Autism; Autism Spectrum Disorder; ASD,"Change From Baseline in Parent Rated Social Responsiveness Scale, Second Edition (SRS-2) Total Scores During Treatment.",,ADJ,ADJ,human coder,NA,"Cited this paper, which looks like it controls for baseline:
+https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sim.5728"
+A84,NCT06103188,A: no posted analysis,Non-industry,University of Jordan,PHASE3,87,Anxiety; Preoperative Anxiety,Change in the Anxiety Score Using the Visual Analogue Score for Anxiety Between Treatment Arms,,UNADJ,UNADJ,human coder,NA,"This comparison will be conducted using either
+one-way analysis of variance (ANOVA) or the corresponding non-parametric test (e.g.Kruskal
+Wallis test), as appropriate."
+A85,NCT06854601,A: no posted analysis,Industry,Pharmasoft,PHASE3,333,Attention Deficit Hyperactivity Disorder (ADHD); Anxiety Disorders and Symptoms,"The Average Change in the Total Score Across the ""Inattention"" and ""Hyperactivity/Impulsivity"" Subscales of the Swanson, Nolan and Pelham Teacher and Parent Rating Scale (SNAP-IV) After 6 Weeks of Therapy Compared to the Baseline Level.",,UNADJ,UNADJ,human coder,NA,"The Shapiro-Wilk test will be used to assess the normality of the distribution for
+indicators with interval type of scale. Pearson's χ2
+(chi-square) exact test or Fisher's exact test
+(in case the absolute frequency of a trait is 5 or less) will be used to compare groups on
+qualitative traits.
+To test the null hypothesis of no difference between groups for qualitative features not
+specified as direct measures of efficacy (secondary endpoints) as well as qualitative measures
+of safety, testing of the null hypothesis of no difference between groups is planned using the χ2
+test or Fisher's exact test."
+A87,NCT03870880,A: no posted analysis,Industry,Rovi Pharmaceuticals Laboratories,PHASE3,215,Schizophrenia,PANSS Total Score Mean Change From Baseline to Endpoint,,EXCLUDE,EXCLUDE,human coder,NA,NA
+A91,NCT03717506,A: no posted analysis,Industry,Balmoral Medical company,PHASE3,1236,Acne Vulgaris,Mean Percent Change in the Number of Inflamed Lesions,,UNADJ,UNADJ,human coder,NA,"The percent change from Baseline at Week 12 in the inflammatory lesion
+counts and in the non-inflammatory lesion counts for each GDC 268 and
+Reference Product group will be compared against VEH group at an
+alpha=0.05 (p<0.05) in the mITT population using last observation carried
+forward (LOCF) imputation using analysis of variance (ANOVA) with
+factor of treatment in the statistical model using original percent change
+values."
+A92,NCT01302964,A: no posted analysis,Non-industry,Massachusetts General Hospital,PHASE3,30,Autism Spectrum Disorders,"Mean 10-Week Change in Pediatric Anxiety Rating Scale 5-Item Total Score, Double-blind Phase",,ADJ,ADJ,human coder,NA,"From posted results:
+
+The Pediatric Anxiety Rating Scale (PARS) is a clinician-rated instrument that assesses anxiety symptoms that are commonly associated with social anxiety, separation anxiety, and generalized anxiety disorders. Scaled score ranges form 0-25 with higher scores indicating more severe anxiety symptoms. Means were estimated using a repeated measures linear regression model with treatment group, study week (in categories), and their interaction as covariates, and assuming a common mean between treatment groups at baseline. Confidence intervals reflect a Bonferroni multiple testing correction accounting for the selection of two primary outcomes."
+A93,NCT05631626,A: no posted analysis,Industry,Cingulate Therapeutics,PHASE3,26,ADHD; ADHD - Combined Type; Attention Deficit Hyperactivity Disorder Combined,The Primary Efficacy Analysis Will Analyze the Change in PERMP Scores From Baseline (Pre-dose) at Visit 8 to Hour 16 at Visit 8.,,ADJ,ADJ,human coder,"NCT05631626_SAP_001.pdf p.20 (s8.2, OCR)",Analysis: The change from baseline between CTx-1301 (active) and placebo for the PERMP-C score will be analyzed by using an Analysis of Covariance (ANCOVA) model with treatment group as a fixed effect and baseline PERMP-C score as a covariate for the mITT population.
+A95,NCT03199469,A: no posted analysis,Industry,Astellas Gene Therapies,PHASE2/PHASE3,27,X-Linked Myotubular Myopathy,Change From Baseline in Hours of Ventilation Support at Week 24,,ADJ,EXCLUDE,human coder,NA,"The change from baseline in hours of ventilation support at Week 24 will be analyzed using a
+MMRM with treatment (low dose or high dose), time (Weeks 1, 4, 12, 16, 24, 36, and 48),
+and treatment by time interaction as fixed effects, baseline value of hours of ventilation
+support as the covariate, and within-participant repeated measure structure in the model."
+A96,NCT02534844,A: no posted analysis,Industry,Mandos LLC,PHASE2/PHASE3,56,"Niemann-Pick Disease, Type C",Parts A/B: Change From Baseline to Week 52 in 4-Item Composite Score of Niemann Pick Type C Severity Scale (NPC-SS) Score,,ADJ,ADJ,human coder,NA,"An ANCOVA, with treatment group, study part, and baseline
+NPC‐SS composite score included in the model, will be performed to test for differences in the
+change from baseline to Week 52 between VTS‐270 and sham groups in the co‐primary
+efficacy outcome measure."
+A97,NCT02992899,A: no posted analysis,Non-industry,Emory University,PHASE3,56,PostTraumatic Stress Disorder,Level of Interleukin-6 (IL6),,ADJ,UNCLEAR,human coder,NA,"An ANCOVA, with treatment group, study part, and baseline
+NPC‐SS composite score included in the model, will be performed to test for differences in the
+change from baseline to Week 52 between VTS‐270 and sham groups in the co‐primary
+efficacy outcome measure."
+A98,NCT04966741,A: no posted analysis,Industry,"Rhythm Pharmaceuticals, Inc.",PHASE3,12,Bardet-Biedl Syndrome; POMC Deficiency Obesity; PCSK1 Deficiency Obesity,Mean Percent Change From Baseline in BMI,,UNADJ,EXCLUDE,human coder,NA,"For the analysis of Mean percent change in BMI from baseline, percent changes in BMI
+from baseline over time will be summarized using descriptive statistics. Mean percent
+change in BMI from baseline over time will also be provided graphically. A 2-sided 95%
+CI with Student’s t-distribution will be provided for Mean percent change in BMI from
+baseline. In addition, patient figures showing the percent change in BMI from baseline
+will be created. Information on the patient’s baseline BMI will be included in the figure."
+A99,NCT03353350,A: no posted analysis,Industry,Hanmi Pharmaceutical Company Limited,PHASE3,406,Type 2 Diabetes Mellitus,Change in Glycated Hemoglobin (HbA1c) (%),,ADJ,ADJ,human coder,NA,"The ANCOVA model will include treatment groups (efpeglenatide 2, 4, or 6 mg, placebo)
+and randomization stratum of Screening HbA1c (<8%, ≥8%), randomization stratum of Visit 3
+(Baseline, Day 1) BMI (<30 kg/m2
+, ≥30 kg/m2
+), subgroup factor, treatment-by-subgroup factor, and
+region as fixed factors and using Baseline HbA1c value as a covariate"
+A100,NCT04218110,A: no posted analysis,Industry,"Professional Disposables International, Inc.",PHASE3,329,Surgical Site Infection,Change in Bacterial Microflora in the Inguinal Area,,ADJ,ADJ,human coder,NA,"A linear regression model for each post-treatment sampling time point of immediate
+efficacy (30 seconds and 10 minutes post-application) will be used. In the model, the
+dependent variable used will be the post-treatment bacterial count (log10 CFU/cm2
+)
+and predictors will be the treatment as a fixed effect and the Baseline as a covariate."
+A101,NCT06298552,A: no posted analysis,Industry,argenx,PHASE3,119,"Generalized Myasthenia Gravis; gMG; Myasthenia Gravis, Generalized",MG-ADL Total Score Change From Baseline,,ADJ,ADJ,human coder,NA,"An MMRM approach will be used to model the primary endpoint (change from
+baseline in the MG-ADL total score at week 1 through week 4 in part A) while
+assuming an unstructured variance-covariance structure for the repeated measures
+from a participant. The model will include the baseline MG-ADL total score as a
+covariate"
+A103,NCT03486938,A: no posted analysis,Industry,AgeneBio,PHASE2/PHASE3,164,Mild Cognitive Impairment; Prodromal Alzheimer's Disease,Change in Clinical Dementia Rating Scale - Sum of Boxes (CDR-SB) Score From Baseline,,ADJ,ADJ,human coder,"sap.txt p.12; publication p.Methods, Statistical analysis (https://pmc.ncbi.nlm.nih.gov/articles/PMC10865488)","In the primary analysis, we will use a pre-specified,
+intention-to-treat estimator that simultaneously (i) adjusts for
+78-week outcomes missing at random (due to subject loss to
+follow up), and (ii) adjusts for chance imbalances in key
+baseline variables between the study arms.
+[...]
+The prespecified baseline variables that were adjusted for by this estimator are: CDR‐SB score, APOE‐4 (carrier or noncarrier), Trail Making Test part A (number of errors), and Trail Making Test part B (number of errors)."
+A105,NCT04664959,A: no posted analysis,Industry,"Samsung Bioepis Co., Ltd.",PHASE3,457,Postmenopausal Osteoporosis,Percent Change From Baseline in Lumbar Spine BMD at Month 12,,ADJ,ADJ,human coder,NA,"For the EMA, MFDS, and other regulatory submissions, the primary efficacy analysis will be
+performed for the PPS using an analysis of covariance (ANCOVA) with the baseline value of lumbar
+spine BMD as a covariate and treatment group as a factor."
+A109,NCT03842969,A: no posted analysis,Industry,Hoffmann-La Roche,PHASE3,236,Huntington Disease,"Change From Baseline in Cognition, Using Montreal Cognitive Assessment (MoCA)",,EXCLUDE,DESCRIPTIVE,human coder,NA,NA
+A111,NCT05345691,A: no posted analysis,Industry,Biocon Biologics UK Ltd,PHASE3,479,Postmenopausal Women With Osteoporosis,Percentage Change in Lumbar Spine BMD (Bone Mineral Density),,ADJ,ADJ,human coder,NA,"ANCOVA of % change from
+baseline in BMD up to Week
+52 and including terms for
+randomization strata (i.e.
+actual data), treatment,
+baseline BMD (as a
+covariate)"
+A113,NCT06217393,A: no posted analysis,Industry,Abbott,PHASE3,564,Functional Dyspepsia,"Change in the Overall Severity of Functional Dyspepsia Between Baseline and Week 8, as Measured by the LDQ Severity Score",,ADJ,ADJ,human coder,NA,"The primary endpoint Leeds Dyspepsia Questionnaire (LDQ) severity score will be analyzed
+using analysis of covariance (ANCOVA) model. The model will include change in the LDQ
+score as dependent variable and treatment groups, site and LDQ baseline value as covariates.
+Two-sided 95% confidence intervals will be constructed for the Least Square Mean (LS Mean)
+differences between Test group and Active Control group. Normal approximation will be
+assumed for the parametric analyses."
+A115,NCT04206020,A: no posted analysis,Industry,"Mitotech, SA",PHASE3,610,Dry Eye Syndrome,Ocular Discomfort Scale,,ADJ,NO_METHODS,human coder,NA,"Very likely adjusted. Partially redacted, but unredacted secondary analysis (quoted below) use the adjustment as the primary analysis:
+
+Analyses will use ANCOVA models with baseline values included as covariates. Twosample t-tests and Wilcoxon rank sum tests will be performed as sensitivity analyses."
+A121,NCT05357989,A: no posted analysis,Industry,Annovis Bio Inc.,PHASE3,523,"Parkinson's Disease, Idiopathic",Change From Baseline to Month 6 in MDS-UPDRS Part II (OFF-state),,ADJ,ADJ,human coder,NA,"The endpoints will be analyzed using the model explained above as follows:
+<Endpoint>= intercept + Base + T + V + T*V,
+with
+Base: baseline score;
+T: treatment;
+V: post-baseline visit (Month 1, Month 2, Month 3, Month 6)."
+A122,NCT04967508,A: no posted analysis,Industry,"Samsung Bioepis Co., Ltd.",PHASE3,503,Psoriasis; Moderate to Severe Plaque Psoriasis,Percent Change From Baseline in PASI at Week 12,,ADJ,ADJ,human coder,NA,"The primary efficacy analysis will be performed for the PPS with percent change from baseline in
+PASI at Week 12 using Analysis of Covariance (ANCOVA) with the baseline value of PASI as a
+covariate and pooled centres (country) and treatment groups as factors. Individual treatment Least
+Squares Means (LSMeans) estimates, LSMeans estimates based on differences between treatment
+groups, Standard error and 95% CI would be provided."
+A124,NCT03564119,A: no posted analysis,Industry,"Sol-Gel Technologies, Ltd.",PHASE3,372,Papulopustular Rosacea,Change From Baseline in Inflammatory Lesion Counts at Week 12,,ADJ,ADJ,human coder,NA,"Baseline lesion count will be a covariate for the primary efficacy endpoint for lesion counts. No
+other covariates are planned to be used in the analyses for this study."
+A126,NCT02343458,A: no posted analysis,Industry,"Pearl Therapeutics, Inc.",PHASE3,1756,Chronic Obstructive Pulmonary Disease,Change From Baseline in Morning Pre-dose Trough FEV1 at Week 24 of Treatment (US/China Approach),,ADJ,ADJ,human coder,NA,"The linear RM model will include baseline FEV1 and reversibility to Ventolin (albuterol sulfate)
+HFA as continuous covariates and visit, treatment, and the treatment by visit interaction as
+categorical covariates"
+A127,NCT03303079,A: no posted analysis,Industry,"Otsuka Pharmaceutical Co., Ltd.",PHASE2/PHASE3,571,Migraine,Mean Change From Baseline in the Monthly (28 Day) Average Number of Headache Days of at Least Moderate Severity During the 12-week Period After the First Dose of Investigational Medicinal Product (IMP),,ADJ,ADJ,human coder,NA,"The primary endpoint will be analyzed using an analysis of covariance (ANCOVA)
+model. The model will include treatment, sex, country, and baseline preventive
+medication use as fixed effects and baseline number of headache days of at least
+moderate severity and years since onset of migraines as covariates"
+A132,NCT04058353,A: no posted analysis,Industry,Vertex Pharmaceuticals Incorporated,PHASE3,271,Cystic Fibrosis,Absolute Change in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1) for ELX/TEZ/IVA Group,,ADJ,EXCLUDE,human coder,NA,"The primary analysis will be performed using a mixed-effects model for repeated measures
+(MMRM) with the absolute change from baseline at Day 15, Week 4 and Week 8 as the
+dependent variable. The model will include treatment group, visit, and treatment-by-visit
+interaction as fixed effects, with continuous baseline ppFEV1, continuous baseline SwCl, and
+comparator group (IVA comparator versus TEZ/IVA comparator) as covariates"
+A137,NCT03664752,A: no posted analysis,Industry,"Bausch Health Americas, Inc.",PHASE3,585,Acne Vulgaris,Absolute Change in Mean Lesion Counts at Week 12,,ADJ,ADJ,human coder,NA,"Tests of lesion count superiority will be based on an ANCOVA with factors of treatment and
+analysis center and the respective Baseline lesion count as a covariate or on ranked data submitted to an
+ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a
+covariate."
+A138,NCT02348606,A: no posted analysis,Industry,Jazz Pharmaceuticals,PHASE3,476,Obstructive Sleep Apnea,Change in Maintenance of Wakefulness Test (MWT) From Baseline to Week 12,,ADJ,ADJ,human coder,NA,"For both co-primary efficacy endpoints, a mixed-effect model with repeated measures
+(MMRM) will be used as the primary method of analysis. The response variable will be
+the change from Baseline to each post-baseline visit and the co-primary endpoints will
+be the changes from Baseline to Week 12. The model will include the following fixed
+effects:
+
+Treatment (with five levels: JZP-110 37.5 mg, JZP-110 75 mg, JZP-110 150 mg,
+JZP-110 300 mg, and placebo for the primary analysis or with 2 levels:
+Combined JZP-110 and placebo for the additional exploratory analysis )
+• Visit (as a discrete and repeated factor)
+• Treatment-by-visit interaction
+• Baseline of the respective efficacy endpoint, a continuous covariate
+• Randomization stratification factor (with 2 levels, compliant or non-compliant
+use of a primary OSA therapy based on CRF data)"
+A139,NCT03372161,A: no posted analysis,Industry,"Scilex Pharmaceuticals, Inc.",PHASE3,401,Lumbosacral Radicular Pain,Mean Change From Baseline (Day 1) to Week 4 in the Mean Numeric Pain Rating Scale (NPRS) Average Pain Score in the Affected Leg,,ADJ,ADJ,human coder,NA,"Primary analysis redacted, but secondary analysis description suggests adjusted analysis:
+
+This endpoint will be analyzed using the analysis of covariance (ANCOVA) model where change from baseline in ODI score at Week 4 will be the response variable with fixed effects for treatment (two groups: SP-102 or placebo), site, Pain Catastrophizing Scale group (<30 or≥30), and baseline ODI"
+A143,NCT02667444,A: no posted analysis,Industry,"Novan, Inc.",PHASE3,1330,Acne Vulgaris,Absolute Change From Baseline in Inflammatory Lesion Counts,,ADJ,ADJ,human coder,NA,"Analysis of the continuous efficacy end-points (lesion counts) will be conducted using a repeated
+measures analysis of covariance with factors for treatment, pooled site, sex, age, visit and treatment
+by visit interaction. The baseline assessment will be included as a covariate and subjects nested
+within pooled site will be the random repeated measure at each visit to adjust for the variability
+due to repeated visits."
+A144,NCT04077437,A: no posted analysis,Industry,Resilient Pharmaceuticals,PHASE3,121,Posttraumatic Stress Disorder,Change From Baseline to Primary Endpoint in Clinician Administered PTSD Scale for DSM-V (CAPS-5),,ADJ,ADJ,human coder,NA,"The model is specified as follows: Let Yij be the change from Baseline in CAPS-5 score
+from the ith participant at the jth visit, i = 1, …, n and j = 1, 2, 3, corresponding to postBaseline Visits 8, 13, and 19, respectively. The treatment variable Χi is the randomized
+treatment of the ith participant. The variables T2 and T3 are variables indicating if the data
+from that record are from Visit 13 or 19, respectively. Covariates included in the MMRM
+model are treatment, visit by treatment interaction, baseline CAPS-5 Total Severity
+Score, a binary variable indicating dissociative subtype at Baseline, and investigative site.
+The regression model is specified as follows:
+Yij = α + β1Xi + β22T2I(j=2) + β23T3I(j=3) + β32T2ΧiI(j=2) + β33T3Χi I(j=3)
++ β4Baseline_CAPSi + β5DSi + β6Sitei + εij,
+where I(j=J) is the indicator function that equals 1 if j=J and 0 otherwise. We assume that
+the Yij follow a Normal distribution with var(Yij) = σj2, and cov(Yij, Yij´) = σjj´=σj´j
+(unstructured correlation). The model above has been parameterized with reference cell
+coding, where the coefficient estimate of β1, corresponding to the treatment variable, Χ,
+captures the mean difference in the change from Baseline in CAPS-5 for MDMA vs.
+placebo at Visit 8. The coefficient estimates of β22 and β23 capture the difference in mean
+change in the CAPS-5 at Visits 13 and 19 from the mean scores at Visit 8, respectively."
+A146,NCT02348593,A: no posted analysis,Industry,Jazz Pharmaceuticals,PHASE3,239,Narcolepsy,Change in Maintenance of Wakefulness Test (MWT) From Baseline to Week 12,,ADJ,ADJ,human coder,NA," Treatment (with four levels: JZP-110 75 mg, JZP-110 150 mg, JZP-110 300 mg,
+and placebo for the primary analysis or with 2 levels: Combined JZP-110 and
+placebo for the additional exploratory analysis)
+ Visit (as a discrete and repeated factor)
+ Treatment-by-visit interaction
+ Baseline of the respective efficacy endpoint, a continuous covariate
+ Randomization stratification factor (with 2 levels, presence or absence of
+cataplexy based on CRF data)"
+A147,NCT04674358,A: no posted analysis,Industry,"Aldeyra Therapeutics, Inc.",PHASE2/PHASE3,329,Dry Eye; Dry Eye Syndromes,Conjunctival Redness Assessed Over 90 Minutes in the Dry Eye Chamber,,ADJ,ADJ,human coder,NA,"The primary efficacy analysis of change from baseline in conjunctival
+redness over all time points in the CAE will be analyzed with baseline score as a
+covariate, nominal time point, and treatment group as fixed effects with correlated errors due to
+eye and nominal time point."
+A151,NCT05081167,A: no posted analysis,Industry,"Relmada Therapeutics, Inc.",PHASE3,232,Major Depressive Disorder,Change in the MADRS10 Total Score From Baseline to Day 28,,NO_METHODS,NO_METHODS,human coder,NA,"SAP describes what is analyzed, but does not say how. Posted results feature only summary statistics, so if anything, leans unadjusted, but not possible to pin down with full certainty."
+A153,NCT04523129,A: no posted analysis,Industry,Novaliq GmbH,PHASE3,834,Dry Eye Disease,Change From Baseline in Total Corneal Fluorescein Staining,,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.49; sap.txt p.8,"will be analyzed separately using an ANCOVA model with terms for baseline value and treatment.
+[...]
+standard deviation, median, min, and max) and analyzed using an ANCOVA model with terms"
+A154,NCT02235909,A: no posted analysis,Industry,"Arbor Pharmaceuticals, Inc.",PHASE3,377,Hypertension,Change in Seated Diastolic Blood Pressure Between AZM and Placebo,,ADJ,ADJ,human coder,NA,"The primary efficacy variable analysis will be an ANCOVA model with treatment (AZM low, med, high and
+placebo), age (Tanner stage <3, ≥3), race (Black or African American, Non- Black or African American) and
+weight (<50 kg, ≥50 kg) as fixed effects, and Week 6/Final Visit of the DB Phase seDBP as a covariate. The
+primary comparison, mean (i.e. pooled) AZM effect versus placebo, will be made using an ANCOVA contrast
+statement. Comparisons between each AZM dose to placebo will also be done from the framework of the
+above ANCOVA using contrast statements."
+A156,NCT04139798,A: no posted analysis,Industry,Bausch & Lomb Incorporated,PHASE3,599,Dry Eye Disease (DED),Change From Baseline (CFB) in Total Corneal Fluorescein Staining (tCFS) at Day 57,,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.30; sap.txt p.31; sap.txt p.35,"analyzed separately using an ANCOVA model with terms for baseline value, and treatment.
+[...]
+MODEL <ENDPOINT>=<TREATMENT> <BASELINE>;
+[...]
+The two primary endpoints will be analyzed separately using an ANCOVA model with baseline measurement as a numeric covariate and treatment as the main effect."
+A160,NCT03116685,A: no posted analysis,Industry,OxThera,PHASE3,25,Primary Hyperoxaluria,Change From Baseline in Plasma Oxalate Concentration After 52 Weeks of Treatment,,ADJ,ADJ,human coder,NA,"The primary statistical analysis will be performed using a mixed-effect repeated measures model
+(MRMM) on the change from baseline value at 52 weeks, with the following independent
+variables: treatment group, baseline total plasma oxalate concentration value, week and
+week*treatment interaction"
+A163,NCT05686044,A: no posted analysis,Industry,Annovis Bio Inc.,PHASE2/PHASE3,351,Alzheimer Disease,Change From Baseline to Week 12 in ADAS-Cog11,,ADJ,ADJ,human coder,NA,"The co-primary endpoint ADAS-Cog11 score and secondary endpoints will be analyzed using the
+model explained above as follows:
+<Endpoint>= intercept + Base + T + V + T*V,
+with
+Base: baseline score;
+T: treatment;
+V: post-baseline visit (Week 6, Week 12)"
+A164,NCT04480463,A: no posted analysis,Industry,Sam Chun Dang Pharm. Co. Ltd.,PHASE3,576,Wet Age-related Macular Degeneration; Neovascular Age-related Macular Degeneration,Change From Baseline in BCVA (Best Corrected Visual Acuity),,ADJ,ADJ,human coder,NA,"The primary analysis of the change from baseline in BCVA as measured by ETDRS letter score
+or 2702 charts through 8 weeks of treatment will be performed via Mixed-effects Model for
+Repeated Measures (MMRM) including data for the Week 4 and Week 8 visits. The model will
+include the change from baseline as the dependent variable; treatment, visit and visit-by-treatment
+as fixed effects, and baseline BCVA as a covariate"
+A166,NCT03408639,A: no posted analysis,Industry,Cinnagen,PHASE3,156,Anemia in End-Stage Renal Disease,Mean Hb Change Level During the Last Four Weeks of Treatment,,UNADJ,UNADJ,human coder,NA,"CinnaPoietin® (produced by CinnaGen Company) efficacy will be judged non-inferior to Eprex® (the reference
+drug, produced by Janssen-Cilag) if the lower limit (UL) of the one-sided 95% confidence interval (95% CI) of
+the mean Hb change, calculated by Two Sample T-test, was more than accepted non inferiority margin."
+A167,NCT03536949,A: no posted analysis,Industry,"RVL Pharmaceuticals, Inc.",PHASE3,234,Blepharoptosis,Mean Change From Baseline in Intraocular Pressure (IOP) at Day 84,,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.17; sap.txt p.17; sap.txt p.16,"Safety data will be presented in tables of descriptive statistics and frequency distribution using
+[...]
+Descriptive statistics of the observed and change from baseline IOP will be tabulated by visit and
+[...]
+Descriptive statistics will be used to summarize continuous outcomes (number of subjects [N],"
+A174,NCT02980224,A: no posted analysis,Industry,OmegaD LLC,PHASE3,180,Dry Eye,Change From Baseline in Tear Break up Time(TBUT ) at Day 84,,ADJ,ADJ,human coder,NA,"Groups will be compared using an analysis of covariance model where treatment group is
+a fixed factor and baseline score is a covariate."
+A177,NCT02608476,A: no posted analysis,Industry,Cassiopea SpA,PHASE3,732,Acne Vulgaris,Change From Baseline in Non-inflammatory Lesion (NIL) Counts,,ADJ,ADJ,human coder,sap.txt p.33,"An analysis of covariance (ANCOVA) will be used to compare the absolute change from
+Baseline in NILC in each treatment group at Week 12, with treatment and analysis center as
+fixed effects and the Baseline NILC as covariate."
+A180,NCT05295459,A: no posted analysis,Industry,Lyra Therapeutics,PHASE3,182,Chronic Sinusitis; Chronic Rhinosinusitis (Diagnosis),Change From Baseline (CFBL) in the 7-day Average Composite Score of 3 Cardinal Symptoms (3CS) in Participants Without Nasal Polyps,,ADJ,ADJ,human coder,NA,"Analysis model mixed model with repeated measures (MMRM) model will include the fixed,
+categorical effects of treatment, visit, treatment-by-visit interaction, and nasal polyp stratum as
+well as covariates of baseline score and baseline score-by-visit interaction."
+A183,NCT03761810,A: no posted analysis,Industry,"Sol-Gel Technologies, Ltd.",PHASE3,434,Acne Vulgaris,Change From Baseline in Inflammatory Lesion Counts on the Face at Week 12,,ADJ,ADJ,human coder,NA,"8.1.4 Adjustments for Covariates
+Baseline lesion count will be a covariate for the primary efficacy endpoint for acne lesion counts.
+No other covariates are planned to be used in the analyses for this study."
+A184,NCT02964273,A: no posted analysis,Industry,"Otsuka Pharmaceutical Development & Commercialization, Inc.",PHASE3,91,Autosomal Dominant Polycystic Kidney Disease (ADPKD),Phase A: Change From Baseline in Spot Urine Osmolality (Pre-morning Dose),,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.13; sap.txt p.10,"Descriptive statistics will be presented on the co-primary endpoints by treatment group,
+[...]
+Since the data collected will be summarized using descriptive statistics"
+A187,NCT04955626,A: no posted analysis,Industry,BioNTech SE,PHASE3,16372,SARS-CoV-2 Infection; COVID-19,SSC: Geometric Mean Fold-Rise (GMFR) of SARS-CoV-2 Reference-Strain-Neutralizing Titers From Baseline to 1 Month After the Booster Dose,,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.76; sap.txt p.63; sap.txt p.81,"There is no formal hypothesis testing. All statistical analyses will be descriptive.
+[...]
+Removed the between group comparison statements and only described GMT, GMFR and seroresponse rate in each group at specified timepoints.
+[...]
+The GMFRs and the associated 2-sided 95% CIs from baseline to each subsequent time point after the third dose will be provided using the statistical methods described in Section 5.2.2."
+A191,NCT05395091,A: no posted analysis,Industry,Alvotech Swiss AG,PHASE3,532,"Osteoporosis, Postmenopausal",Percent Change From Baseline in LS BMD at Month 12 to Demonstrate Comparable Efficacy of AVT03 and Prolia®.,,ADJ,ADJ,human coder,NA,"The percent change from Baseline in LS BMD at 6 and 12 months will be analyzed using a
+mixed model for repeated measures (MMRM) including treatment, visit, treatment-by-visit
+interaction, and prior biologic therapy for osteoporosis (Yes/No) as categorical variables, and the
+baseline BMD and number of years since menopause as continuous covariates. An unstructured
+covariance structure will be used to model the within-subject error and an adjustment to the
+degrees of freedom will be made using the Kenward-Roger’s approximation."
+A192,NCT05343455,A: no posted analysis,Industry,Journey Medical Corporation,PHASE3,330,Papulopustular Rosacea,Change in Total Inflammatory Lesion Count Compared to Placebo.,,ADJ,ADJ,human coder,NA,"The difference between DFD-29 and placebo in change from Baseline in total inflammatory
+lesion count at Week 16 will be tested using an analysis of covariance (ANCOVA) model with
+treatment, world region, and analysis center included in the model as fixed effects and Baseline
+total inflammatory lesion count as a covariate. Least squares (LS) means and standard errors
+(SE) for each treatment group will be displayed along with the difference in LS means with
+the corresponding SE and 95% CI. The primary analysis will be performed using the primary
+estimand for continuous data and a supportive analysis will be performed using the secondary
+estimand."
+A194,NCT04051710,A: no posted analysis,Industry,Aurobindo Pharma Ltd,PHASE3,1550,Bronchial Asthma,Change in FEV1 From Pre Dose to End of Treatment,,ADJ,ADJ,human coder,NA,"Analysis of covariance (ANCOVA) will be used to evaluate the mean change in FEV1 at week 4,
+for the test and reference treatments using baseline FEV1 as a covariate and treatment and clinical
+site as factors. The 90% confidence interval will be computed based on the results from the
+ANCOVA. The 90 % confidence interval on the test-to-reference ratio must contain within the
+interval 80.00% to 125.00% for the test product to be considered equivalent to the reference
+product."
+A195,NCT03095599,A: no posted analysis,Industry,"Institute of Vaccines and Medical Biologicals, Vietnam",PHASE2/PHASE3,889,"Influenza, Human","Geometric Mean Fold Change of Serum Hemagglutination Inhibition (HAI) Antibody Titer, Overall and by Age Group",,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.286; sap.txt p.279,"GMFRs of serum (HAI) antibodies (post-vaccination / pre-vaccination) for each of the 3 antigens will be
+summarized by treatment group along with the corresponding two-sided 95% CIs, by exponentiating the
+corresponding difference in log-transformed means between post-vaccination and pre-vaccination
+antibodies and their 95% CIs obtained via paired t-test method.
+[...]
+No adjustment for covariates will be made."
+A196,NCT03802344,A: no posted analysis,Industry,MC2 Therapeutics,PHASE3,498,Psoriasis Vulgaris,Percentage Change in mPASI (Modified Psoriasis Area and Severity Index) Score,,ADJ,ADJ,human coder,NA,"ANCOVA
+Comparisons will be done using an ANCOVA model including treatment, analysis site and baseline PGA
+as factors, and the baseline value of the respective endpoint as covariate.
+The statistical model is
+endpoint = 0 + 1baseline value + treatment + analysis site + baseline PGA + error,
+where 1 is a parameter of fixed effect and 0 an intercept. The estimated differences between MC2-01
+cream and MC2-01 cream vehicle, and between active comparator and MC2-01 cream vehicle, will be
+reported together with the associated standard error, the 95% confidence interval, and a p-value of a test on
+the respective contrast corresponding to the hypothesis as either no difference between treatments
+(superiority) or difference between treatments within the tolerance limits (non-inferiority) (cp. Section 5.2
+above)"
+A199,NCT04450329,A: no posted analysis,Industry,"Samsung Bioepis Co., Ltd.",PHASE3,449,Neovascular Age-related Macular Degeneration,Change From Baseline in Best Corrected Visual Acuity (BCVA),,ADJ,ADJ,human coder,NA,"The primary efficacy analysis will be performed for the FAS with the change from baseline
+in BCVA at Week 8 using an analysis of covariance (ANCOVA) model with the baseline
+BCVA as a covariate and country, specified in section 4.1) and treatment group as factors after the
+multiple imputation (MI) under the missing at random (MAR) assumption."
+A201,NCT02913521,A: no posted analysis,Industry,"Akorn, Inc.",PHASE3,934,"Osteoarthritis, Knee","Mean Change From Baseline to Week 8 in WOMAC Pain Scale, Bioequivalence of Test to Reference.",,UNADJ,UNADJ,human coder,NA,"Bioequivalence for Test Drug is established if with 90% confidence
+the ratio of means of the WOMAC Pain scores for Test and RLD
+remains within 0.80 and 1.25"
+A202,NCT03664739,A: no posted analysis,Industry,"Bausch Health Americas, Inc.",PHASE3,608,Acne Vulgaris,Absolute Change in Mean Lesion Counts at Week 12,,ADJ,ADJ,human coder,NA,"Change from baseline in
+inflammatory lesions and non-inflammatory lesions will be analyzed with an ANCOVA
+(unranked or ranked) with factors of treatment, analysis center, and treatment by analysis center
+interaction and the respective baseline lesion count variable as a covariate."
+A203,NCT02974907,A: no posted analysis,Industry,"ReGenTree, LLC",PHASE3,601,Dry Eye Syndrome,Change in Ocular Discomfort,,ADJ,ADJ,human coder,NA,"Analysis of Covariance (ANCOVA) models will be used to compare the change from baseline to Day 29 
+(Visit 5) in the change from pre­ to post­CAESM in ocular discomfort, as measured on the Ora Calibra™ 
+Ocular Discomfort Scale, between 0.1% RGN­259 Ophthalmic Solution and placebo. The ANCOVA 
+models will include terms for baseline change from pre­ to post­CAESM ocular discomfort and study site. 
+In addition, the study site by treatment interaction will be explored in a separate model to evaluate how 
+the treatment effect may differ across study sites. In the case of a significant interaction at the 0.05 level, 
+analyses will be performed by site to understand how the treatment effect differs across sites. The 
+primary analysis will use LOCF imputation to have a full accounting of the ITT population at Day 29 (Visit
+5). Pairwise t­tests from the ANCOVA model will be used to compare treatment groups. An example of 
+SAS code implementation of the ANCOVA model is as follows:"
+A204,NCT02221869,A: no posted analysis,Industry,Jazz Pharmaceuticals,PHASE3,106,Narcolepsy With Cataplexy,Change in Weekly Number of Cataplexy Attacks,,ADJ,ADJ,human coder,NA,"The ranks are used in the
+ANCOVA with the rank for the change from baseline as the dependent variable,
+treatment as a factor, and the rank for the baseline value as the covariate."
+A205,NCT05223478,A: no posted analysis,Industry,"Opus Genetics, Inc",PHASE3,23,Mydriasis; Dilation,Safety Measurements,,ADJ,ADJ,human coder,NA,"The analysis of the time (hours) to return to ≤ 0.2 mm from baseline pupil diameter (time
+savings analysis) endpoint will be performed using a Cox proportional hazards regression
+model with treatment as a factor and the baseline pupil diameter as a covariate"
+A207,NCT02427464,A: no posted analysis,Industry,"Helixmith Co., Ltd.",PHASE3,507,"Painful Diabetic Neuropathy; Diabetic Neuropathy, Painful",Change in the Average 24 Hour Pain Score From Baseline to Day 90,,ADJ,ADJ,human coder,NA,"The primary analysis for comparing the mean change in pain score at 3 months from
+baseline between the treatment groups will be based on the ITT using a linear mixedeffects model for repeated measures (hereinafter, the continuous Repeated Measures
+Model)4
+. The model will include treatment, visit (3-month, 6-month, and 9-month
+visits), treatment-by-visit interaction, and baseline use of gabapentin and/or pregabalin as
+the main fixed effects, and baseline average 24-hour pain score as a covariate using an
+unstructured variance-covariance matrix."
+A212,NCT03030599,A: no posted analysis,Industry,Jazz Pharmaceuticals,PHASE3,201,Narcolepsy With Cataplexy,Change in Weekly Number of Cataplexy Attacks,,ADJ,ADJ,human coder,"NCT03030599_SAP_003.pdf pp.39-40 (s9.8.1.4, OCR)","For the primary analysis of the primary efficacy endpoint, an analysis of covariance (ANCOVA) will be performed using the PROC GLM SAS procedure. The model will include the change in average weekly number of cataplexy attacks from the two weeks of the OL SDP to the two weeks of the DB RWP as the dependent variable; the treatment group and Pre-randomization Group (refer to section 7.3) as fixed effects as well as the average weekly number of cataplexy attacks over the 2 weeks of the OL SDP as covariate."
+A213,NCT06510504,A: no posted analysis,Industry,Bionomics Limited,PHASE3,370,Social Anxiety Disorder,Change From Baseline to the Average Subjective Units of Distress Scale (SUDS) Score of the 5-minute Performance Phase of a Public Speaking Challenge,,ADJ,ADJ,human coder,NA,"The analysis model will include fixed effects for treatment, phase (resting, anticipation,
+or performance), interaction between treatment and phase, sex, and a covariate for
+Baseline SUDS score."
+A214,NCT04756154,A: no posted analysis,Industry,Solventum US LLC,PHASE3,154,Surgical Skin Preparation,Log Change (Reduction) in Skin Flora on the Inguinal Region at 10 Minutes,,ADJ,ADJ,human coder,NA,SAS code: Model LogRecovery=Treatment LogBaseline/ddfm=kr;
+A221,NCT03772041,A: no posted analysis,Industry,"Otsuka Pharmaceutical Co., Ltd.",PHASE3,294,Congestive Heart Failure,Change From Baseline in Body Weight,,ADJ,ADJ,human coder,NA,"Main analysis is an analysis of the primary endpoint using an ANCOVA model with
+treatment as a fixed effect factor and baseline body weight as a covariate"
+A222,NCT02689063,A: no posted analysis,Industry,"AFT Pharmaceuticals, Ltd.",PHASE3,276,Post Operative Pain,"Summed Pain Intensity Difference (SPID)-Calculated From the Pain Intensity Scores Recorded on a 100mm Long Scale With Anchors for ""no Pain"" (0 mm) and ""Worst Pain Imaginable"" (100 mm).",,ADJ,ADJ,human coder,NA,"The analysis of Time-adjusted SPID48 will be performed on the Intention to Treat (ITT)
+population using an analysis of covariance (ANCOVA) model, which will include treatment
+effect as the fixed factor and baseline pain intensity as a covariate"
+A223,NCT02666430,A: no posted analysis,Industry,Mylan Inc.,PHASE3,127,Type 1 Diabetes Mellitus,Change in Hemoglobin A1c (HbA1c) From Baseline,,ADJ,ADJ,human coder,NA,"ANCOVA will be performed on the primary outcome variable and the model will include region and sequence group
+as fixed effect and baseline value (52 weeks in MYL-GAI-3001) as covariate using mITT population."
+A225,NCT02608450,A: no posted analysis,Industry,Cassiopea SpA,PHASE3,708,Acne Vulgaris,Change From Baseline in Non-inflammatory Lesion Counts,,ADJ,ADJ,human coder,NA,"An analysis of covariance (ANCOVA) will be used to compare the absolute change from
+Baseline in NILC in each treatment group at Week 12, with treatment and analysis center as
+fixed effects and the Baseline NILC as covariate"
+A227,NCT03703882,A: no posted analysis,Industry,Catabasis Pharmaceuticals,PHASE3,131,"Muscular Dystrophy, Duchenne",Change From Baseline in North Star Ambulatory Assessment (NSAA),,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.30; sap.txt p.30; sap.txt p.30,"The primary efficacy endpoint analysis will be an MMRM ANCOVA. The MMRM model will
+[...]
+Baseline NSAA score (as a continuous variable)
+[...]
+The primary efficacy analysis will test the difference between the edasalonexent versus placebo"
+A228,NCT06437626,A: no posted analysis,Industry,Pharmasoft,PHASE3,304,Ischemic Stroke,Change From Baseline in the Modified Rankin Scale (mRS) Scores at the End of the Course of Therapy,,UNADJ,UNADJ,human coder,NA,"To compare quantitative data distributed according to the normal distribution law, it is
+planned to use standard parametric criteria: Student's t-test for dependent/independent samples,
+analysis of variance (ANOVA) for repeated measures.
+It is planned to use standard nonparametric criteria to compare quantitative data distributed
+according to a law other than normal: Mann-Whitney U-test, Wilcoxon T-test, Friedman's test.
+Benjamini-Yekutili correction will be used for multiple statistical hypothesis testing"
+A230,NCT04567329,A: no posted analysis,Industry,Bausch & Lomb Incorporated,PHASE3,620,Dry Eye Disease,Change From Baseline in Total Corneal Fluorescein Staining Score (NEI Scale) in the Study Eye at Day 57,,ADJ,ADJ,human coder,NA,"Sample SAS ANCOVA code:
+PROC GLM DATA=INDATA;
+ CLASS <TREATMENT>;
+ MODEL <ENDPOINT>=<TREATMENT> <BASELINE>;
+ LSMEANS <TREATMENT> / CL ALPHA=0.05;
+ LSMEANS <TREATMENT> / PDIFF CL ALPHA=0.05;
+RUN;"
+A231,NCT03025308,A: no posted analysis,Industry,Alfasigma S.p.A.,PHASE3,2731,Rheumatoid Arthritis,Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP),,EXCLUDE,DESCRIPTIVE,human coder,NA,NA
+A232,NCT03805100,A: no posted analysis,Industry,Xbrane Biopharma AB,PHASE3,582,Macular Degeneration,Change in Best Corrected Visual Acuity (BCVA),,ADJ,ADJ,human coder,NA,"The change in BCVA letters at Week 8 compared to Baseline using the ETDRS protocol
+will be analyzed using a mixed model for repeated measures (MMRM). An MMRM
+approach will be fitted with geographical region of the country where enrolled, visit, eye
+color (light iris vs dark iris), treatment, and treatment-by-visit interaction as fixed effects,
+with the Baseline BCVA letters and Baseline BCVA letters-by-visit interaction as
+covariates. The treatment differences from the model at Week 8 will be evaluated and a
+95% or 90% two-sided CI for the least squares mean difference between groups will be
+calculated. To prove the 2 products to be biosimilar, the confidence limits for this
+difference have to be within the equivalence margin of ±3.5 letters. The primary analysis
+for assessment of biosimilarity will be based on the primary estimand."
+A233,NCT05174416,A: no posted analysis,Industry,LianBio LLC,PHASE3,81,Obstructive Hypertrophic Cardiomyopathy,Change From Baseline to Week 30 in Valsalva Left Ventricular Outflow Tract (LVOT) Peak Gradient,,ADJ,ADJ,human coder,NA,"SAP is weird. Binary outcome is listed as primary endpoint, change listed as second, but this is in contradiction with reported results. However, since change was described as controlling for baseline, put this in adjusted:
+
+For ANCOVA, treatment group (mavacamten vs placebo), baseline value of the corresponding endpoint of interest, and the 3 stratification factors (beta blocker use, NYHA class, ergometer type) will be treated as fixed effects."
+A236,NCT04181593,A: no posted analysis,Industry,OmegaD LLC,PHASE3,322,Dry Eye,Tear Osmolarity,,ADJ,ADJ,human coder,NA,"7.3 Covariates and Subgroups
+The primary analysis will use a statistical model that adjusts for trial center as well as the prerandomization value of the efficacy variable. The effects of center will be examined and potential
+interactions between centers and IP"
+A238,NCT02777931,A: no posted analysis,Industry,"Aevi Genomic Medicine, LLC, a Cerecor company",PHASE2/PHASE3,101,Attention Deficit Disorder With Hyperactivity,"Change From Baseline in Attention Deficit Hyperactivity Disorder Rating Scale, Version 5 (ADHD-RS-5) Total Score",,ADJ,ADJ,human coder,NA,"The primary efficacy endpoint will be the change in ADHD-RS-5 total score from Baseline to
+the end of treatment (e.g., Visit 8). For any subjects who discontinue the study prior to Visit 8,
+their last treated value of the ADHD-RS-5 will be used. That is, the LOCF method of imputation
+will be employed. The analysis will be performed on the ITT population using an analysis of
+covariance (ANCOVA) model. The model will use a residual (restricted) maximum likelihood
+(REML) estimation method and a standard variance components (VC) covariance structure, with
+treatment group (NFC-1 or placebo) as a fixed factor and baseline ADHD-RS-5 total score as a
+covariate"
+A239,NCT04214652,A: no posted analysis,Industry,"Bausch Health Americas, Inc.",PHASE3,180,Acne Vulgaris,Absolute Change From Baseline to Week 12 in Inflammatory Lesion Counts,,ADJ,ADJ,human coder,NA,"Specifically, the tests of superiority will be based on an ANCOVA with
+factors of treatment and analysis center and the respective Baseline lesion count as a covariate or
+on ranked data submitted to an ANCOVA with factors of treatment and analysis center and the
+respective Baseline lesion count as a covariate."
+A241,NCT03939533,A: no posted analysis,Industry,Octapharma,PHASE3,64,Primary Immune Deficiency Disorder,IgG Trough Levels From Baseline to End of Study (28 Weeks),,UNADJ,EXCLUDE,human coder,NA,"As detailed in Section 9.1, the change in total IgG trough levels when switching from
+weekly to bi-weekly infusions will be tested in Cohort 3 by means of a one-sided, paired
+t-test at the α=0.025 level of significance"
+A243,NCT05248386,A: no posted analysis,Industry,Grünenthal GmbH,PHASE3,469,Osteoarthritis,Least Squares Mean (Standard Error) [LS-mean (SE)] Change From Baseline in WOMAC Pain Subscale Score at Week 12,,ADJ,ADJ,human coder,NA,"The primary efficacy analysis will be performed using a mixed-effects model for repeated measures
+(MMRM). The model will include fixed effects of treatment, country/region, gender, time
+(corresponding to trial week), and treatment-by-time interaction. The baseline value will be a covariate"
+A245,NCT01885182,A: no posted analysis,Industry,Mundipharma (China) Pharmaceutical Co. Ltd,PHASE3,232,Cancer; Pain,The Change of BFI-Bowel Function Index at visit8,,ADJ,ADJ,human coder,NA,"The analysis of the primary endpoint uses an ANCOVA comparing the treatments at final visit
+using LOCF for missing values, adjusted for baseline observation."
+A247,NCT05449132,A: no posted analysis,Industry,Grünenthal GmbH,PHASE3,466,Osteoarthritis,Least Squares Mean (Standard Error) [LS-mean (SE) ] Change From Baseline in Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 12,,ADJ,ADJ,human coder,NA,"The primary efficacy analysis will be performed using a mixed-effects model for repeated measures
+(MMRM). The model will include fixed effects of treatment, country/region, gender, time
+(corresponding to trial week), and treatment-by-time interaction. The baseline value will be a
+covariate."
+A248,NCT03292809,A: no posted analysis,Industry,Novaliq GmbH,PHASE2/PHASE3,328,Dry Eye Disease,Change From Baseline in Total Corneal Fluorescein Staining at Day 29,,ADJ,ADJ,human coder,NA,"The primary comparisons in this study will be between CyclASol versus vehicle at Day 29. The
+primary efficacy endpoints (e.g. change from baseline in corneal fluorescein staining [total NEI]
+and OSDI) will be analyzed separately using an ANCOVA model with terms for baseline value,
+treatment, and the interaction of treatment by baseline value (the interaction term will be
+maintained in the model only if the p-value for the term is <0.10)."
+A250,NCT04683627,A: no posted analysis,Industry,"Noven Pharmaceuticals, Inc.",PHASE3,370,Osteoarthritis Pain of the Knee,Change From Baseline to Week 12 in WOMAC Pain Score (Intent-to-treat Set),,ADJ,ADJ,human coder,NA,"The MMRM model will include change from baseline in WOMAC pain score as the repeated
+dependent variable, with effects for treatment (HP-5000 and placebo), visit, treatment-by-visit
+interaction, and the baseline WOMAC pain score as a covariate."
+A251,NCT02672332,A: no posted analysis,Industry,"Novan, Inc.",PHASE3,1307,Acne Vulgaris,Absolute Change From Baseline in Inflammatory Lesion Counts,,ADJ,ADJ,human coder,NA,"Analysis of the continuous efficacy end-points (lesion counts) will be conducted using a repeated
+measures analysis of covariance with factors for treatment, pooled site, sex, age, visit and treatment
+by visit interaction. The baseline assessment will be included as a covariate and subjects nested
+within pooled site will be the random repeated measure at each visit to adjust for the variability
+due to repeated visits."
+A252,NCT03271021,A: no posted analysis,Industry,Vyne Therapeutics Inc.,PHASE3,1488,Acne Vulgaris,The Absolute Change From Baseline in the Inflammatory Lesion Count at Week 12.,,ADJ,ADJ,human coder,NA,"In addition to analysis centers, baseline inflammatory lesion count and baseline noninflammatory lesion count will be included as a covariate, respectively, in the ANCOVA for the
+change in inflammatory lesion count and change in non-inflammatory lesion count."
+A254,NCT02527200,A: no posted analysis,Industry,Novo Nordisk A/S,PHASE3,56,Metabolism and Nutrition Disorder; Obesity,Change in Body Mass Index (BMI) Standard Deviation Score (SDS) From Baseline to 16 Weeks,,ADJ,ADJ,human coder,NA,"Table 5-1 Factors and covariates for the analysis of the primary endpoints
+Factors and covariates at
+baseline
+Type Categories
+Randomised treatment Factors Liraglutide 3.0 mg, Placebo
+Sex Factors Female, Male
+Region Factors Asia, Europe, North America,
+Oceania
+Glycaemic category Factors Yes, No*
+Tanner stage, Glycaemic
+category
+Interaction factor Not applicable
+Tanner stage Factors Part A: stage 2 and 3 together,
+Stage 4 and 5 together
+Part B: stage 1 with or without
+premature adrenarche
+BMI SDS Covariate Not applicable
+Age Covariate Not applicable
+*Yes: dysglycaemic, No: non-dysglycaemic.
+The estimated treatment difference between liraglutide 3.0 mg and placebo will be reported together
+with the associated two-sided 95% CI and corresponding p-value."
+A255,NCT04343287,A: no posted analysis,Industry,BRIM Biotechnology Inc.,PHASE2/PHASE3,220,Dry Eye Syndrome,Ocular Sign: Change From Baseline in Total Corneal Staining Score to Day 14,,ADJ,ADJ,human coder,NA,"The difference from baseline in pre-CAE values for active treatment was tested
+versus placebo using a two-way ANCOVA model adjusting for baseline at α = 0.05. A
+Wilcoxon rank sum test and a two-sample t-test were also assessed where appropriate."
+A258,NCT04133311,A: no posted analysis,Industry,Santen SAS,PHASE3,386,Open-Angle Glaucoma or Ocular Hypertension; Ocular Surface Disease,Intraocular Pressure (IOP) Change (mmHg) at Week 12,,ADJ,ADJ,human coder,NA,"The analysis of primary efficacy endpoint will be performed on the FAS population using a
+mixed-effects model for repeated measures (MMRM) on observed cases collected up to Week 12
+(Laird & Ware, 1982; Lindstrom & Bates, 1988). No imputation of missing data will be needed.
+A separate MMRM model will be used for IOP at each timepoint (peak and trough). The model
+will include treatment, visit, and treatment-by-visit interaction as fixed effects, baseline IOP at
+the respective timepoint (peak or trough) and country as covariates. Within-subject errors will be
+modeled using an unstructured (UN) covariance matrix."
+A263,NCT05493111,A: no posted analysis,Industry,Aerie Pharmaceuticals,PHASE3,275,Dry Eye Disease,Mean Change From Baseline in Heart Rate at Each Study Visit,,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.24; sap.txt p.10,"The actual and change from baseline in vital signs will be summarized using continuous descriptive statistics by visit for each treatment group. A subject listing of vital signs will be produced.
+[...]
+No formal statistical testing will be conducted in this long-term safety study. All inferential analyses conducted in the study will be for descriptive purposes only."
+A265,NCT03358147,A: no posted analysis,Industry,"Pearl Therapeutics, Inc.",PHASE2/PHASE3,1077,Asthma,Change From Baseline in Forced Expiratory Volume in 1 Second (FEV1) Area Under the Curve From 0 to 4 Hours (AUC0-4),,ADJ,ADJ,human coder,NA,"The differences in change from baseline between treatment groups in FEV1 AUC0-4 at Week 24,
+over 24 weeks, and at each post-randomization visit will be evaluated using a linear repeated
+measures analysis of covariance (ANCOVA) model. The model will include treatment, visit,
+background ICS/LABA, and treatment by visit interaction as categorical covariates and baseline
+FEV1, percent reversibility to ipratropium, and logarithm of baseline blood eosinophil count as
+continuous covariates. An unstructured (UN) matrix will be used to model the variancecovariance structure. If the UN model fails to converge, then a first-order autoregressive (AR(1))
+structure will be used instead. In the AR(1) model, subject will be included as a random effect."
+A267,NCT04051463,A: no posted analysis,Industry,Price Vision Group,PHASE2/PHASE3,29,Fuchs Endothelial Dystrophy,Change in Central Corneal Thickness,,EXCLUDE,NO_METHODS,human coder,NA,NA
+A268,NCT04214639,A: no posted analysis,Industry,"Bausch Health Americas, Inc.",PHASE3,183,Acne Vulgaris,Absolute Change From Baseline to Week 12 in Inflammatory Lesion Counts,,ADJ,ADJ,human coder,NA,"Tests of lesion count superiority will be based on an ANCOVA with factors of treatment and
+analysis center and the respective Baseline lesion count as a covariate or on ranked data submitted to an
+ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a
+covariate."
+A271,NCT04060199,A: no posted analysis,Industry,"NS Pharma, Inc.",PHASE3,77,Duchenne Muscular Dystrophy,Change From Baseline in Time to Stand (TTSTAND) Velocity,,ADJ,ADJ,human coder,sap.txt p.94; sap.txt p.95,"The TTSTAND will be compared between the viltolarsen treated participants and the placebo treated participants using MMRM analysis with treatment group, week of the visit, and the treatment-by-week interaction as factors, and age as one covariate, and baseline performance as a second covariate.
+[...]
+The treatment comparisons of most interest will be the LS means contrasts between the viltolarsen treated participants and the placebo treated participants at Week 49."
+A273,NCT03861780,A: no posted analysis,Industry,"Professional Disposables International, Inc.",PHASE3,152,Bacteria Microflora Reduction,Change in Bacterial Microflora on the Inguinal Area,,ADJ,ADJ,human coder,NA,"The statistic to be used is a multiple linear regression with one quantitative and one
+qualitative predictor. It has the form:
+y = B0 + B1 x1 + B2 x2 + e
+where:
+y = Log10 Recoveries
+Bo = y intercept
+B1 = Regression slope
+B2 = Difference between the two products
+x1 = Log10 Baseline
+x2 = Products
+1, if Test Product
+2, if Positive Control
+e = Error term
+The average treatment effect (ATE) is the mean of the 95% confidence interval. For the
+non-inferiority test, the upper bound of the 95% confidence interval must be equal to or
+less than 0.5 log10."
+A275,NCT04688164,A: no posted analysis,Industry,"Relmada Therapeutics, Inc.",PHASE3,227,Major Depressive Disorder,Change in the MADRS10 Total Score From Baseline to Day 28,,ADJ,NO_METHODS,human coder,NA,"From publication
+ Data for the primary end point were analyzed using mean difference (MD) in MADRS total score and using a mixed-effect model with repeated measures (MMRM), with consideration of repeated assessments of the MADRS 10 total score and with the independent variables of treatment, visit, the interaction of treatment and visit, and baseline MADRS total score"
+A279,NCT02935699,A: no posted analysis,Industry,"JDP Therapeutics, Inc.",PHASE3,262,Acute Urticaria,Change of Patient Rated Pruritus Score,,UNADJ,UNADJ,human coder,NA,"adjust for site and site by
+treatment interactions. If there are treatment disparities in baseline characteristics, such as age or
+gender, these may be added as covariates (See Section 9.4)."
+A282,NCT03172780,A: no posted analysis,Industry,Mylan Pharmaceuticals Private Limited,PHASE3,1220,"Osteoarthritis, Knee",Mean Change in the Total WOMAC Pain Subscale Score,,ADJ,ADJ,human coder,NA,"To this end, first an ANCOVA model will be fit with change from baseline to Week 4 in the
+WOMAC Pain Subscale score as outcome, baseline WOMAC Pain Subscale score as covariate
+and treatment, center and treatment-by-center interaction as factors on the data from test and
+reference treatments only (excluding Placebo subjects)"
+A283,NCT04707768,A: no posted analysis,Industry,Akebia Therapeutics,PHASE3,456,Anemia Associated With Chronic Kidney Disease (CKD),Change From Baseline in Hemoglobin (Hb) to the Average Over the Primary Evaluation Period (PEP) (Weeks 20 to 26),,ADJ,ADJ,human coder,NA,"Analysis of
+covariance (ANCOVA) as described in Appendix A will be used to calculate the LS
+mean (SE) by treatment group and LS mean difference (SE), 95% confidence intervals
+(CI) of the difference in mean change in Hb from baseline to the primary evaluation
+period between the vadadustat groups and Mircera control group, with the randomization
+stratification factor (Dialysis organization) and Baseline Hb as covariates."
+A284,NCT03677934,A: no posted analysis,Industry,Hoffmann-La Roche,PHASE3,415,Neovascular Age-Related Macular Degeneration,"Change From Baseline in Best-Corrected Visual Acuity (BCVA) Score at the Average of Week 36 and Week 40, as Assessed Using the ETDRS Visual Acuity Chart at a Starting Distance of 4 Meters",,ADJ,ADJ,human coder,NA,"The primary analysis will be performed using the mixed-effect model with repeated
+measures (MMRM) based on all available data up to Week 40. All observed
+measurements will be included in the analysis regardless whether or not a patient has
+an intercurrent event. Missing data will be implicitly imputed by the MMRM model,
+assuming a missing at random mechanism.
+The dependent variable in the MMRM model is the change from baseline in BCVA score
+at post-baseline visits, up to 40 weeks, and the independent variables are the treatment
+group, time, treatment-by-time interaction, baseline BCVA score (continuous), and the
+randomization stratification factor of baseline BCVA (74 letters vs. 74 letters) as fixed"
+A286,NCT03751098,A: no posted analysis,Industry,Eyenovia Inc.,PHASE3,76,Mydriasis,Change in Pupil Diameter From Baseline,,ADJ,ADJ,human coder,NA,"Analyses of changes from baseline will include the applicable baseline value (pre-randomziation or
+period-dependent) as a covariate in the statistical model, or will adjust for baseline in the case of
+categorical analyses, unless otherwise specified."
+A288,NCT03448939,A: no posted analysis,Industry,"Sol-Gel Technologies, Ltd.",PHASE3,361,Papulopustular Rosacea,Change From Baseline in Inflammatory Lesion Counts at Week 12,,ADJ,ADJ,human coder,NA,"Baseline lesion count will be a covariate for the primary efficacy endpoint for lesion counts. No
+other covariates are planned to be used in the analyses for this study."
+A290,NCT03445650,A: no posted analysis,Industry,"Aldeyra Therapeutics, Inc.",PHASE3,11,Sjogren-Larsson Syndrome,Visual Index Ichthyosis Severity (VIIS) Scaling Score as Assessed by the Investigator in ADX-102 Treated Patients,,ADJ,EXCLUDE,human coder,NA,"A Mixed Model Repeated Measures (MMRM) model will be used to perform the primary
+analysis of the VIIS scaling score in drug-treated subjects (not vehicle-treated subjects).
+Change from baseline VIIS scaling score will serve as the dependent variable. The
+model will include the baseline value (Visit 1) as a covariate (if useful) and visit
+(treated as a factor; the visit term will cover Visit 1, 5, 7, and 8). An unstructured
+covariance structure will be assumed and a Type III model will be evaluated. If the
+unstructured covariance structure matrix results in a lack of convergence, then Toeplitz
+(TOEP), first-order autoregressive (AR1), compound symmetric (CS) covariance structure
+will be used in that order. If the MMRM model cannot hit convergence with any
+correlation structure, then a within-subject t-test (baseline-adjusted, if useful) will be
+used to compare baseline to Visit 8. It should be noted that improvement will be
+signified by the existence of a negative change score."
+A294,NCT02813265,A: no posted analysis,Industry,"Kala Pharmaceuticals, Inc.",PHASE3,918,Dry Eye Syndromes; Keratoconjunctivitis Sicca,Change From Baseline/Visit 2 (Day 1) in Bulbar Conjunctival Hyperemia at Visit 4 (Day 15),,ADJ,NO_METHODS,human coder,NA,"Had to go to FDA review
+
+All primary endpoints were analyzed using the analysis of covariance (ANCOVA) model with
+baseline value as covariate and treatment group and the randomization strata as fixed factors. In
+the Phase 2 study, the two primary endpoints were tested hierarchically (sign first and symptom
+second). In Study 006, the four primary endpoints were tested using the parallel gatekeeping
+method with recycling unspent α, details of this method are presented in Appendix 3. In Study
+007, the two primary endpoints were tested using the Bonferroni correction. In Study 011, the two
+primary efficacy endpoints were tested using the Hochberg step-up procedure."
+A296,NCT04819776,A: no posted analysis,Industry,Vanda Pharmaceuticals,PHASE3,417,Bipolar I Disorder,Change From Baseline to Week 4 in Young Mania Rating Scale (YMRS) Total Score,,ADJ,UNCLEAR,human coder,NA,"SAP mentions MMRM, from publication:
+
+The primary efficacy parameter for the double-blind phase was change from baseline to week 4 (day 28) in YMRS total score. A restricted maximum likelihood (REML)-based mixed-effects model for repeated measures (MMRM) was applied to analyze the primary efficacy endpoint in the mITT population and included the following time points: days 7, 10, 14, 21, and 28. The MMRM model included the fixed, categorical effects of treatment group, visit, treatment group–by-visit interaction, and pooled sites, as well as the fixed, continuous covariates of baseline score and the baseline score–by-visit interaction."
+A297,NCT03659929,A: no posted analysis,Industry,"Arbor Pharmaceuticals, Inc.",PHASE3,320,Attention Deficit Hyperactivity Disorder,Change From Baseline in Severity of Attention Deficit Hyperactivity (ADHD) Symptoms,,ADJ,ADJ,human coder,NA,"Fixed effects: The following fixed effects are planned:
+x Treatment (class effect: AR19 20 mg/day, AR19 40 mg/day, placebo)
+x Week (class effect: Weeks 1, 2, 3, 4, 5)
+x Baseline AISRS total score
+x Treatment-by-week interaction"
+A298,NCT04313153,A: no posted analysis,Industry,Akebia Therapeutics,PHASE3,319,Anemia,Change From Baseline in Hb to the Average Over the Primary Evaluation Period (PEP) (Weeks 20 to 26),,ADJ,ADJ,human coder,NA,"The primary analysis will use the randomized population with an ANCOVA, with
+randomization stratification factors and baseline Hb as covariates."
+A300,NCT02832063,A: no posted analysis,Industry,AOBiome LLC,PHASE2/PHASE3,372,Acne Vulgaris,Change in Inflammatory and Non-inflammatory Lesion Count,,ADJ,ADJ,human coder,NA,"Change from baseline and percent change from baseline will also be
+provided. In such instance where hypothesis testing will performed, active vs. control,
+ANCOVA will be used for Site and Baseline values."
+A306,NCT06693648,A: no posted analysis,Industry,Amzell,PHASE3,549,"Osteoarthritis of Knee; Osteoarthritis, Knee",Change From Baseline in the WOMAC Pain Sub-score in the Target Knee at Week 2.,,ADJ,ADJ,human coder,NA,"The analysis model will
+be ANCOVA of change from baseline at the corresponding visit with baseline as covariate and
+treatment group & pooled center as factors."
+A310,NCT02666664,A: no posted analysis,Industry,"Esperion Therapeutics, Inc.",PHASE3,2230,Hypercholesterolemia; Atherosclerotic Cardiovascular Diseases,Change From Baseline to Week 52 in Uric Acid (Urate) Level,,DESCRIPTIVE,DESCRIPTIVE,human coder,sap.txt p.22; sap.txt p.24,"Unless otherwise stated, descriptive summaries will be displayed by treatment group
+[...]
+will be summarized using descriptive statistics for the observed value and the change"
+B1,NCT03645057,B: posted analysis,Non-industry,University of Rochester,PHASE3,92,Atopic Dermatitis,Mean Change in Children's PROMIS Pediatric Itch Short-Form,unadj,UNADJ,UNCLEAR,human coder,NA,"From paper: https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.19807
+
+For an effect size of 5.0 in a population with standard deviation of 10.0, a sample size of 16 will provide 80% power to detect a score change of 4 in the primary outcome measures (i.e., itch and pain interference). Analyses were conducted on the 36 dyads that completed the study. Categorical data were summarized as frequencies and continuous data were summarized as means ± standard deviations. Baseline characteristics were stratified by CRIS and TAC among child patients and caregivers, where Wilcoxon rank-sum test and chi-square test were used to evaluate differences between treatments. Primary analyses evaluated 12-week change scores (i.e., 12-week scores—baseline scores) for itch and pain interference between CRIS and TAC, where paired samples t-tests were performed. Negative differences represent improved outcome (i.e., decreased score from baseline) and positive differences represent worsened outcome (i.e., increased score from baseline). Secondary and tertiary analyses followed the same methodology other PROs. Additional analyses evaluated 6-week change scores (i.e., 6-week scores—baseline scores) for all PROs, as well as within-arm analyses comparing baseline to 6- and 12-week scores for each PRO within each study arm. The boxplots generated show the full distribution of PRO scores at each assessment. All statistical tests were performed at the two-tailed 0.05 level of significance using SAS version 9.4 software (SAS Institute, North Carolina)."
+B2,NCT02525796,B: posted analysis,Non-industry,Brigham and Women's Hospital,PHASE2/PHASE3,69,Primary Hyperparathyroidism,Change in Parathyroid Hormone Levels,unadj,UNADJ,UNADJ,human coder,NA,"The primary outcome, ΔPTH in
+response to randomized drug therapy, will be analyzed using a 2-arm ANOVA analysis evaluating
+the difference between EPL and placebo. A 3-arm ANOVA including the amiloride arm will also
+be conducted."
+B3,NCT02229851,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,301,Growth Hormone Disorder; Adult Growth Hormone Deficiency,Change in Truncal Fat Percentage (Week 34),adj,ADJ,ADJ,human coder,NA,"Changes in scores of TRIM-AGHD (total and individual domain scores), SF-36 (physical and
+health component summary scores and individual domain scores) from baseline to the 8, 25, and 34
+week’s measurements will be analysed using a mixed model for repeated measurements (MMRM),
+with treatment, GHD onset type, sex, region, DM and sex by region by DM interaction as factors
+and baseline value as a covariate, all nested within week as a factor."
+B4,NCT02744755,B: posted analysis,Industry,Sandoz,PHASE3,353,Rheumatoid Arthritis,Study Period 1: Change in DAS28-CRP Score From Baseline at Week 12 in Patients Treated With GP2017 and Patients Treated With Humira,unadj,ADJ,ADJ,human coder,NA,"/* Save the LS Means and the differences into datasets */
+ods output Diffs = Diffs LSMeans = LSMeans;
+proc mixed data=DATASETNAME method=reml covtest;
+class VISIT TREATMENT USUBJID REGION RA_MED BODY_WEIGHT;
+model CHG = BSL VISIT TREATMENT VISIT*TREATMENT REGION
+RA_MED BODY_WEIGHT / solution ddfm=KR;
+repeated VISIT / type=un subject=USUBJID;
+lsmeans TREATMENT / diff CL; /* Overall treatment effect */
+lsmeans VISIT*TREATMENT / diff CL; /* treatment effect per visit */"
+B6,NCT01869491,B: posted analysis,Industry,Reckitt Benckiser Healthcare (UK) Limited,PHASE3,1107,Gastroesophageal Reflux Disease; Dyspepsia,Change From Baseline in Reflux Disease Questionnaire (RDQ) Scores for the GERD Dimension,ambiguous,ADJ,ADJ,human coder,NA,"The following SAS core code will be used:
+proc mixed data=XXX method=REML;
+ class treatment center;
+ model chg = base treatment / DDFM=KR;
+ random center;
+ lsmeans treatment/diff cl;
+run;"
+B7,NCT03526874,B: posted analysis,Non-industry,Children's Hospital of Philadelphia,PHASE3,63,"Chronic Migraine, Headache; Episodic Migraine",Mean Change in Pain Intensity Scores Measured by the Numeric Analog Scale (NRS),unadj,UNADJ,UNADJ,human coder,"NCT03526874_Prot_SAP_003.pdf p.27 (s6.3.2, OCR)",The primary analysis will be based on an intention to treat approach. For Objective 1 this will include all subjects who receive the randomized lidocaine versus saline injection at the Study Visit. Difference in mean change in pain score in the lidocaine injection and saline injection groups will be compared using an independent t-test.
+B9,NCT07648628,B: posted analysis,Non-industry,"ESI-PGIMSR, Basaidarapur",PHASE2/PHASE3,200,"Anemia; Anemia, Postpartum; Iron Deficiency Anemia of Pregnancy",Mean Increase in Haemoglobin at 4 Weeks and 6 Weeks in Group I Versus Group II,other,UNADJ,UNADJ,human coder,NA,"Baseline characteristics and treatment differences for means will be assessed with the Student
+t-test for independent groups, assuming equal variances. For the primary endpoint and other
+proportions, Fisher's exact test will be used. Logistic regression will be used to assess the effect
+of baseline characteristics on the primary endpoint. IBM SPSS version 24 software will be used
+for data analysis."
+B10,NCT03832998,B: posted analysis,Industry,Amgen,PHASE3,284,Migraine,Change From Baseline in MMD to Week 9 Through Week 12 (Month 3) of the DBTP,ambiguous,ADJ,ADJ,human coder,NA,"The model will include treatment group, baseline value as covariate, stratification factors
+of region and prior preventive treatment failure status, scheduled visit, and the
+interaction of treatment group with scheduled visit, without any imputation for missing
+data. Subject will be fitted as a random effect. Least squares mean (LSMs), standard
+errors, and associated 95% confidence intervals for each treatment group, difference of
+LSMs compared to placebo group, associated 95% confidence intervals and nominal
+two-sided p-values will be reported."
+B11,NCT03715465,B: posted analysis,Non-industry,University of Michigan,PHASE3,44,Delayed Sleep Phase Syndrome,Change From Baseline Time of Dim Light Melatonin Onset (DLMO) at 4 Weeks,unadj,UNADJ,UNADJ,human coder,NA,"9.2 Data Analysis
+Descriptive analyses will be completed by graphical and numerical summarization of key
+variables. Treatment groups will be compared on pre-treatment demographic and clinical
+variables using t-tests, chi-square tests, and Fisher’s exact tests as appropriate. Variables that
+emerge as potential confounders from this analysis will be controlled for in the final
+analyses. Weekly averages will be calculated for total sleep time, initial sleep latency, sleep
+onset time, and sleep offset time for each week of the study for both actigraphy and sleep
+diary.
+9.2.1 Analysis of Primary Endpoint
+Change in DLMO from pre- to post-treatment will be calculated in minutes for each
+participant. A 2-tailed t-test will evaluate the difference between the change in DLMO
+between the two groups.
+9.2.2 Analysis of Secondary Endpoints
+Linear mixed models using a repeated measures group X time (weeks of study) model will
+be used to determine between-group main effects and interactions with week of study for the
+following actigraphy and sleep diary variables: sleep onset time, initial sleep latency, total
+sleep time, sleep offset time, wake after sleep onset, and sleep efficiency. T-tests (2-tailed)
+will compare group differences in the change from pre- to post-treatment on the following:
+ESS score; SF-12 score; MFI-20 score."
+B12,NCT03191396,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,577,"Diabetes; Diabetes Mellitus, Type 2",Change in HbA1c,adj,ADJ,ADJ,human coder,NA,"n analysis of covariance (ANCOVA) with treatment and the SU and SGLT-2 inhibitors antidiabetic background medication stratification factor (SU +/- metformin, SGLT-2 inhibitors +/-
+metformin, SU + SGLT-2 inhibitors +/- metformin, no SU and no SGLT-2 inhibitors
+(metformin monotherapy)) as categorical effects and baseline HbA1c as a covariate will be used
+to analyse HbA1c values at week 30 for each of the 500 complete data sets generated as part of
+the imputation of missing values. Rubin’s rule will be used to combine the analysis results in
+order to draw inference."
+B13,NCT03681184,B: posted analysis,Industry,Alnylam Pharmaceuticals,PHASE3,39,Primary Hyperoxaluria Type 1 (PH1),Percent Change in 24-hour Urinary Oxalate Excretion Corrected for Body Surface Area (BSA) From Baseline to Month 6,adj,ADJ,ADJ,human coder,NA,"The primary analysis will be performed using a restricted maximum likelihood (REML) based
+Mixed-Effect Model Repeated Measures (MMRM) approach. The outcome variable is percent
+change from baseline in 24-hour urinary oxalate corrected for BSA (mmol/24hr/1.73m2
+) at
+months 3, 4, 5, and 6. Analysis will include fixed effects of treatment arm (lumasiran vs.
+placebo) and scheduled visits (months 3, 4, 5 and 6), as well as continuous, fixed covariate of
+baseline 24-hour urinary oxalate corrected for BSA (mmol/24hr/1.73m2
+) level and patient as a
+random factor."
+B14,NCT01301183,B: posted analysis,Non-industry,Massachusetts General Hospital,PHASE3,75,Anorexia Nervosa,Change in Bone Density Over a 12-month Period,adj,UNADJ,ADJ,human coder,NA,"SAP references ""previous study"" which is highly likely to be NCT00088153. Explicit analysis posted to results as mixed model ANOVA ""After controlling for baseline age and weight changes"", in particular, not the outcome itself"
+B15,NCT02559895,B: posted analysis,Industry,"Alder Biopharmaceuticals, Inc.",PHASE3,898,Migraine Disorders,Change From Baseline in Monthly Migraine Days (Weeks 1-12),adj,ADJ,ADJ,human coder,NA,"An ANCOVA model will be used to test for a difference between treatment arms. This model
+will include the change from baseline measure as the response variable. Treatment and the
+stratification variable: baseline migraine days (continuous covariate) will be the independent
+variables."
+B16,NCT03047005,B: posted analysis,Non-industry,Yale University,PHASE2/PHASE3,68,Binge-Eating Disorder; Obesity,Change in Body Mass Index,adj,UNADJ,UNADJ,human coder,NA,"Overall analysis strategy: Mixed-effects models (Diggle, Heagerty, Liang, & Zeger,
+2002) will be used to compare treatments. These models allow for different numbers of
+observations per participant, use all available data on each participant, and are
+unaffected by randomly missing data. A further advantage is the capacity to test and
+account for individual-difference contributions to the treatment outcomes (Cudeck,
+1996; Cudeck & Klebe, 2002; Hedeker et al., 1996; Hedeker & Gibbons, 1996; Singer,
+1998). They provide flexibility in modeling the correlation structure of the data. In
+models for each outcome, we will include fixed effects of time, BWL, NB and all possible
+interactions, and random participant-level effects. Because we cannot a priori predict
+the shape of the response over time in each arm of the trial we will first treat time as a
+categorical predictor and will then test for polynomial trends over time. We will consider
+different error structures (e.g., AR1, independence) and select the best fitting one based
+on information criteria. We will compare dropout patterns between groups and if there
+are concerns of informative dropout or informative intermittent missing data, we wil"
+B17,NCT04655586,B: posted analysis,Industry,"ARCA Biopharma, Inc.",PHASE2/PHASE3,160,Covid19,"Proportional Change in D-dimer Level From Baseline to Day 8, or Day of Discharge if Prior to Day 8 (Phase 2b)",unadj,UNADJ,UNADJ,human coder,NA,"A Wilcoxon rank sum test will be used to compare proportional change from baseline to Day 8, or Day of Discharge if prior to Day 8, between treatment groups. The between treatment group rank sum test is considered the primary analysis of the primary endpoint."
+B18,NCT03242252,B: posted analysis,Industry,Lexicon Pharmaceuticals,PHASE3,787,Type 2 Diabetes Mellitus; Chronic Kidney Disease Stage 3,Change From Baseline in HbA1c at Week 26,adj,ADJ,ADJ,human coder,NA,"The primary efficacy endpoint of change in HbA1c from baseline to Week 26 will be analyzed by
+an ANCOVA model using HbA1c values measured at baseline and Week 26 (observed or
+imputed)."
+B19,NCT05089084,B: posted analysis,Industry,Arrowhead Pharmaceuticals,PHASE3,75,Familial Chylomicronemia,Percent Change From Baseline at Month 10 in Fasting Triglycerides (TG),unadj,UNADJ,UNADJ,human coder,NA,"Due to the known distribution of TG and percent change from baseline in TG, normality
+assumption is usually difficult to satisfy. A nonparametric approach will be used as the primary analysis for the primary efficacy endpoint. As an extension to the Wilcoxon rank-sum test, the
+Hodges-Lehmann method will be used to estimate the median difference and its corresponding
+95% CI for percent changes between ARO-APOC3 doses and placebo.
+The SAS code for Hodges-Lehmann estimates is listed below:
+proc npar1way data = indata hl alpha=0.05;
+ class trt01pn;
+ var pchg;
+run;
+From the study design, during the randomized period, subjects who discontinue study drug
+prematurely will remain in the study. If a subject who has discontinued study drug fails to attend any follow-up appointments, reasonable efforts will be made in order to encourage the patient to complete the study visits."
+B20,NCT02338193,B: posted analysis,Non-industry,Woman's,PHASE3,69,Diabetes Prevention in Women After GDM Who Are at High-risk,Change in Body Weight,unadj,UNADJ,EXCLUDE,human coder,NA,"Posted PAP is for the wrong trial. But published paper agrees that there was no adjustment:
+
+This was a prospective, randomized, single-blind trial with 3 treatment groups for 24 weeks. The primary trial endpoint was change in absolute body weight with drug treatment from baseline to study completion. Given that there were no previous studies using dapagliflozin in this population, we ran a power analysis based on using repeated measures analysis of variance (ANOVA) with the 3 groups using a power of 0.80, an alpha level of 0.05, and an medium effect size (f=.30) resulting in a required sample size of 18 per group. The study was designed to recruit 22 patients in each arm to ensure that the sample size calculation was met (20% loss rate). The secondary outcome measures included percent change in body weight, anthropometric measurements (BMI, WC, and WHtR), glycemic parameters, lipid profiles, liver enzymes, BP, and insulin sensitivity and secretion indices, which were considered as dependent variables. All data were entered in Excel spreadsheets and subsequently subjected to statistical analyses using SPSS for Windows statistical software (version 24.0.0, SPSS, Chicago, IL) by the statistician who was blinded to the study treatment. Descriptive information was expressed as mean±standard deviation (SD) for continuous variables. Categorical variables were reported as numbers and percentages unless otherwise indicated. All P values were 2 tailed; with statistical significance set at P<.05. Data were assessed for normality using the Kolmogorov-Smirnov test. For comparisons of continuous measures, ANOVAs were performed using 1-way and 2-way repeated measures ANOVAs as appropriate. Bonferroni post hoc analysis was applied to locate the differences among the 3 medication groups in cases in which statistical significance was established."
+B22,NCT05074888,B: posted analysis,Industry,Materia Medica Holding,PHASE3,676,Post-acute COVID-19 Syndrome,Change in the Mean FSS Score.,unadj,UNADJ,UNCLEAR,human coder,NA,"To evaluate the differences in continuous variables obtained in one group at two different
+visits – Student’s test for matched samples"
+B23,NCT03063606,B: posted analysis,Non-industry,Yale University,PHASE2/PHASE3,31,Binge-Eating Disorder; Obesity,Change in Body Mass Index at 4 Months Post-Treatment From Baseline,ambiguous,UNADJ,UNADJ,human coder,NA,"Overall analysis strategy: Mixed-effects models (Diggle, Heagerty, Liang, & Zeger,
+2002) will be used to compare treatments. These models allow for different numbers of
+observations per participant, use all available data on each participant, and are
+unaffected by randomly missing data. A further advantage is the capacity to test and
+account for individual-difference contributions to the treatment outcomes (Cudeck,
+1996; Cudeck & Klebe, 2002; Hedeker et al., 1996; Hedeker & Gibbons, 1996; Singer,
+1998). They provide flexibility in modeling the correlation structure of the data. In
+models for each outcome, we will include fixed effects of time, BWL, NB and all possible
+interactions, and random participant-level effects. Because we cannot a priori predict
+the shape of the response over time in each arm of the trial we will first treat time as a
+categorical predictor and will then test for polynomial trends over time. We will consider
+different error structures (e.g., AR1, independence) and select the best fitting one based
+on information criteria. We will compare dropout patterns between groups and if there
+are concerns of informative dropout or informative intermittent missing data, we will use
+pattern mixture models (Hedeker & Gibbons, 1997) to perform sensitivity analyses."
+B24,NCT04839562,B: posted analysis,Non-industry,Massachusetts General Hospital,PHASE2/PHASE3,66,Attention Deficit Hyperactivity Disorder,Adult Attention Deficit Hyperactivity Disorder (ADHD) Investigator Symptom Rating Scale (AISRS) Total Score,unadj,UNADJ,NO_METHODS,human coder,NA,"From study link (https://www.psychiatrist.com/jcp/solriamfetol-attention-deficit-hyperactivity-disorder-in-adults-double-blind-placebo-controlled-pilot-study/):
+
+AISRS total score data at each study visit were analyzed by a linear mixed-effects regression model comparing mean scores, with fixed effects for treatment group, study visit number (as a 7-level categorical variable), and a group-by-visit number interaction as well as a random patient effect. Maximum likelihood estimation obtained unbiased estimates of the weekly missing data differences. Differences between groups were similarly modeled with a 2-level fixed effect between study visits 0 and 6 for the following: AISRS total and subscale scores, GAF score, MASRS total score, BRIEF-A index and subscale T-scores, PSQI total and subscale scores, ESS score, and cardiovascular measures. Fisher exact test was used to evaluate the following: proportions of patients with ≥ 25% and ≥ 50% improvement on the AISRS; week 6 AISRS total scores ≤ 18 and ≤ 12; CGI “much improved” or “very much improved” week 6 ratings; either of these latter CGI ratings at week 6 with ≥ 25% improved AISRS scores; adverse event (AE) patterns including in any category, moderate or severe AE in a category, and repeated AEs in a category; and a 0.5–standard deviation reduction in BRIEF-A index/subscale scores and the rate of improvement in BRIEF-A index/subscale scores. Proportions of poor sleep quality (PSQI total score > 5) and excessive daytime sleepiness (ESS score ≥ 11) were evaluated at baseline and endpoint. Effect size for AISRS, MASRS, and BRIEF-A scores was estimated as the difference between the treatment groups in the mean change between baseline and week 6, divided by the standard deviation of the baseline scores.19 Patients were counted in each AE category for which they ever reported an AE and included in the severity category corresponding to the highest severity reported. Cardiovascular analyses were based on a mean of the 2 weekly vital sign measurements and included all early drop participant data.
+
+Analysis was performed using SAS v9.4.20 The 2-sided significance level was .05 for all analyses, without adjustment for multiple comparisons given the preliminary nature of this pilot study."
+B25,NCT04542499,B: posted analysis,Industry,AbbVie,PHASE3,507,Parkinson Disease,"Change From Baseline in the Total ""On"" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary for Motor Function Status (Hauser Diary)",adj,ADJ,ADJ,human coder,NA,No stratification was implemented in randomization. The baseline value of each efficacy variable will be included as a covariate in the efficacy analyses.
+B26,NCT02182830,B: posted analysis,Industry,Boehringer Ingelheim,PHASE3,166,"Diabetes Mellitus, Type 2; Hypertension",Change From Baseline in Glycated Haemoglobin (HbA1c) (%) at 24 Weeks,adj,ADJ,ADJ,human coder,NA,"The statistical model will be:
+HbA1c change from baseline at each on-treatment visit = overall mean + HbA1c
+baseline + treatment + renal function + pretreatment with metformin + visit + visit by
+treatment interaction + visit by HbA1c baseline interaction + random error"
+B27,NCT02642393,B: posted analysis,Non-industry,Michael Alan Schwarzschild,PHASE3,298,Parkinson's Disease,Rate of Clinical Decline,ambiguous,ADJ,ADJ,human coder,NA,"The primary analysis of the primary efficacy endpoint will estimate the effectiveness to slow PD
+disease progression of oral inosine titrated to achieve serum urate in the range 7.1 to 8.0 mg/dL.
+The analysis will use the ITT sample to estimate of rate of change of MDS-UPDRS I-III total
+scores during period 1 in a random slopes model with shared baseline, censoring observations
+made subsequent to initiation of dopaminergic therapy. The model will include fixed terms for
+time, treatment x time, and sex, baseline MAO-B inhibitor use, baseline Schwab and England
+ADL score, and their interactions with time and random site- and participant-specific intercepts
+and slopes, each with unstructured covariance. Use of a shared baseline adjusts for baseline
+MDS-UPDRS score14,15 in addition to the adjustment for sex, baseline MAO-B inhibitor use, and
+baseline modified Schwab and England ADL score"
+B30,NCT02491632,B: posted analysis,Non-industry,M.D. Anderson Cancer Center,PHASE2/PHASE3,90,Advanced Malignant Neoplasm; Fatigue; Metastatic Malignant Neoplasm,Change in Functional Assessment of Chronic Illness Therapy-Fatigue (FACIT-F) Levels at Day 8 and Day 29,unadj,UNADJ,EXCLUDE,human coder,NA,"Using a mixed-model analysis, we analyzed the time × treatment effects of the 2 arms on the FACIT-F, FACT physical well-being, and MFSI-SF scores."
+B31,NCT04729621,B: posted analysis,Industry,Teva Pharmaceuticals USA,PHASE3,332,"Osteoporosis, Postmenopausal",Percent Change From Baseline in LS-BMD at Week 52,unadj,ADJ,UNCLEAR,human coder,NA,"PAP mentions ANCOVA, description from posted results unambiguous:
+LS means, differences and confidence intervals (CI) from the ANCOVA model with percent change from baseline to Week 52 in LS-BMD as the outcome, treatment group, region and previous use of bisphosphates as fixed effects, baseline LS-BMD and baseline weight as covariates. Missing outcomes imputed using multiple imputation methods under the MAR assumption."
+B32,NCT02720198,B: posted analysis,Non-industry,Duke University,PHASE3,60,Major Depressive Disorder,Changes of Montgomery-Åsberg Depression Rating Scale (MADRS) Total Score,unadj,ADJ,ADJ,human coder,NA,"Primary efficacy analysis will be conducted in the ITT population using the lastobservation-carried-forward (LOCF) method. Treatment group comparisons will base on
+changes in MADRS from baseline to week 8/end of treatment from repeated measures
+ANOVA or analysis-of-covariance (ANCOVA) model containing treatment site, gender
+and baseline MADRS score included as a covariate."
+B33,NCT05564117,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,307,Overweight; Obesity,Percentage Change in Body Weight,adj,ADJ,ADJ,human coder,NA,"The analysis model for % weight change is a linear regression (ANCOVA) of % weight change
+with randomised treatment as a factor and baseline body weight (kg) as a covariate. The estimated
+treatment differences between oral semaglutide 25 mg once daily and semaglutide placebo will be
+reported together with the associated two-sided 95% confidence intervals (CI) and corresponding
+pvalues."
+B34,NCT03011450,B: posted analysis,Industry,"Kowa Research Institute, Inc.",PHASE3,471,Severe Hypertriglyceridemia,Percent Change in Fasting TG From Baseline to Week 12,unadj,UNADJ,UNADJ,human coder,NA,"After the multiple imputation step, each imputed dataset will be analyzed by nonparametric
+Hodges-Lehmann method. Hodges-Lehmann estimator and standard error will be
+combined to produce treatment difference estimate and 95% confidence interval and
+p-value."
+B35,NCT04116528,B: posted analysis,Non-industry,Stanford University,PHASE3,50,Major Depressive Disorder,"Change in Scale for Suicidal Ideation (SSI) Total Scores Will be Analyzed as the Primary Outcome Measure Using Mixed Effects Models,",ambiguous,ADJ,UNADJ,human coder,NA,"Repeated measurements of the SSI will be compared across treatment groups using a linear
+mixed-effects model. The mixed model makes use of all available SSI scores across the study timepoints
+to estimate group differences in means. The model will include fixed effects of treatment group, time, time
+by treatment group interaction, and a random effect of participant intercept. An unstructured covariance
+matrix, or a first order auto-regressive structure, will be used based on relative model fit according to the
+information criterion index. This model parameterization is suited for testing of between-group differences
+over repeated measurements, consistent with the primary study hypothesis."
+B36,NCT02821416,B: posted analysis,Industry,AstraZeneca,PHASE3,46,Asthma,Change in Percent of Eosinophils in Sputum 7 Hours Post Allergen Challenge,adj,ADJ,ADJ,human coder,NA,"The endpoints of the allergen-induced change in percentage of eosinophils in induced sputum
+at Visits 11 (7-hr post-challenge, primary endpoint) and 12 (24-hr post-challenge, secondary
+endpoint) will be compared between benralizumab and placebo using a repeated measures
+analysis. The dependent variable will be the allergen-induced change in percentage of
+eosinophils in induced sputum. Treatment group will be fitted as an explanatory variable.
+Time post-allergen challenge (7-hr and 24-hr, fitted as a categorical variable) and interaction
+between time post-allergen challenge and treatment will be fitted as fixed effects, and
+allergen-induced change at Screening will be fitted as a covariate. The model is: Allergeninduced change = treatment group + time post-allergen challenge + treatment group*time
+post-allergen challenge + allergen-induced change at screening."
+B37,NCT02446418,B: posted analysis,Industry,GlaxoSmithKline,PHASE3,423,Asthma,Change From Baseline in Asthma Control Test (ACT) Total Score at Week 12,ambiguous,ADJ,ADJ,human coder,NA,"Model Specification
+! The primary endpoint will be performed on both the ITT and the PP populations, and analysed using an
+MMRM model utilizing the REML estimation approach and a default covariance structure of
+unstructured
+! Terms fitted in the model will include:
+Response : Change from Baseline in ACT Total Score
+Fixed Categorical : Randomised treatment, visit (Week 6 and Week 12), gender, country
+Fixed Continuous : Baseline ACT total score, age
+Interaction terms : Randomised treatment-by-visit, baseline ACT total score-by-visit
+Random effect : Subject"
+B38,NCT03287791,B: posted analysis,Industry,Actavis Inc.,PHASE3,924,Rosacea,Percent Change From Baseline in the Inflammatory Lesions (Papules and Pustules) Counts at Week 12,unadj,UNADJ,UNADJ,human coder,NA,"To this end, first an ANOVA model will be fit with percent change from Baseline in lesion
+count as outcome and treatment, center and treatment-by-center interaction, as factors on the
+data from Test and Reference treatments only (excluding Vehicle patients). If the treatmentby-center interaction factor is not significant at the 0.05 level, the model will be rerun without
+the interaction term"
+B39,NCT02512068,B: posted analysis,Industry,Takeda,PHASE3,107,Type 2 Diabetes Mellitus,Change From Baseline in HbA1c at the End of Treatment Period I,adj,ADJ,ADJ,human coder,NA,"The population mean change in HbA1c at the end of Treatment
+Period I from Week 0 will be compared between the SYR-472
+25 mg/SYR-472 25 mg group and placebo/SYR-472 25 mg group
+based on an analysis of covariance (ANCOVA) model for the
+change in HbA1c at the end of Treatment Period I from Week 0 with
+factors of treatment group and HbA1c at Week 0."
+B40,NCT03829241,B: posted analysis,Industry,"Biohaven Pharmaceuticals, Inc.",PHASE3,881,Generalized Anxiety Disorder,Change From Baseline in the HAM-A Total Score at Week 8,adj,ADJ,ADJ,human coder,NA,The randomization was not stratified. The analysis of the primary endpoint and other continuous change from baseline efficacy endpoints will be adjusted by the baseline value of the endpointas a covariate in statistical models.
+B41,NCT03952806,B: posted analysis,Industry,"Biohaven Pharmaceuticals, Inc.",PHASE3,421,Multiple System Atrophy,Change From Baseline in the Modified UMSARS Score at Week 48,adj,ADJ,ADJ,human coder,"NCT03952806_SAP_001.pdf p.32 (s6.1.4, OCR)",The analysis of the primary endpoint and other continuous efficacy endpoints will also be adjusted by the baseline value of the endpoint as a covariate in statistical models.
+B42,NCT05217680,B: posted analysis,Industry,Laboratorios Sophia S.A de C.V.,PHASE3,509,Diabetic Macular Edema,Best Corrected Visual Acuity,unadj,ADJ,UNCLEAR,human coder,NA,"That same difference within groups will be made for each of the values observed over time and
+estimated least squares (LSM) averages will be compared between groups over time with an
+repeated measurements Analysis of Variance (ANOVA) adjusted for the baseline value of each
+patient."
+B43,NCT04174365,B: posted analysis,Industry,"Otsuka Pharmaceutical Development & Commercialization, Inc.",PHASE3,119,Irritability Associated With Autism Spectrum Disorder (ASD),Mean Change From Baseline to Week 8 in Aberrant Behavior Checklist - Irritability (ABC-I) Subscale Score,adj,ADJ,ADJ,second coder (verified quote; same code),other_docs/Prot_002.txt p.80; other_docs/Prot_002.txt p.80,"fixed-class effect terms of treatment, trial center, visit week, and an interaction term of treatment-by-visit week, and includes the interaction term of baseline values of ABC-I subscale score by visit week as a covariate.
+[...]
+The primary statistical comparison of interest is the difference between brexpiprazole and placebo at Week 8, analyzed using a MMRM analysis with an unstructured (UN)"
+B46,NCT05740813,B: posted analysis,Non-industry,"Merit E. Cudkowicz, MD",PHASE2/PHASE3,310,Amyotrophic Lateral Sclerosis,Disease Progression as Assessed by the ALSFRS-R-Slope,other,ADJ,UNCLEAR,human coder,"sap.txt p.23; HEALEY Master Protocol (NCT04297683, Prot_000.pdf) s11.2.2","The primary analysis for RGF is a Bayesian shared-parameter model of function and survival.
+[...]
+(Master Protocol s11.2.2) The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R for placebo participants and a proportional slowing in the rate of progression for active treatment participants at each time point.
+[...]
+The model incorporates participant-level random effects in the baseline value of the ALSFRS-R (intercept) and in the rate of progression (slope)"
+B48,NCT02487225,B: posted analysis,Non-industry,Mayo Clinic,PHASE3,83,Acute Pancreatitis (AP); Gallstone Pancreatitis; Alcoholic Pancreatitis,Change in C-reactive Protein (C-RP) From Admission Baseline at One Week.,unadj,UNADJ,UNADJ,human coder,NA,"Outcomes will primarily be descriptive statistics such as means and percents.
+Continuous secondary end points will be analyzed with the t-test if the data are normally
+distributed and the Wilcoxon Rank Sum test if non-normal. Analyses of dichotomous secondary
+end points will use either the Chi-squared test or Fisher's Exact Test comparing proportions.
+Kaplan-Meier will be used to estimate survival. An interim analysis of data for preliminary
+review of less than target accrual may be done."
+B49,NCT04596631,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,132,"Diabetes Mellitus, Type 2",Change From Baseline (Week 0) to Week 26 in Glycosylated Haemoglobin (HbA1c)- Percentage Point,adj,ADJ,ADJ,human coder,NA,"Analysis model: For each of the 1000 (now complete) imputed datasets the change in HbA1c from
+baseline to week 26 will be analysed using an ANCOVA with treatment, sex, age group and the
+interaction between sex and age group as categorical fixed effects and baseline HbA1c as covariate"
+B51,NCT00424099,B: posted analysis,Non-industry,M.D. Anderson Cancer Center,PHASE2/PHASE3,197,Advanced Cancer; Fatigue,Change in Functional Assessment of Chronic Illness Therapy-Fatigue (FACIT-F) Fatigue Subscale Score,unadj,ADJ,ADJ,human coder,NA,"The effect of the interventions on fatigue, physiological symptoms, and psychological symptoms will
+be tested using ANCOVA in SAS (SAS Institute, Cary, NC). The fatigue outcome variable will be regressed
+onto the treatment group variables (two main effects of RN phone call and methylphenidate, each with two
+subgroups) with covariance adjustment for the baseline value of the outcome variable"
+B52,NCT03997383,B: posted analysis,Industry,Alnylam Pharmaceuticals,PHASE3,360,Transthyretin Amyloidosis (ATTR) With Cardiomyopathy,Change From Baseline at Month 12 in Six-Minute Walk Test (6-MWT),unadj,UNADJ,UNADJ,human coder,NA,"The primary analysis will be performed using the stratified Wilcoxon Rank Sum test for the
+FAS, stratified by baseline tafamidis use (yes vs. no). The analysis will be based on the
+following assumptions for missing data at Month 12:"
+B53,NCT04195906,B: posted analysis,Non-industry,Sanifit Therapeutics S. A.,PHASE3,71,Calciphylaxis; Calcific Uremic Arteriolopathy,Absolute Change in the BWAT - CUA Score for the Primary Lesion,adj,ADJ,ADJ,human coder,NA,"The comparison of absolute change from baseline to Week 12 in BWAT-CUA score between
+treatment groups will be achieved using a MMRM analysis to estimate the difference between
+randomized treatment groups least squares means (LS means) at 12 weeks. The model will
+include fixed effect terms for randomized treatment, visit (Week 2 Day 3, Week 4 Day 3, Week
+6 Day 3, Week 8 Day 3, Week 10 Day 3 and Week 12 Day 5) and visit by randomized treatment
+interaction; the model will also include baseline STS use as a fixed effect and baseline BWATCUA score will be included as a covariate"
+B54,NCT01603602,B: posted analysis,Industry,Allergan,PHASE3,235,Pediatrics; Muscle Spasticity; Cerebral Palsy,Average Change From Baseline in Modified Ashworth Scale-Bohannon (MAS-B) Score of the Principal Muscle Group at Weeks 4 and 6,adj,ADJ,ADJ,human coder,NA,"The hypothesis will be tested using Mixed Model
+Repeated Measures (MMRM) at significance level of 0.05. The primary variable will be
+summarized by treatment group. The differences of each BOTOX dose group and the placebo
+group will be used to test the null hypothesis. The analysis will include weeks 2, 4, 6, 8, 12 data.
+The model will include baseline MAS-B as a covariate and factors of age group, principal
+muscle group, treatment group, visit, treatment-by-visit interaction, study center, and previous
+botulinum toxin exposure"
+B55,NCT04436510,B: posted analysis,Non-industry,"Merit E. Cudkowicz, MD",PHASE2/PHASE3,167,Amyotrophic Lateral Sclerosis,Disease Progression as Assessed by the ALSFRS-R-Slope,other,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.5; publication p.Section 11.2.2 Primary Efficacy Analysis,"Revision of Section 6.5.2 Repeated-measures Model to add a fixed term for treatment group (removing the shared-baseline assumption at the recommendation of the FDA)
+[...]
+The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R for placebo participants and a proportional slowing in the rate of progression for active treatment participants at each time point."
+B56,NCT04085601,B: posted analysis,Industry,"Apellis Pharmaceuticals, Inc.",PHASE3,53,Paroxysmal Nocturnal Hemoglobinuria,Change From Baseline in Lactate Dehydrogenase (LDH) Concentration At Week 26,adj,ADJ,ADJ,human coder,NCT04085601_SAP_001.pdf p.28,"Each of the 1000 complete data sets from Step 3 will be analyzed using analysis of covariance (ANCOVA) with CFB for LDH level at Week 26 as the response variable and with treatment as fixed effect, adjusted for baseline LDH level and stratification factor using PROC GLM or PROC MIXED of SAS."
+B58,NCT02729051,B: posted analysis,Industry,GlaxoSmithKline,PHASE3,1055,"Pulmonary Disease, Chronic Obstructive",Change From Baseline in Trough Forced Expiratory Volume in One Second (FEV1) at Week 24,adj,ADJ,ADJ,human coder,NA,"The primary endpoint of change from baseline in trough FEV1 will be analyzed in the mPP
+population, using a mixed model repeated measures (MMRM) analysis, including trough FEV1
+recorded at each of Week 4, 12 and 24. The model will include covariates of baseline FEV1,
+stratum (number of long-acting bronchodilators per day during the run-in), Visit, geographical
+region, treatment and Visit by baseline interaction. A Visit by treatment interaction term will also
+be included to allow treatment effects to be estimated at each visit separat"
+B59,NCT05850494,B: posted analysis,Industry,AstraZeneca,PHASE3,52,Asthma,Change From Baseline in Normalized Forced Expiratory Volume in 1 Second (FEV1) Area Under the Curve From 0 to 15 Minutes (AUC0-15 Min) Post-dose,ambiguous,ADJ,ADJ,human coder,Prot_002.pdf p.56 (protocol; SAP redacted),"A Mixed Model Repeated Measures analysis with treatment sequence, period, average baseline FEV1, and treatment as fixed effects, and participant within sequence as the random effect will be used."
+B60,NCT03021187,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,731,"Diabetes; Diabetes Mellitus, Type 2",Change in HbA1c (Week 26),ambiguous,ADJ,ADJ,human coder,NA,"An analysis of covariance (ANCOVA) with region, stratification factors and the interaction
+between the stratification factors as categorical fixed effects and baseline HbA1c
+measurement as a covariate will be fitted to observed values of the change from baseline in
+HbA1c at week 26."
+B61,NCT04916470,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,617,"Heart Failure With Preserved Ejection Fraction (HFpEF) and Diabetes Mellitus, Type 2",Change in KCCQ (Kansas City Cardiomyopathy Questionnaire) Clinical Summary Score,adj,ADJ,ADJ,human coder,NA,"The change from baseline to week 52 will be analysed using an analysis of covariance (ANCOVA)
+with randomised treatment and stratification (BMI <35.0 kg/m2
+, BMI ≥35.0 kg/m2
+) as factors, and
+baseline KCCQ-CSS as covariate for each of the 1000 complete data sets."
+B62,NCT03273387,B: posted analysis,Non-industry,Universitas Indonesia,PHASE2/PHASE3,26,Precapillary Pulmonary Hypertension,Changes in Right Ventricular Ejection Fraction (RVEF %) After 3 Months Intervention,unadj,UNADJ,UNCLEAR,human coder,NA,"Numerical data were analyzed using independent t tests
+between trimetazidine and placebo group."
+B63,NCT02709655,B: posted analysis,Industry,H. Lundbeck A/S,PHASE3,683,"Depressive Disorder, Major",Change From Baseline in Children Depression Rating Scale - Revised (CDRS-R) Total Score at Week 8 of Phase B,ambiguous,ADJ,ADJ,human coder,NA,"Change from Baseline B in the CDRS-R total in Phase B, will be analysed using a restricted
+maximum likelihood (REML)-based Mixed Model Repeated Measurements (MMRM)
+approach with freely varying mean and covariance structure and with country, treatment
+(vortioxetine 10 mg/day, vortioxetine 20 mg/day, fluoxetine, and placebo), and Week as fixed
+factors and Baseline B CDRS-R total score as a continuous covariate, the treatment-by-week
+interaction, and Baseline B CDRS-R-by-Week interaction."
+B64,NCT05878093,B: posted analysis,Industry,Sanofi,PHASE3,63,Chronic Rhinosinusitis With Nasal Polyps,Change From Baseline in Nasal Polyps Score at Week 24,adj,ADJ,ADJ,human coder,NA,"Mean change difference between
+interventions from ANCOVA model
+with study intervention and
+screening blood eosinophil count
+strata, and baseline measurement
+as covariates is used. Statistical
+inference obtained from all imputed
+data by ANCOVA model will be
+combined using Rubin’s rule."
+B65,NCT04308590,B: posted analysis,Industry,Corcept Therapeutics,PHASE3,137,Hypercortisolism,Change in Average 24-hour SBP,adj,ADJ,ADJ,human coder,NA,"The MMRM model will include Baseline 24-hour average SBP as a covariate; treatment, visit,
+and treatment by visit interaction, and stratification factor as fixed effects; patients within
+treatment groups as random effects."
+B66,NCT03429049,B: posted analysis,Industry,Centrexion Therapeutics,PHASE3,332,"Osteoarthritis, Knee",Change From Baseline in Average Weekly Pain With Walking (NPRS 0-10) in the Index Knee,adj,ADJ,EXCLUDE,human coder,NA,"SAP was vague, but
+From posted results:
+
+The NRS least squares mean difference in change from baseline between treatment arms was analyzed with a mixed model for repeated measures (MMRM). It included terms for treatment, pooled study center, baseline K L grade category for the index knee, baseline BMI category, sex, study week, treatment by visit study week interaction, and baseline average daily pain with walking NPRS (0-10) score as covariates, using an unstructured covariance structure."
+B67,NCT03021486,B: posted analysis,Non-industry,M.D. Anderson Cancer Center,PHASE2/PHASE3,70,Advanced Malignant Neoplasm; Delirium; Locally Advanced Malignant Neoplasm,Change in Richmond Agitation Sedation Score (RASS) (0-24h),unadj,UNADJ,EXCLUDE,human coder,NA,"We will perform a 1-way, repeated-measures ANOVA for each
+treatment arm by fitting a linear mixed-effects model to the RASS scores over time, separately for
+each treatment group. We will verify model assumptions by graphing the raw data and model
+residuals
+
+Actual publication also does not adjust:
+We computed the changes before and after blinded medication administration and corresponding 95% confidence interval for secondary outcomes. The 2-tailed Wilcoxon Rank Sum test for continuous variables and 2-tailed Fisher’s exact test for categorical variables. All analyses were two-sided tests. For our pre-specified primary outcome analysis, a 2-sided P-value of 0·05 or less was considered to be statistically significant. We did not adjust for multiple comparisons and all secondary findings are considered to be hypothesis-generating."
+B68,NCT04074161,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,338,Overweight; Obesity,Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg),adj,ADJ,ADJ,human coder,NA,"he analysis model for % weight change is a linear regression (ANCOVA) of % weight change
+with randomised treatment as a factor and baseline body weight (kg) as covariate."
+B69,NCT04688775,B: posted analysis,Industry,H. Lundbeck A/S,PHASE3,231,"Cluster Headache, Episodic","Change From Baseline in the Number of Weekly Cluster Headache (CH) Attacks, Averaged Over Weeks 1-2",ambiguous,ADJ,ADJ,human coder,sap.txt p.57; sap.txt p.58,"PRIMARY ANALYSIS
+[...]
+class usubjid country (ref=’xxx’) trt01p avisit;
+model chg = base*avisit country trt01p*avisit /s ddfm=kr;
+repeated avisit /subject=usubjid type=UN;"
+B71,NCT02885636,B: posted analysis,Non-industry,Mayo Clinic,PHASE3,30,"Congestive Heart Failure; Heart Failure, Left-Sided; Left-Sided Heart Failure",Change in 20 Watt Exercise Pulmonary Vascular Resistance (PVR),adj,ADJ,ADJ,human coder,NA,"The effect of albuterol relative to placebo on primary and secondary endpoints will be evaluated by
+analysis of covariance (ANCOVA) taking into account rest/exercise values prior to study drug and
+following albuterol or placebo."
+B72,NCT03448419,B: posted analysis,Industry,Boehringer Ingelheim,PHASE3,312,Heart Failure,Change From Baseline to Week 12 in Exercise Capacity as Measured by the 6-Minutes-Walking-Test (6MWT) Distance,unadj,UNADJ,UNADJ,human coder,"SAP p.33 (s7.4.1, primary analysis)","the change from baseline to week 12 in distance walked in 6 minutes will be evaluated using a normal approximation of the Wilcoxon rank test using the randomised set. For estimation of effect, non-parametric Hodges-Lehmann estimate for the median difference will be used."
+B74,NCT02573883,B: posted analysis,Non-industry,Medstar Health Research Institute,PHASE3,52,Vulvar Lichen Sclerosus,Change in SkinDEX-29 Score,unadj,UNADJ,UNADJ,human coder,NA,"Statistical intention-to-treat and per protocol analysis will be completed in R (version 3.4, Vienna,
+Austria 2017) with demographic and questionnaire scores reported as means and standard deviations or
+medians and interquartile ranges. Chi square or Fisher’s exact, two-sample t-test and Mann Whitney U will be
+used to compare categorical, continuous, and non-parametric variables, respectively. D-Agostino test will be
+used to assess normality. Two-way ANOVA analysis of mean Skindex-29 score improvement based on prior
+steroid exposure and treatment group will be performed."
+B75,NCT04659863,B: posted analysis,Industry,Novartis Pharmaceuticals,PHASE3,13,Familial Hypercholesterolemia - Homozygous,Percentage Change in LDL-C From Baseline to Day 330 (Part 1/Year 1),unadj,UNADJ,UNADJ,human coder,NA,"The primary analysis will summarize change from baseline using summary statistics to
+characterize change from baseline in LDL-C by treatment group and the difference between
+treatment groups along with 95% CI at the Day 330 time point. No formal hypothesis testing is planned. The individual patients' data on the percentage change in LDL-C from baseline at Day
+330 will be listed and depicted by waterfall plots."
+B78,NCT04322604,B: posted analysis,Industry,Allakos Inc.,PHASE3,181,Eosinophilic Gastritis; Eosinophilic Duodenitis,Change in PRO Total Symptom Score (TSS) From Baseline to Weeks 23-24,adj,ADJ,ADJ,human coder,NCT04322604_SAP_001.pdf p.38 (s6.11.4),"The second co-primary endpoint will be analyzed by ANCOVA (primary analysis) using the imputed data set (Section 5.4.2). The LS mean, SE, and 95% CI for each treatment group and for the between group difference will be derived from ANCOVA with treatment as factor, baseline PRO TSS (continuous) and disease strata (EG ± EoD, EoD) as covariates."
+B79,NCT04984993,B: posted analysis,Industry,Futura Medical Developments Ltd.,PHASE3,116,Erectile Dysfunction,"Change From Baseline in the Erectile Function (EF) Domain of the International Index of Erectile Function (IIEF) Questionnaire, in Patients Randomised to MED3000, at Week 24",unadj,UNADJ,EXCLUDE,human coder,NA,"In general, safety and effectiveness variables will be presented by means of descriptive statistics and
+figures, as appropriate, by treatment group and by time point, where applicable. Continuous
+variables will be summarised using the number of non-missing observations, mean, standard
+deviation (SD), median, first and third quartiles, minimum and maximum. Categorical variables will
+be presented using number of patients and percentages, with percentages based on the number of
+non-missing values. For ordered categorical variables, cumulative percentages may also be
+presented. Two-sided, 95% confidence intervals will be presented as part of the descriptive
+statistics. Summaries will be based on observed data. In addition, multiple imputation will be used
+to produce summaries whilst taking into account treatment discontinuations and other missing data.
+
+NOTE: sort of strange that primary efficacy is not a comparison, but just a measure, but actually, there is indeed a missed adjustment opportunity here: one can do the estiamtor:
+mean(change) + beta * (mean_full(baseline) - mean_treat(baseline)),
+where beta is the OLS coefficient regressing change on baseline within the treated sample."
+B80,NCT05099640,B: posted analysis,Industry,PTC Therapeutics,PHASE3,157,Phenylketonuria,Part 2 Double-blind Phase: Mean Change From Baseline in Blood Phenylketonuria (Phe) Level to Weeks 5 and 6 (Averaged Over a 2-week Period) in Participants With Phe Reduction From Baseline ≥30% During Part 1,adj,ADJ,ADJ,human coder,NA,"A mixed model repeated measures (MMRM) model will be used to analyze the blood Phe level
+data in the stratum with mean percent reduction in blood Phe levels of ≥30% during Part 1. The
+response variable is the change from baseline in blood Phe measured at post-baseline
+assessments for each subject. All blood Phe measurement will be assigned to an analysis visit
+according to the analysis visit window described in Section 3.4.4. The model will include fixed
+effects for treatment, baseline blood Phe, baseline Phe level (<600 μmol/L or ≥600 μmol/L), visit
+(categorical, equivalent to the 2-week dosing periods), and visit-by-treatment interaction. In
+addition, subject will be included as random effect."
+B81,NCT01177137,B: posted analysis,Non-industry,Johns Hopkins Bloomberg School of Public Health,PHASE3,151,Subjective Tinnitus,"Change in Tinnitus Questionnaire (TQ) From Baseline to 3, 6, 12, and 18 Months",adj,UNADJ,UNADJ,human coder,NA,"Let TQ denote the TQ score. We expect effects of Clinical Center, Audiologist, treatment
+group, and possibly personality traits as measured by the State-Trait Anxiety Index (STAI) or
+Positive and Negative Affect Schedule (PANAS); or other factors such as hearing difficulty
+measured using the Hearing Handicap Inventory (HHI), or early completion of treatment. We
+will use models of the form:
+TQ = ijkgt 0 c j a k g g t 1 1i 2 2i ijkgt â + â C + â A + ã G + ôT + ñ PT + ñ PT + å
+ where:
+ j indexes Clinical Center;
+k indexes Audiologist;
+g indexes Group;
+t indexes Time; and
+I indexes Study Participant.
+Both Study Audiologist and Study Participant are nested within Clinical Centers. The
+parameter of interest is ãg 1 , with ã representing the difference between Group 1 (full TRT) and
+Group 3 (SC). (G represents a dummy variable for Groups). âa c and â provide comparisons
+between Study Audiologists and Clinical Centers; C and A are dummy variables. ô captures the
+effect of time; T hs the values of 0, 3, 6, 12, and 18. 1 ñ1 2 and ñ capture differences in
+psychometric instruments measurements, e.g., the STAI and PANAS, respectively. Other factors
+may also be included as necessary (ñ3 4 , ñ , etc.)."
+B82,NCT05683340,B: posted analysis,Industry,"Otsuka Pharmaceutical Co., Ltd.",PHASE3,96,Hyper-low-density Lipoprotein (LDL) Cholesterolemia,Percent Change in LDL-C From Baseline to Week 12,adj,ADJ,ADJ,human coder,NA,"A MMRM analysis assuming MAR will be performed using the OC data set. The
+comparison between groups will be performed based on the least-squares mean
+difference between the ETC-1002 group and placebo group at Week 12. The two-sided
+significance level will be set at 0.05. The MMRM model will include the treatment
+group, randomization stratification factor, visit, and treatment group-by-visit interaction
+as factors, with baseline and baseline-by-visit interaction as covariates using an
+unstructured error covariance matrix. The Kenward-Roger method will be used to
+calculate the degree of freedom. If the MMRM procedure fails to converge in variance
+component estimation, the following error covariance structures will be used in sequence
+of 1) heterogeneous toeplitz, 2) heterogeneous autoregressive of order 1, and 3)
+heterogeneous compound symmetry, and the first structure to yield convergence will be
+used. If a structure other than unstructured is selected, a sandwich estimator of standard
+error will be used."
+B83,NCT02367105,B: posted analysis,Non-industry,VA Office of Research and Development,PHASE3,83,Obesity and Hypogonadism,Change in the Physical Performance Test,adj,ADJ,ADJ,human coder,NA,"SAP somewhat wishy-washy:
+The longitudinal
+analysis of all outcomes will be performed using a random effects mixed model repeated measures analysis of covariance
+in which lifestyle therapy + testosterone replacement therapy (LT+Test) and lifestyle therapy + testosterone placebo
+(LT+Pbo) constitute the primary factors to be evaluated and potential covariates may include baseline values, years of
+education (for cognitive measures), and other measures of clinical status as appropriate.
+
+Publication confirms use of baseline (https://www.sciencedirect.com/science/article/pii/S0002916522004919?via%3Dihub):
+
+Baseline characteristics were compared by using ANOVA or Fisher’s exact test. Longitudinal changes between groups were tested with the use of mixed-model repeated-measures ANCOVAs. Change from baseline was used as the dependent variable with group, visit, and group × time as independent effects and baseline values, age, and years of education as covariates."
+B84,NCT02460978,B: posted analysis,Industry,AstraZeneca,PHASE3,815,Type 1 Diabetes Mellitus,Adjusted Mean Change From Baseline in HbA1c at Week 24,adj,ADJ,ADJ,human coder,"NCT02460978_SAP_000.pdf p.29 (s4.1.5.1, OCR)","In summaries of efficacy endpoints examining changes from baseline at Week t or Week t LOCF, ANCOVA of the differences between post-baseline and baseline measurements will be performed, with treatment group and randomization stratification factors (i.e. one term for each combination of all stratification factors) as effects and the baseline measurement as a covariate."
+B85,NCT02827708,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,324,"Diabetes; Diabetes Mellitus, Type 2",Change in HbA1c,ambiguous,ADJ,ADJ,human coder,NA,"For each of the 1000 (now complete) imputed data sets, the change in HbA1c from baseline to week
+26 will be analysed using an ANCOVA with treatment, region, stratification factors and the
+interaction between the two stratification factors as categorical fixed effects and baseline HbA1c as
+covariate. The results obtained from analysing the datasets will be combined using Rubin’s rule3 to
+draw inference."
+B86,NCT03337308,B: posted analysis,Industry,"Esperion Therapeutics, Inc.",PHASE3,382,Hyperlipidemias,Percent Change From Baseline to Week 12 in Low-density Lipoprotein Cholesterol (LDL-C),adj,ADJ,ADJ,human coder,NA,"An ANCOVA with treatment group and randomization stratification as factors and
+baseline LDL-C as a covariate will be performed to compare treatment groups (LDL-C:
+FDC vs. placebo, FDC vs. EZE; and FDC vs. BA) for the primary endpoint using the
+FAS."
+B87,NCT02471339,B: posted analysis,Non-industry,National Cancer Institute (NCI),PHASE3,66,Neurofibromatosis Type 1; Plexiform Neurofibromas,Mean Pain Interference Mean Score Change From Baseline to 8 Weeks Between the Acceptance and Commitment Therapy Intervention Group and the Waitlist Group,adj,UNADJ,UNADJ,human coder,NA,"Descriptive statistics will be computed on the primary and secondary outcome measures
+(means, standard deviations, etc.). If there are significant differences between the groups at
+baseline (for example, with respect to gender or number of patients on pain medication), analysis
+of covariance (ANCOVA) may be used to control for these differences statistically during
+follow-up analyses (treating baseline as a covariate)."
+B89,NCT02964247,B: posted analysis,Industry,Novo Nordisk A/S,PHASE3,303,"Diabetes; Diabetes Mellitus, Type 2",Change in HbA1c,ambiguous,ADJ,ADJ,human coder,NA,"An analysis of covariance (ANCOVA) with country and the stratification factor (metformin
+use at baseline: yes vs no) as categorical fixed effects and baseline HbA1c measurement as a
+covariate will be fitted to observed values of the change from baseline at week 26 in HbA1c."
+B90,NCT05255991,B: posted analysis,Industry,United Therapeutics,PHASE3,597,Idiopathic Pulmonary Fibrosis; Interstitial Lung Disease,Change in Absolute FVC From Baseline to Week 52,unadj,ADJ,ADJ,human coder,"NCT05255991_SAP_001.pdf p.26 (s11.1.2, OCR)","The MMRM will include the change from baseline in FVC as the dependent variable; treatment, week, and treatment by week interaction as fixed effects; and baseline FVC and IPF background therapy (with 3 levels: nintedanib, pirfenidone, or no background therapy) as covariates."
+B91,NCT04436497,B: posted analysis,Non-industry,"Merit E. Cudkowicz, MD",PHASE2/PHASE3,162,Amyotrophic Lateral Sclerosis,Disease Progression as Assessed by the ALSFRS-R Total Score,other,ADJ,ADJ,second coder (verified quote; same code),sap.txt p.24; publication p.Master Protocol Section 11.2.2 Primary Efficacy Analysis; publication p.Master Protocol Section 11.2.2 Primary Efficacy Analysis,"The primary analysis for RGA is a Bayesian shared-parameter, repeated-measures model of
+ALSFRS-R that accounts for loss of follow-up due to mortality. Details of the model, including
+documentation of operating characteristics under a range of scenarios, are provided in the ""ALS
+Master Protocol Recommended Statistical Analysis, Design and Simulation Report""
+[...]
+The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R
+for placebo participants and a proportional slowing in the rate of progression for active treatment
+participants at each time point.
+[...]
+The model incorporates participant-level random effects in the baseline value of the ALSFRS-R
+(intercept) and in the rate of progression (slope); covariate effects to account for covariate-
+explainable differences in rates of progression based on participant-specific baseline covariates;"
+B92,NCT03539900,B: posted analysis,Non-industry,Yale University,PHASE2/PHASE3,89,Binge-Eating Disorder,Change in Binge Eating Frequency,ambiguous,UNADJ,UNADJ,second coder (verified quote; same code),sap.txt p.28; sap.txt p.29; sap.txt p.29,"In models for each outcome in Aims 1 & 2, we will include obesity status (obese vs. non-obese) and treatment (NB vs. placebo) as between-subject effects, time (see Aim-specific study time points) as a withinsubjects factor, and subject as the clustering factor.
+[...]
+All possible interactions will be modeled and the following primary a priori contrast will be tested: 1) placebo NB vs. active NB.
+[...]
+Primary Aim 1. We will use the mixed models described above to test the effectiveness of NB medication for BED patients with and without obesity."
+B93,NCT02413398,B: posted analysis,Industry,AstraZeneca,PHASE3,321,Type 2 Diabetes Mellitus,Adjusted Mean Change From Baseline in Hemoglobin A1c (HbA1c) at Week 24,ambiguous,ADJ,ADJ,human coder,NA,"Unless otherwise specified, when an analysis of covariance (ANCOVA) model is used to
+analyze a continuous variable, the model will include the fixed main effects of treatment
+group, anti-diabetic treatment strata at randomization, and the baseline measurement as a
+covariate."
+B94,NCT02164578,B: posted analysis,Non-industry,GWT-TUD GmbH,PHASE3,179,Type 2 Diabetic Patients,Change in Post-ischemic Forearm Blood Flow,adj,ADJ,ADJ,human coder,NA,"First of all the assumption of normally distributed data will be checked with Shapiro-Wilk test by
+treatment group. If the hypothesis of normally distributed data cannot be rejected for both treatment
+groups treatments will be compared by an ANCOVA procedure which includes “treatment” as the main
+factor and “baseline value” as covariate. T-Tests for independent samples will be used to compare
+groups at baseline."
+B95,NCT02065713,B: posted analysis,Non-industry,Instituto de Medicina Molecular João Lobo Antunes,PHASE3,44,Psoriatic Arthritis,Dactylitis Severity Score (DSS),unadj,UNADJ,UNADJ,human coder,NA,"T-student test (or Mann-Whitney, if normality assumption will not be verified) will be
+used to compare means for dactylitis severity score between treatment groups. The
+mean change of score and respective standard deviations will be calculated and
+comparison between treatment groups will be made by T-student test (or MannWhitney, if normality assumption is not verified).
+Effect estimation will be made by differences between treatment mean scores and will
+be adjusted for eventual non-homogenous baseline characteristics."
+B96,NCT02629861,B: posted analysis,Industry,"Teva Branded Pharmaceutical Products R&D, Inc.",PHASE3,875,Migraine,Change From Baseline in the Monthly Average Number of Migraine Days During the 12-Week Period After the First Dose of Study Drug,unadj,ADJ,ADJ,human coder,NA,"An analysis of covariance (ANCOVA) method will be applied for the primary analysis. The model
+will include treatment, sex, region (Table 2) , and baseline preventive migraine medication use
+(yes/no) as fixed effects; the baseline number of migraine days and years since onset of migraine as
+covariates. The least square (LS) means for the treatment groups, LS mean and corresponding 95%
+confidence intervals for the treatment differences (TEV-48125 – placebo), and associated p-value
+will be provided."
+B97,NCT02795117,B: posted analysis,Industry,Padagis LLC,PHASE3,486,Rosacea,Mean Percent Change From Baseline in the Inflammatory (Papules and Pustules) Lesion Count,unadj,UNADJ,UNADJ,human coder,NA,The two-sided 90% confidence interval will be constructed using an ANOVA model adjusting for the effects of treatment and site.
+B98,NCT03066804,B: posted analysis,Industry,Novartis Pharmaceuticals,PHASE3,2572,Heart Failure With Preserved Ejection Fraction,Change From Baseline in N-terminal Pro-brain Natriuretic Peptide (NT-proBNP) at Week 12,ambiguous,ADJ,ADJ,human coder,NA,"The changes from baseline in log(NT-proBNP) will be analyzed using a mixed model for
+repeated measures (MMRM), in which, the response variable will be the changes from baseline
+in log(NT proBNP); stratum (ACEi, ARB, No RASi), region, treatment (LCZ696, IMT), visit
+and treatment-by-visit interaction will be included as fixed-effect factors; baseline log(NTproBNP) (BLNTBNP), stratum-by-BLNTBNP and visit-by-BLNTBNP interactions will be
+included as covariates;"
+B99,NCT05046795,B: posted analysis,Industry,Mylan Pharma UK Ltd.,PHASE3,258,COPD,Trough FEV1 on Day 85,ambiguous,ADJ,ADJ,human coder,NA,"The analysis of the primary endpoint will be based on a mixed model repeated measures
+(MMRM) analysis including changes from baseline trough FEV1 measurements on Days 29,
+57 and 85 as the dependent variable. The model will include independent fixed-effect terms
+for concomitant LABA use, reversibility to ipratropium, smoking status, age, sex, treatment
+and baseline FEV1 as a covariate."
+B100,NCT03223753,B: posted analysis,Non-industry,Children's Oncology Group,PHASE3,299,Carcinoma In Situ; Hematopoietic and Lymphatic System Neoplasm; Malignant Solid Neoplasm,Physiologic Cost Index (PCI),adj,UNADJ,UNADJ,human coder,NA,"The analysis for the primary aim will be conducted by comparing differences between
+groups in PCI at the end of the intervention. Intent to treat analysis of variance (either
+transforming the data or employing a non-parametric equivalent if the data are not normally
+distributed) controlling for the stratification factors (sex, age, and treatment related risk
+group) will be used for comparison. General linear mixed models will be utilized to
+evaluate the effects of group assignment on changes in PCI over time to account for
+repeated measures on individual children, and for potential random effects such as original
+treating institution. A similar approach will be used to evaluate the outcomes for aims two
+and three where our interests are to evaluated differences between groups and the effects of
+group assignment on changes over time in measures of cardiometabolic health, inflammation,
+quality of life, fatigue, and school attendance. SAS software will be used for these analyses."
+B101,NCT02128763,B: posted analysis,Non-industry,University of Pennsylvania,PHASE3,535,Dry Eye,Mean of Change From Baseline in Ocular Surface Disease Index (OSDI) Score at 6 and 12 Months,ambiguous,UNADJ,UNADJ,human coder,NA,"Data analysis for the clinical trials will be conducted using standard statistical techniques for
+comparing two independent groups: chi-square test for equality of proportions, independent ttest for equality of means, Wilcoxon rank sum test, multiple logistic and linear regression, and
+proportional hazards modeling. The distribution of continuous variables will be assessed by
+measures of normality and graphical displays so that non-parametric methods or data
+transformations may be applied when appropriate. For eye-specific measures, statistical
+techniques for correlated data that appropriately accommodate measurements on both eyes of
+a patient will be used;
+
+. If the baseline OSDI
+score is imbalanced (p < 0.10) between active supplement and placebo groups, the baseline
+OSDI score will be used as a covariate in a linear regression model. Similarly, if the baseline
+EPA or DHA level is imbalanced (p<0.10) between active and placebo supplement groups, the
+baseline EPA or DHA levels, respectively, will be used as a covariate."
+B102,NCT03070223,B: posted analysis,Non-industry,Advancing Clinical Therapeutics Globally for HIV/AIDS and Other Infections,PHASE3,602,HIV-1 Infection,Physical Function: Rate of Change in Chair Rise Rate,ambiguous,ADJ,ADJ,human coder,sap.txt p.14; sap.txt p.14; sap.txt p.14,"entry is time 0. The primary model will include intercept, the main effect of time and the interaction of time
+[...]
+and treatment group, and omit the main effect of treatment group (intercept). It takes advantage of the
+[...]
+fact that randomized group allocation in REPRIEVE means that there is no underlying difference in"
+B103,NCT00946192,B: posted analysis,Non-industry,Massachusetts General Hospital,PHASE3,121,Exercise-related Amenorrhea,Change in Lumbar Bone Mineral Density,ambiguous,UNADJ,UNADJ,human coder,NA,"The first step in data analysis is to determine models for longitudinal data collected. These models
+are usually based on our knowledge of how these data behave and details of the study. These models can
+also be checked to see whether they fit the data by viewing data for each patient without regard to
+patient group. For instance, BMD can be assumed to increase linearly over the study duration. We
+hypothesize that this linear increase will be slowest in untreated AA patients and intermediate in those
+on oral estrogen, and the smallest effect size would be the difference between groups randomized to
+transdermal versus oral estrogen. We would check this linearity by looking at data from individual
+patients and checking that actual measurements are normally distributed around the patient’s linear
+trajectory by looking at residuals (difference between observed value and trend line). It is possible that
+in some cases linearity and normality might hold after a log or other transformation. If linearity holds for
+actual or transformed values, variables will be analyzed by mixed model ANOVA, a common method
+for analyzing longitudinal data. One advantage of this method is that it allows us to use data from
+subjects that drop out early. The linear model is appropriate for BMD, but will not be appropriate for
+variables that may be relatively constant during treatment. These might include measurements of bone
+turnover and hormones. These would be modeled assuming that each patient has a constant level. After
+examining how well the assumed model fits the data, repeated measures ANOVA will be used for
+analysis. In this model there is a fixed treatment term of primary interest. Measurements at each time
+are assumed to be a multivariate observation with an unspecified variance covariance matrix. 
+
+Sort of vague. From study:
+
+ For the randomized controlled trial, we compared changes in HRpQCT measures among PATCH, PILL, and NONE groups over 12 months by performing multivariable regression analysis followed by the Dunnett’s test to assess differences between PATCH versus PILL and PATCH versus NONE, while controlling for age, height, race, and ethnicity (consistent with the planned approach at study outset)"
+B104,NCT02374060,B: posted analysis,Non-industry,JHSPH Center for Clinical Trials,PHASE3,192,Macular Edema; Uveitis,Proportion of Baseline Central Subfield Thickness Observed at 8 Weeks,ambiguous,UNADJ,UNADJ,human coder,NA,"All analyses will be performed both unadjusted, except for the stratification variable, and
+adjusted for potential confounders. Effect modification due to factors such as disease location
+or uveitis activity, fluorescein leakage in the centeral subfield, systemic disease, gender and
+race also will be explored when appropriate. Robust standard errors will be computed using
+statistical program-based approaches when available and a bootstrap with the individual as the
+sampling unit, when a pre-programmed approach is not available."
+B105,NCT02664441,B: posted analysis,Non-industry,Seattle Children's Hospital,PHASE3,42,Hypothalamic Obesity,Percent Change of Body Mass Index (BMI) as Calculated by the Formula: Body Weight in kg Divided by Height in Meters².,adj,ADJ,UNADJ,human coder,NA,"A piecewise (separating the randomized and run out phases) linear mixed-effects
+model
+111 will be fit with % change in BMI from baseline to 36 wk as the outcome; treatment, time, and
+the interaction between treatment and time as factors of interest; and randomization stratification
+variables (site, age, and gender) included as covariates. This model is a generalization of analysis of
+covariance (ANCOVA) that
+allows all follow-up repeated
+measures to be included.
+Baseline BMI will be
+considered as an additional
+covariate"
+B106,NCT01808690,B: posted analysis,Non-industry,"University of Colorado, Denver",PHASE3,52,Type 1 Diabetes,Change in Insulin Sensitivity,ambiguous,ADJ,ADJ,human coder,NA,"The primary analysis will be a treatment group comparison of mean change in whole body IR (GIR, mg/kg/min, 1º
+outcome) obtained at the 3 month visit adjusted for baseline IR, tanner stage, sex, and race/ethnicity in an analysis of covariance (ANCOVA) model."
+B107,NCT03292458,B: posted analysis,Non-industry,Kristina Simonyan,PHASE2/PHASE3,117,Spasmodic Dysphonia; Voice Tremor,Symptom Severity,ambiguous,UNADJ,UNADJ,human coder,NA,"Analysis. The primary outcome within each group will be examined using a linear mixed effect
+model with treatment (sodium oxybate and placebo) and treatment visits as interacting fixed effects
+and a per subject random effect at overall p ≤ 0.01 to correct for multiple comparisons."
+B108,NCT02623426,B: posted analysis,Non-industry,JHSPH Center for Clinical Trials,PHASE3,194,Uveitis; Macular Edema,Proportion of Baseline Central Subfield Thickness Observed at 12 Weeks,ambiguous,UNADJ,UNADJ,human coder,NA,"The primary outcome variable is change in log retinal thickness at 12 weeks. A linear
+regression model fitted with generalized estimating equations132 will be used to compare the
+change in log retinal thickness between each of intravitreal methotrexate and ranibizumab with
+dexamethosone. The mean structure will include treatment effects, a time indicator for weeks 4,
+8, 12, 16, 20, and 24, and time-by-treatment interaction terms. The interaction term for 12
+weeks represents the difference in change in log retinal thickness from baseline. An
+unstructured or Toeplitz covariance matrix will be used to model the longitudinal, within-eye
+repeated measures and the bootstrap will be used to adjust the standard errors to account for
+the between-eye correlation. Other continuous and binary outcomes will be modeled in a
+similar manner using linear and logistic models, respectively. In addition, the models will be
+adjusted for the stratification variable used during randomization (presence or absence of
+concomitant systemic corticosteroid and/or immunosuppressive therapy)."
+B109,NCT03968224,B: posted analysis,Non-industry,Centro Medico Nacional Siglo XXI IMSS,PHASE2/PHASE3,160,"PreDiabetes; Obesity, Morbid; Diabetes Mellitus, Type 2",Change in Weight,ambiguous,UNADJ,UNADJ,human coder,NA,"Statistical analysis: Quantitative variables were described using measures of central tendency
+and dispersion according to the data distributions. Qualitative variables were described using
+frequencies or percentages. The Shapiro-Wilk test was used to establish normality in the
+distribution of quantitative variables. Because information on the different quantitative variables
+was available up to different time periods, a mixed model analysis was performed using the
+restricted maximum likelihood (REML) method, as well as a mixed model considering the fixed
+effects of assigned treatment, sex, and prediabetes or diabetes status, and the random effects of
+variability in weight loss over time. Comparisons between groups were analyzed using Sidak's
+post-hoc test. Pearson's chi-square test or Fisher's exact test were used to evaluate the
+association between qualitative variables. Statistical significance was defined as a p < 0.05. Data
+analysis was performed using SPSS version 17.0 and STATA version 11.0."
+B110,NCT04308668,B: posted analysis,Non-industry,University of Minnesota,PHASE3,1312,Corona Virus Infection; Acute Respiratory Distress Syndrome; SARS-CoV Infection,Change in Disease Severity Over 14 Days Among Those Who Are Symptomatic at Baseline,ambiguous,ADJ,ADJ,human coder,NA,"SAP is vague, but from publication: We used a longitudinal mixed model, adjusted for baseline severity score, to analyze the primary end point of change in symptom severity through day 14."""
+B111,NCT03355469,B: posted analysis,Non-industry,Rutgers University,PHASE2/PHASE3,91,Metabolic Syndrome,Change in Fasting Unscaled Flow Mediated Dilation (FMD) of the Brachial Artery,adj,UNADJ,UNADJ,human coder,NA,"A two-way repeated measures analysis of
+variance (ANOVA) will be used to assess time course differences (group x test). Bonferonni posthoc analysis will be used to determine group differences and paired t-tests will be used to assess
+within treatment effects."
+B112,NCT03552575,B: posted analysis,Non-industry,NHS Greater Glasgow and Clyde,PHASE3,93,Heart Failure,Change in Left Ventricular End Systolic Volume Index,adj,ADJ,ADJ,human coder,NA,"All efficacy outcomes will be analysed using regression analysis models that are
+adjusted for the baseline value of the outcome in question and whether or not taking
+diuretics at baseline"
+B113,NCT02349412,B: posted analysis,Non-industry,Alliance for Clinical Trials in Oncology,PHASE3,405,Liver Cancer; Anxiety Disorder; Depression,Change in Quality of Life (QOL) From Baseline to Week 12 Per the Functional Assessment of Cancer Therapy-General (FACT-G),adj,UNADJ,ADJ,human coder,NA,"We will compare study arms overall
+by weighting the within-stratum estimates with the estimated probability of being in each
+distinct combination of intervention arm and survival duration."
+B114,NCT02516202,B: posted analysis,Non-industry,Fred Hutchinson Cancer Center,PHASE3,302,Atrophy of Vagina; Menopause; Dyspareunia (Female),Most Bothersome Symptom (MBS) Severity,ambiguous,ADJ,ADJ,human coder,NA,"Treatment arm differences will be assessed by repeated measures linear regression models of the 4- and 12- week continuous outcome measures (MBS severity, VSI, dyspareunia, MENQOL, epithelial thickness, VMI as % parabasal cells) as a function of randomization assignment, baseline value of the outcome measure, and clinical site."
+B115,NCT02543944,B: posted analysis,Non-industry,University of Arkansas,PHASE2/PHASE3,117,Drug Dependence,Detoxification Phase: Changes in Percent of Illicit Opioid-positive Urine Samples Over Time,ambiguous,EXCLUDE,UNADJ,human coder,NA,NA
+B116,NCT03480022,B: posted analysis,Non-industry,Woman's,PHASE3,88,Pre Diabetes; Polycystic Ovary Syndrome; Obesity Android,Absolute Body Weight (BW),ambiguous,UNADJ,UNADJ,human coder,NA,"For all analyses, in which the measures are continuous, data from evaluable subjects will
+757 be submitted to a repeated-measures general linear model (SS/ Drug treatments x repeated
+758 measures ANOVA) including the arm of drug treatment (liraglutide 3mg vs. placebo) as the
+759 between-subjects effect, and the visit (baseline and 30 wks) as the within-subjects effect. To
+760 evaluate the differences in the response to each treatment over visits, the interaction effect will
+761 be calculated. Baseline comparisons between groups will be made by one-way ANOVAs."
+B117,NCT05073835,B: posted analysis,Non-industry,"University College, London",PHASE3,70,Obesity; Diabetes; Metabolic Syndrome,Percentage Weight Change,ambiguous,ADJ,ADJ,human coder,sap.txt p.8; sap.txt p.9; sap.txt p.9,"The mean difference in %WL at 68 weeks (primary outcome) between the
+groups will be analysed using linear regression, adjusting for stratification
+variables and any baseline variables which are not balanced between the
+groups.
+[...]
+Specifically, the following linear regression model will be fitted:
+%𝑊𝐿𝑖=𝛽0+𝛽1𝑇𝑅𝑇𝑖+𝛽2𝐵𝑎𝑠𝑒𝑙𝑖𝑛𝑒_𝑤𝑒𝑖𝑔ℎ𝑡𝑖+ 𝛽3𝑇𝑦𝑝𝑒𝑖+𝛽4𝑇2𝐷𝑖+𝜖𝑖
+[...]
+• 𝐵𝑎𝑠𝑒𝑙𝑖𝑛𝑒_𝑤𝑒𝑖𝑔ℎ𝑡𝑖 is the weight at baseline for the ith patient"
+B118,NCT02610816,B: posted analysis,Non-industry,"Children's Hospital Medical Center, Cincinnati",PHASE2/PHASE3,67,Eosinophilic Esophagitis; Eosinophilic Gastrointestinal Disorders (EGIDs),Change From Baseline in Pediatric EoE Symptom Score Version 2.0 (PEESS V2.0) at 12 Weeks,ambiguous,UNADJ,UNCLEAR,human coder,NA,"Treatment comparisons will be performed using the two-sample t-test or Wilcoxon Rank
+sum test for continuous variables and the Fisher’s Exact test for categorical variables. All tests will be
+conducted at α=0.05, including the primary and secondary analyses."
+B120,NCT02938923,B: posted analysis,Non-industry,Washington University School of Medicine,PHASE3,129,Hip Fracture; Frailty; Sarcopenia,Change in Six Minute Walk Distance,ambiguous,UNADJ,UNADJ,human coder,NA,"Addresses the question of whether T therapy combined with supervised exercise (EX+T) will
+induce greater improvements in the 6MWD relative to the EUC and EX conditions alone. The
+primary goal of this study are to determine if there are between-group differences in the change
+over time in 6MWD. Analytic strategies are based on the fact that all outcomes, including
+secondary outcomes, are continuous variables scheduled to be measured on at least three
+occasions. Initial analyses will include chi square tests and t-tests to compare baseline values of
+key demographic, clinical, and physiologic parameters. Because we expect the primary
+outcomes to be normally distributed or transformable to normality, between group comparisons
+of 6MWD will be performed using mixed model repeated measures analysis of variance. All
+mixed model analyses will be implemented using PROC MIXED in SAS and will be preceded by
+an evaluation of the data, intended to determine what covariance structure should be used.
+Since past experience suggests that correlation coefficients between time points will be greater
+for time points that are closer together than for time points that are further apart, we anticipate
+that an autoregressive or a Toeplitz covariance structure will be appropriate for these analyses.
+If correlation coefficients are approximately constant regardless of the time between
+assessment points, we expect that a compound symmetric covariance structure will fit the data
+best. Decisions about which covariance structure will be implemented will be made only after
+correlation coefficients across time have been evaluated and with appropriate considerations of
+the Schwarz-Bayesian criterion and Akaike’s Information criterion. All other things being equal,
+we will give preference to correlation structures that require the estimation of the smallest
+number of parameters. The primary analysis will be a mixed model repeated measures analysis
+of variance that evaluates statistical contrasts to determine if the change from baseline to 6
+months for EX+T are significantly different compared to EX alone and compared to EUC. In
+addition to the primary analysis, statistical contrasts will be evaluated to determine if there are
+significant between-group differences in the change from baseline to 3 months. Additional
+analyses of covariance will be performed that adjust for baseline values and covariates that
+differed across groups at baseline."
+B121,NCT03034772,B: posted analysis,Non-industry,Wills Eye,PHASE2/PHASE3,52,Neovascular Age-related Macular Degeneration; Wet Macular Degeneration,Change in Mean Central Subfield Thickness (CST),adj,ADJ,ADJ,human coder,NA,"Statistical analyses were not pre-specified. Snellen VA was converted to logMAR for
+analysis. For continuous variables, the mean difference and 95% confidence intervals 
+between the two groups were derived using analysis of covariance (ANCOVA) with the
+baseline value and type of anti-VEGF drug used as covariates."

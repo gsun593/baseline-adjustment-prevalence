@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04967508",
+  "endpoint_coded": "Percent Change From Baseline in PASI at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 22, "quote": "The primary efficacy analysis will be performed for the PPS with percent change from baseline in"},
+    {"file": "sap.txt", "page": 22, "quote": "PASI at Week 12 using Analysis of Covariance (ANCOVA) with the baseline value of PASI as a"},
+    {"file": "sap.txt", "page": 22, "quote": "covariate and pooled centres (country) and treatment groups as factors."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 7.1.1 specifies the primary analysis (PPS) of percent change from baseline in PASI at Week 12 as an ANCOVA. Baseline PASI is an explicit covariate alongside pooled centre (country) and treatment factors. Coded ADJ from the SAP alone under rule S1."
+}

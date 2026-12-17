@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02664441",
+  "endpoint_coded": "Percent change of BMI from baseline to the end of the 36-week randomized drug treatment phase",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "model111 will be fit with % change in BMI from baseline to 36 wk as the outcome; treatment, time, and"},
+    {"page": 9, "file": "sap.txt", "quote": "variables (site, age, and gender) included as covariates. This model is a generalization of analysis of"},
+    {"page": 9, "file": "sap.txt", "quote": "Baseline BMI will be"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis is a piecewise linear mixed model of % change in BMI with treatment, time, treatment x time, and the stratification variables (site, age, gender) as covariates; baseline BMI is not among the specified covariates. The text (broken up by table layout) says only that 'Baseline BMI will be ... considered as an additional covariate', which is non-committal/conditional, so per S4 and the 'considered' rule it is coded UNADJ with conditional = true."
+}

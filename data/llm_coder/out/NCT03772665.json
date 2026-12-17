@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03772665",
+  "endpoint_coded": "Mean Rate of Change in Total Area of Macular Atrophy, as Measured by Fundus Autofluorescence (FAF) [24 months]",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 10, "file": "sap.txt", "quote": "The primary efficacy analysis will be performed on the data through Month 24 in order to determine the magnitude of effect of emixustat compared to placebo."},
+    {"page": 10, "file": "sap.txt", "quote": "These estimates are based on using a Student’s t-test and assuming a common standard deviation of 0.90 mm2 per year and a 0.049 two-sided significance level."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document is only a protocol synopsis: apart from the sample-size calculation (a t-test, which is ignored as a power section), it gives no model for the primary analysis of the DDAF growth rate. There are no other posted documents and no registry-linked references, and a web search found no peer-reviewed results paper (only press releases, which are excluded). No rung of S1-S3 describes the primary analysis, so the code is NO_METHODS."
+}

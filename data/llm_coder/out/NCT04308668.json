@@ -1,0 +1,25 @@
+{
+ "nct": "NCT04308668",
+ "endpoint_coded": "Change in Disease Severity Over 14 Days Among Those Who Are Symptomatic at Baseline (VAS 0-10 overall symptom severity)",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "publication_registry_linked",
+ "publication": "PMID 32673060; doi:10.7326/M20-4207; https://pmc.ncbi.nlm.nih.gov/articles/PMC7384270/",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "file": "sap.txt",
+   "page": 39,
+   "quote": "Those with symptomatic disease at study entry: For a summary metric of the change in\nsymptom severity over 14 days, a longitudinal change over time repeated measures mixedregression model will estimate the treatment effect by study arm."
+  },
+  {
+   "file": "publication",
+   "page": "Methods, Statistical Analysis",
+   "quote": "We used a longitudinal mixed model, adjusted for baseline severity score, to analyze the primary end point of change in symptom severity through day 14."
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "The protocol/SAP (sec 11.4) specifies only a 'longitudinal change over time repeated measures mixed-regression model' for the symptomatic-cohort primary without listing terms, and the 06 May 2020 SAP addresses only the prophylaxis cohort, so S1-S2 leave it unclear. Under S3, the registry-linked primary results paper (Skipper et al., Ann Intern Med 2020, NCT04308668 stated) describes the primary analysis as a longitudinal mixed model adjusted for baseline severity score, i.e., baseline as a covariate (ADJ)."
+}

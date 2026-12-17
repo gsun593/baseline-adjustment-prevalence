@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03463915",
+  "endpoint_coded": "Change From Baseline in Treatment Response as Measured by the Total Score on the O'Leary-Sant Questionnaire (baseline to week 6)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 10, "file": "sap.txt", "quote": "Continuous variables (such as primary outcome) will be compared using ttests, and changes in continuous outcomes over time (e.g. change from baseline to 8week O'Leary-Sant score) will be compared with paired t-tests."},
+    {"page": 10, "file": "sap.txt", "quote": "A regression analysis\nwill be performed to determine the impact of various relevant cofactors (e.g. patient age,\npresence of other chronic disorders, level of OAB symptoms) on the relationship between\ngroup assignment and treatment outcomes."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP specifies that the primary outcome (O'Leary-Sant score) is compared between groups with t-tests, with no baseline covariate. The additional regression lists only cofactors such as age, chronic disorders and OAB symptoms, not the baseline O'Leary-Sant score, and is exploratory, so under S1 the code is UNADJ. Confidence is medium because the SAP's primary is worded as the score at completion while the registered endpoint is change, but both are t-test comparisons without baseline adjustment."
+}

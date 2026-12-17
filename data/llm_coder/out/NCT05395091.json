@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05395091",
+  "endpoint_coded": "Percent Change From Baseline in LS BMD at Month 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 63, "file": "sap.txt", "quote": "mixed model for repeated measures (MMRM) including treatment, visit, treatment-by-visit"},
+    {"page": 63, "file": "sap.txt", "quote": "baseline BMD and number of years since menopause as continuous covariates. An unstructured"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (section 10.4.4.1) of percent change from baseline in LS BMD at 12 months is an MMRM with treatment, visit, treatment-by-visit, prior biologic therapy, and baseline BMD and years since menopause as continuous covariates. Baseline BMD of the outcome is an explicit continuous covariate, so the code is ADJ under S1 from the posted document (a protocol) alone."
+}

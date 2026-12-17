@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03116685",
+  "endpoint_coded": "Change From Baseline in Plasma Oxalate Concentration After 52 Weeks of Treatment",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 21, "file": "sap.txt", "quote": "The primary statistical analysis will be performed using a mixed-effect repeated measures model\n(MRMM) on the change from baseline value at 52 weeks, with the following independent\nvariables: treatment group, baseline total plasma oxalate concentration value, week and\nweek*treatment interaction."},
+    {"page": 21, "file": "sap.txt", "quote": "model change=treatment week treatment*week baseline;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP Final 2.0, section 7.6.1) is an MMRM on change from baseline in total plasma oxalate with treatment, week, week*treatment and baseline total plasma oxalate as independent variables. Baseline appears in the MODEL statement but not in CLASS, so it is a continuous covariate. Coded ADJ from the SAP alone (S1)."
+}

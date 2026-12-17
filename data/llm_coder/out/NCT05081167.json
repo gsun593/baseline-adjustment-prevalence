@@ -1,0 +1,16 @@
+{
+  "nct": "NCT05081167",
+  "endpoint_coded": "Change in the MADRS10 Total Score From Baseline to Day 28",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 1, "file": "sap.txt", "quote": "Certain information within this protocol has been redacted to protect either personally identifiable information or company confidential information."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document (protocol REL-1017-303) has only a title page and signature page; all other pages (2-3, 6-15) are blank or redacted, so no primary analysis of MADRS10 change is described. There are no other posted documents, the registry description does not describe the model, and refs.json lists only a study homepage; a web search found only topline press coverage for RELIANCE-III (the J Clin Psychiatry 2024 paper is RELIANCE-I, NCT04688164, a different trial). With S1-S3 all failing to resolve it, the code is NO_METHODS."
+}

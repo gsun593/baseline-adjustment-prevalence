@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02980224",
+  "endpoint_coded": "Change From Baseline in Tear Break up Time (TBUT) at Day 84",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "quote": "1. Mean change from baseline in average of the 3 TBUT measures in the study", "file": "sap.txt"},
+    {"page": 25, "quote": "Groups will be compared using an analysis of covariance model where treatment group is\na fixed factor and baseline score is a covariate.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The first registered primary change endpoint (TBUT change to Day 84) is the first of the hierarchically tested primary efficacy endpoints in SAP section 7.4.1. These are analyzed by ANCOVA with treatment group as a fixed factor and baseline score as a covariate, so baseline enters as a continuous covariate. Decided from the SAP alone (S1)."
+}

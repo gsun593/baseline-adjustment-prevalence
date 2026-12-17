@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02221869",
+  "endpoint_coded": "Change in Weekly Number of Cataplexy Attacks from the last 2 weeks of the Stable Dose Period to the 2 weeks of the Double-blind Treatment Period",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 62, "file": "sap.txt", "quote": "The ranks are used in the ANCOVA with the rank for the change from baseline as the dependent variable, treatment as a factor, and the rank for the baseline value as the covariate."},
+    {"page": 62, "file": "sap.txt", "quote": "MODEL RCHG = TRT01PN RBASE / SS3;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary DB Period analysis (SAP 9.1.2.1) is a rank ANCOVA (Conover-Iman) with ranked change from baseline as the dependent variable, treatment as a factor, and ranked baseline weekly cataplexy attacks as the covariate (RBASE in MODEL, not in CLASS). Rank ANCOVA with baseline rank as covariate counts as ADJ; decided from the SAP alone (S1)."
+}

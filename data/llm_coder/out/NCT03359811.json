@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03359811",
+  "endpoint_coded": "Efficacy of TEA vs 4Q-TAP in QoR at Postoperative Day (POD)2: QoR-15 changes from Pre-Op to POD2",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 18, "file": "sap.txt", "quote": "An independent samples t-test will be used to evaluate the difference between QoR-15 change scores between treatment arms."},
+    {"page": 16, "file": "sap.txt", "quote": "Within patient changes from baseline will be computed for each treatment arm. These changes will be compared between treatment arms (Figure 1: [B])."},
+    {"page": 16, "file": "sap.txt", "quote": "We will use a one-sided t-test test with a significance level of 0.05 and power of 80%."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary comparison of QoR-15 change scores between arms is an independent samples t-test on the change score, with no baseline covariate. The additional linear regression 'adjusting for select covariates of interest' is a supportive analysis with unspecified covariates and does not change the primary method. Decided from the SAP alone (S1)."
+}

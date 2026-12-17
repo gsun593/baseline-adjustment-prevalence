@@ -1,0 +1,25 @@
+{
+ "nct": "NCT03372161",
+ "endpoint_coded": "Mean Change From Baseline (Day 1) to Week 4 in the Mean Numeric Pain Rating Scale (NPRS) Average Pain Score in the Affected Leg",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "publication_registry_linked",
+ "publication": "PMID 38875121; PMC11562754; doi:10.1097/j.pain.0000000000003287",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "file": "sap.txt",
+   "page": 30,
+   "quote": "A\nsimilar approach in modeling the restricted maximum likelihood (REML)-based MMRM as in the\nprimary analysis will be applied for this endpoint."
+  },
+  {
+   "file": "publication",
+   "page": "2.5. Statistical analysis plan",
+   "quote": "The prespecified primary and secondary end points were analyzed using a restricted maximum likelihood–based mixed model for repeated measures with fixed effects for treatment (SP-102 or placebo), week, site, Pain Catastrophizing Scale group (<30 or ≥30), baseline averaged daily leg pain score, and treatment-by-week interaction."
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "The SAP's primary efficacy analysis pages (24-29) and the protocol's statistical section (pp. 68-74) are blank/redacted; visible SAP text only says the primary uses a REML-based MMRM, and a 'similar' secondary MMRM lists baseline averaged daily leg pain as a fixed effect (suggestive, not decisive). Under S3, the registry-linked results paper (NCT stated) describes the prespecified primary MMRM with baseline averaged daily leg pain score as a fixed-effect covariate, so ADJ (continuous covariate)."
+}

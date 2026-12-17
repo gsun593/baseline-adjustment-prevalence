@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04298229",
+  "endpoint_coded": "Cumulative Change in Weight (Kilograms) Per 40mg of IV Furosemide Equivalents, Adjusted for Baseline Weight (enrollment to Day 5 or discharge)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 7, "file": "sap.txt", "quote": "Primary Analysis: Our main analysis will be a covariate-adjusted proportional odds (PO) regression model with our outcome being cumulative change in weight per 40mg of IV furosemide equivalents from"},
+    {"page": 8, "file": "sap.txt", "quote": "Adjusting covariates will be pre-specified and include baseline weight. Baseline weight will be fit with restricted cubic splines with 3 knots to relax the linearity assumptions."},
+    {"page": 2, "file": "sap.txt", "quote": "6. Primary Analysis: changed the covariates to only be baseline weight (removing other covariates)"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis (SAP v2.0, latest amendment) is a covariate-adjusted proportional odds regression of cumulative weight change per 40mg IV furosemide on treatment, with baseline weight as a pre-specified covariate fit with restricted cubic splines. Baseline weight is the baseline of the weight measure whose change forms the outcome, so it enters as a continuous (spline) covariate and the code is ADJ under S1. Confidence is medium only because the outcome is a dose-normalized ratio (diuretic efficiency), not a pure change score."
+}

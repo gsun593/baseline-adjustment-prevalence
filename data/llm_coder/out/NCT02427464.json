@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02427464",
+  "endpoint_coded": "Change in the Average 24 Hour Pain Score From Baseline to Day 90",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 31, "file": "sap.txt", "quote": "The model will include treatment, visit (3-month, 6-month, and 9-month"},
+    {"page": 31, "file": "sap.txt", "quote": "the main fixed effects, and baseline average 24-hour pain score as a covariate using an"},
+    {"page": 31, "file": "sap.txt", "quote": "model chg = trtp avisitn trtp*avisitn base basemed / ddfm=KR;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 8.4.2 (Version E) specifies the primary analysis as an MMRM on change in pain score with baseline average 24-hour pain score as a covariate. In the SAS code BASE is in the MODEL statement and not in CLASS, so it is a continuous covariate. Decided from the SAP alone (S1)."
+}

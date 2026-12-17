@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02446418",
+  "endpoint_coded": "Change From Baseline in Asthma Control Test (ACT) Total Score at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 6, "quote": "The primary endpoint will be analysed using a mixed model repeated measures (MMRM)\napproach. The model will include factors and covariates as follows: randomised treatment,\nscheduled visit time point (Week 6 and Week 12), baseline ACT total score, randomised\ntreatment-by-visit interaction, baseline ACT total score-by-visit interaction, gender, age,"},
+    {"file": "sap.txt", "page": 23, "quote": "Fixed Continuous\n: Baseline ACT total score, age"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline in ACT total score at Week 12 is an MMRM. Baseline ACT total score is a fixed continuous covariate, with a baseline-by-visit interaction. Decided from the SAP alone (S1)."
+}

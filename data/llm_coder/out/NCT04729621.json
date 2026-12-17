@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04729621",
+  "endpoint_coded": "Percent Change From Baseline in LS-BMD at Week 52",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 25, "quote": "The resulting complete, imputed datasets will each be analyzed using the same model as the primary"},
+    {"file": "other_docs/Prot_000.txt", "page": 76, "quote": "primary model, including only treatment group as a covariate"}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's primary efficacy analysis section (pages 23-24) and its sample SAS code (pages 39-41) are blank or redacted, and the protocol's primary analysis page (75) is redacted too, so the terms of the primary model never appear (S1 and S2 fail). The record lists no references, and a web search found no full publication with methods, only an ACR conference abstract, which the rules exclude (S3 fails). The protocol's sensitivity analysis 'primary model, including only treatment group as a covariate' implies the primary model has other covariates, possibly baseline LS-BMD, hence leans_ADJ."
+}

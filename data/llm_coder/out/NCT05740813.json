@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05740813",
+  "endpoint_coded": "Disease Progression as Assessed by the ALSFRS-R-Slope: change in ALSFRS-R total score, baseline to Week 24 (Bayesian repeated measures / shared-parameter model)",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "publication_web_search",
+  "publication": "PMID 43071379; doi:10.1001/jamanetworkopen.2026.45545; https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856964",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 23, "quote": "The primary analysis for RGF is a Bayesian shared-parameter model of function and survival."},
+    {"file": "sap.txt", "page": 23, "quote": "Details of the model, including documentation of operating characteristics under a range of"},
+    {"file": "publication", "page": "Methods, Statistical Analysis", "quote": "Models included covariates for months since ALS symptom onset, prebaseline slope of ALSFRS-R, log-transformed serum NfL,"}
+  ],
+  "confidence": "low",
+  "rationale": "The R-SAP names the primary analysis as a Bayesian shared-parameter model of function and survival but defers the model terms to the Master SAP's MPRDR, which is not provided. The posted protocol has no extractable text and refs.json is empty, so S1 and S2 do not resolve it. The trial's results paper (matched by NCT05740813 and the drug) says only that the ALSFRS-R repeated-measures component 'adjusted for baseline covariates' and lists covariates that do not include baseline ALSFRS-R. The lean is ADJ because a proportional-slowing (DRR) structure usually implies a common baseline, but no source says so explicitly."
+}

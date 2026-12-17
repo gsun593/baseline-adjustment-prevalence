@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03160521",
+  "endpoint_coded": "PANSS Total Score Mean Change From Baseline to Endpoint (Day 85)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 51, "file": "sap.txt", "quote": "An MMRM will be fitted for patients in the mITT population with country where enrolled, visit, treatment, and treatment-by visit interaction as fixed effects and baseline PANSS total score as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP v4.0 Section 8.1.1 specifies the primary analysis as an MMRM of PANSS total change with country, visit, treatment and treatment-by-visit as fixed effects. Baseline PANSS total score is explicitly included as a covariate, so the code is ADJ under rule S1."
+}

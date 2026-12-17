@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04322604",
+  "endpoint_coded": "Change in PRO Total Symptom Score (TSS) From Baseline to Weeks 23-24 (second co-primary endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 38, "file": "sap.txt", "quote": "The second co-primary endpoint will be analyzed by ANCOVA (primary analysis) using the"},
+    {"page": 38, "file": "sap.txt", "quote": "the between group difference will be derived from ANCOVA with treatment as factor, baseline"},
+    {"page": 38, "file": "sap.txt", "quote": "PRO TSS (continuous) and disease strata (EG ± EoD, EoD) as covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 6.11.4 specifies ANCOVA as the primary analysis of the change in TSS co-primary endpoint. Treatment is a factor, and baseline PRO TSS (continuous) and disease strata are covariates. Decided under S1 from the SAP alone."
+}

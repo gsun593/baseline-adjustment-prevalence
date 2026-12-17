@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03191396",
+  "endpoint_coded": "Change in HbA1c from baseline (week 0) to week 30",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The primary endpoint is change from baseline to week 30 in HbA1c."},
+    {"page": 14, "file": "sap.txt", "quote": "(metformin monotherapy)) as categorical effects and baseline HbA1c as a covariate will be used"},
+    {"page": 14, "file": "sap.txt", "quote": "to analyse HbA1c values at week 30 for each of the 500 complete data sets generated as part of"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 2.4.1 specifies the primary analysis as an ANCOVA of week-30 HbA1c with treatment and the background-medication stratification factor as categorical effects and baseline HbA1c as a covariate, applied to each multiply imputed dataset and combined by Rubin's rule. Baseline HbA1c is an explicit continuous covariate in the primary model (MI wrapper ignored per Section 5), so the code is ADJ from the SAP alone (S1)."
+}

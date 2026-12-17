@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04314362",
+  "endpoint_coded": "Primary Efficacy for MGD: Change From Baseline to Month 3 in Meibomian Gland Secretion Score (MGS)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 42, "file": "sap.txt", "quote": "In general, continuous data will be summarized with descriptive statistics (number of patients, mean, standard deviation, median, minimum, and maximum) and will be analyzed using analysis of variance (ANOVA) techniques or 2-sample t-tests for between-group comparisons, and paired t-tests for within-group analyses."},
+    {"page": 41, "file": "sap.txt", "quote": "This population will be used for the primary and the secondary efficacy analyses."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document is a protocol whose statistical section has no endpoint-specific efficacy analysis; the only between-group method given for continuous data (General Approach, 9.4.1) is ANOVA or 2-sample t-tests, with no baseline covariate. Applying this to the MGS change score gives an unadjusted comparison, so the code is UNADJ. Confidence is medium because the method is a generic statement rather than one specified for the MGS endpoint; no other documents or registry references were available."
+}

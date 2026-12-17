@@ -1,0 +1,30 @@
+{
+ "nct": "NCT02349412",
+ "endpoint_coded": "Change in Quality of Life (QOL) From Baseline to Week 12 Per the FACT-G",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "publication_registry_linked",
+ "publication": "PMID 32031887; doi:10.1089/jpm.2019.0377; https://pmc.ncbi.nlm.nih.gov/articles/PMC7307668/",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 22,
+   "file": "sap.txt",
+   "quote": "In the pattern mixture model, repeated measures of FACT will all be included in the\nrepeated measures model to estimate the change from baseline to 12 weeks for primary\nanalysis."
+  },
+  {
+   "page": 22,
+   "file": "sap.txt",
+   "quote": "Selected demographic and clinical factors (including stratification factors) may be\nincorporated when examining change in QOL scores across the four time points (baseline,\n6, 12, and 24 weeks)."
+  },
+  {
+   "page": "Methods, Statistical analysis",
+   "file": "publication",
+   "quote": "We first conducted available case analyses using analysis of covariance models controlling for baseline criterion scores to compare changes in QOL and mood between groups from baseline to week 12 and 24."
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "The SAP's primary analysis is a pattern-mixture repeated-measures model of FACT-G that includes baseline as one of the time points, with no term list and only optional covariates ('may be incorporated'), so S1 is unclear, and there are no other posted documents and the registry description says nothing about the model (S2). The registry-linked primary results paper (S3) reports the primary comparison as ANCOVA 'controlling for baseline criterion scores', with the planned pattern-mixture models dropped because of >50% missing data. So baseline is a continuous covariate (ADJ), but this comes from the publication rather than the plan."
+}

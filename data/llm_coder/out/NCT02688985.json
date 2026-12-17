@@ -1,0 +1,30 @@
+{
+ "nct": "NCT02688985",
+ "endpoint_coded": "Change in Levels of NfL (Neurofilament Light) in CSF From Treatment Baseline to Post-Treatment With Ocrelizumab (first listed primary)",
+ "code": "EXCLUDE",
+ "baseline_entry": "not_applicable",
+ "conditional": false,
+ "lean": "none",
+ "source": "SAP",
+ "publication": "",
+ "exclude_reason": "Primary estimand is a within-arm pre-to-post change under open-label ocrelizumab; all arms receive the same treatment and randomization only sets the timing of the second lumbar puncture, so there is no randomized between-arm comparison of change (SAP plans only summaries by arm).",
+ "evidence": [
+  {
+   "page": 8,
+   "quote": "P ati e nt s i n t h e R M S c o h ort ( Ar m s 1 3) will r e c ei v e a n L P b ef or e t h e st art of d o si n g wit h o cr eli z u m a b. S u b s e q u e ntl y, t h e s e p ati e nt s will b e r a n d o mi z e d i nt o o n e of t hr e e ar m s f or ti mi n g of t h e s e c o n d L P, eit h er W e e k 1 2, 2 4, or 5 2 f oll o wi n g t h e fir st d o s e of o cr eli z u m a b.",
+   "file": "sap.txt"
+  },
+  {
+   "page": 13,
+   "quote": "L e v el s of Nf L i n C S F a n d l e v el s of l y m p h o c yt e p o p ul ati o n s i n C S F will b e c o m p ar e d t o b a s eli n e l e v el s.",
+   "file": "sap.txt"
+  },
+  {
+   "page": 17,
+   "quote": "F or R M S c o h ort ar m 1 -3, t h e f oll o wi n g v al u e s at tr e at m e nt b a s eli n e a n d p o st b a s eli n e vi sit s, a n d c h a n g e s a n d p er c e nt c h a n g e s fr o m tr e at m e nt b a s eli n e t o p o st -b a s eli n e vi sit s will b e s u m m ari z e d b y ar m:",
+   "file": "sap.txt"
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "In this open-label single-drug biomarker study, Arms 1-3 are randomized only to the timing of the second LP, and the SAP's primary endpoint section (4.4.1) plans only summaries of baseline, post-baseline values and changes by arm, with levels compared to baseline. There is no randomized treatment contrast for the registered change endpoint, so it is out of scope (EXCLUDE); the ANCOVA adjusting for baseline biomarker level applies only to the exploratory Arm 1 vs Arm 4 comparison and to sensitivity analyses. DESCRIPTIVE would be the alternative code if within-arm change were treated as in scope."
+}

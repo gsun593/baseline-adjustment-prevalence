@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04839562",
+  "endpoint_coded": "Change in Adult ADHD Investigator Symptom Rating Scale (AISRS) total score from baseline to week 6 (active vs placebo)",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 10, "file": "sap.txt", "quote": "Changes in outcome ratings within and between study groups will be tested."},
+    {"page": 10, "file": "sap.txt", "quote": "Hypothesis 1 will be our main testable hypothesis, tested by evaluating whether the group\nreceiving stimulant treatment has a significantly greater improvement in ADHD symptom rating."}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol/SAP's Biostatistical Analysis section only says that changes in ratings within and between groups 'will be tested'. It names no test or model and says nothing on how baseline enters; there are no other posted documents and the registry description is silent. Under S3 the registry-linked paper (PMID 37819836) was checked, but the full text could not be retrieved (403). The PubMed abstract and secondary summaries mention only 'linear mixed-effects regression' with no terms, so neither S2 nor S3 resolves it."
+}

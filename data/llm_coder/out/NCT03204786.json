@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03204786",
+  "endpoint_coded": "Change From Baseline in Parent Rated Social Responsiveness Scale, Second Edition (SRS-2) Total Scores During Treatment",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "file": "sap.txt", "quote": "we will use REML repeated measures mixed models to test the hypothesis that vasopressin treatment improves social abilities in children with ASD as assessed primarily by parent ratings on the SRS-2."},
+    {"page": 17, "file": "sap.txt", "quote": "will be analyzed using the same statistical model that is ultimately derived for the primary outcome measure, with the exception that the baseline, pre-treatment behavioral measure be replaced to match the outcome variable as appropriate."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of SRS-2 is a REML repeated measures mixed model for the SPCD comparisons; the full term list is not given. However, the SAP states that secondary outcomes use the same model as the primary except that the baseline, pre-treatment behavioral measure is replaced to match the outcome, which implies the primary model includes the baseline (pre-treatment) SRS-2 as a covariate. Coded ADJ from the SAP (S1), with medium confidence because the evidence is indirect."
+}

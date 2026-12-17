@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04139798",
+  "endpoint_coded": "Change From Baseline (CFB) in Total Corneal Fluorescein Staining (tCFS) at Day 57",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 30, "file": "sap.txt", "quote": "analyzed separately using an ANCOVA model with terms for baseline value, and treatment."},
+    {"page": 31, "file": "sap.txt", "quote": "MODEL <ENDPOINT>=<TREATMENT> <BASELINE>;"},
+    {"page": 35, "file": "sap.txt", "quote": "The two primary endpoints will be analyzed separately using an ANCOVA model with baseline measurement as a numeric covariate and treatment as the main effect."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of CFB in tCFS at Day 57 is an ANCOVA with treatment and baseline value as terms (PROC GLM with BASELINE in MODEL, not in CLASS). Baseline enters as a continuous numeric covariate, unconditionally. Decided from the SAP alone (S1)."
+}

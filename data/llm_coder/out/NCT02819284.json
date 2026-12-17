@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02819284",
+  "endpoint_coded": "Change From Baseline/Visit 2 (Day 1) in Bulbar Conjunctival Hyperemia at Visit 4 (Day 15)",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 1, "quote": "All primary endpoint comparisons will be performed between KPI-121", "file": "sap.txt"},
+    {"page": 1, "quote": "definition of which will be outlined in the Statistical Analysis Plan and finalized prior to", "file": "sap.txt"},
+    {"page": 1, "quote": "using a 2-group t-test with", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document is the protocol (06 Jul 2017); its statistics section lists the primary endpoints and multiple-testing order but never names the primary analysis model, defers details to a separate SAP, and mentions a t-test only in the sample-size section (ignored). No other posted documents or registry-linked references exist, and web searches found no primary results publication for STRIDE 2 describing the model, so S2-S3 do not resolve it. Coded NO_METHODS because the primary analysis is not described at all (only a power calculation)."
+}

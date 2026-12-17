@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03168321",
+  "endpoint_coded": "Absolute change from Baseline to Week 12 in inflammatory (and non-inflammatory) lesion counts",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 49, "file": "sap.txt", "quote": "to support the analyses. Specifically, the tests of superiority will be based on an ANCOVA with"},
+    {"page": 49, "file": "sap.txt", "quote": "factors of treatment and analysis center and the respective Baseline lesion count as a covariate or"},
+    {"page": 49, "file": "sap.txt", "quote": "respective Baseline lesion count as a covariate. If the treatment-by-analysis center interaction"}
+  ],
+  "confidence": "high",
+  "rationale": "Section 12.1.4 specifies the primary test of superiority for absolute change in lesion counts as an ANCOVA (or rank ANCOVA if residuals are skewed) with treatment and analysis center as factors and the respective baseline lesion count as a covariate. Either branch adjusts for the baseline of the outcome, so the code is ADJ under rule S1."
+}

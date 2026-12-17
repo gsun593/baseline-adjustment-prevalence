@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02065713",
+  "endpoint_coded": "Dactylitis Severity Score (DSS): Changes from baseline in Dactylitis Severity Score at 24 weeks",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 43, "file": "sap.txt", "quote": "The mean change of score and respective standard deviations will be calculated and comparison between treatment groups will be made by T-student test (or MannWhitney, if normality assumption is not verified)."},
+    {"page": 43, "file": "sap.txt", "quote": "Effect estimation will be made by differences between treatment mean scores and will be adjusted for eventual non-homogenous baseline characteristics."}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol's primary efficacy analysis (Section 14.2.2) compares mean change in DSS between groups by t-test (or Mann-Whitney), with no baseline covariate. Adjustment is mentioned only 'for eventual non-homogenous baseline characteristics', which is conditional on imbalance, so rule S4 applies and the code is UNADJ with conditional = true."
+}

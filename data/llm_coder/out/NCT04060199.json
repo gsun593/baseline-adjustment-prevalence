@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04060199",
+  "endpoint_coded": "Change From Baseline in Time to Stand (TTSTAND) Velocity (Week 49)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 94, "file": "sap.txt", "quote": "The TTSTAND will be compared between the viltolarsen treated participants and the placebo treated participants using MMRM analysis with treatment group, week of the visit, and the treatment-by-week interaction as factors, and age as one covariate, and baseline performance as a second covariate."},
+    {"page": 95, "file": "sap.txt", "quote": "The treatment comparisons of most interest will be the LS means contrasts between the viltolarsen treated participants and the placebo treated participants at Week 49."}
+  ],
+  "confidence": "high",
+  "rationale": "The provided document (protocol Amendment 5, section 12.5.1) specifies the primary TTSTAND velocity analysis as an MMRM with treatment, week, treatment-by-week, age, and baseline performance as a covariate. Baseline of the outcome enters as a continuous covariate, so ADJ under S1; the unpaired t-test mentioned applies only to the sample-size calculation, which is ignored."
+}

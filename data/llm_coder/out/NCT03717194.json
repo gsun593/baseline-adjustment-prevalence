@@ -1,0 +1,30 @@
+{
+ "nct": "NCT03717194",
+ "endpoint_coded": "Left Ventricular Global Longitudinal Strain (LVGLS): Change in LVGLS after 24 weeks of treatment [Baseline, Week 24]",
+ "code": "UNADJ",
+ "baseline_entry": "none",
+ "conditional": true,
+ "lean": "none",
+ "source": "publication_registry_linked",
+ "publication": "PMID 39438942; doi:10.1186/s12933-024-02463-0; PMC11515769",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 10,
+   "file": "sap.txt",
+   "quote": "The primary endpoint of this study is the change in LVGLS from baseline to week 24."
+  },
+  {
+   "page": "Methods, Statistical analysis",
+   "file": "publication",
+   "quote": "A Student’s t-test was used to compare changes in parameters that show no significant baseline differences between the two groups."
+  },
+  {
+   "page": "Methods, Statistical analysis",
+   "file": "publication",
+   "quote": "For echocardiographic parameters with significant or borderline differences at baseline, an Analysis of Covariance (ANCOVA) model, adjusted for baseline values, was employed to provide accurate estimates of treatment effects."
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "The posted SAP/protocol has only a sample-size section and no analysis method for the primary LVGLS change endpoint, there are no other posted documents, and the registry description is silent, so S3 applied (registry-linked DERIVED primary results paper, Ertu-GLS, Cardiovasc Diabetol 2024). The paper specifies a t-test on changes, with baseline-adjusted ANCOVA only for parameters showing significant or borderline baseline differences, which is conditional adjustment under rule S4, so UNADJ with conditional=true. The paper reports LVGLS had a borderline baseline difference, so ANCOVA was probably what was actually run, but the stated rule is conditional."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04567329",
+  "endpoint_coded": "Change From Baseline in Total Corneal Fluorescein Staining Score (NEI Scale) in the Study Eye at Day 57",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 30, "file": "sap.txt", "quote": "analyzed separately using an ANCOVA model with terms for baseline value, and treatment."},
+    {"page": 30, "file": "sap.txt", "quote": "MODEL <ENDPOINT>=<TREATMENT> <BASELINE>;"},
+    {"page": 35, "file": "sap.txt", "quote": "The two primary endpoints will be analyzed\nseparately using an ANCOVA model with baseline measurement as a numeric covariate and\ntreatment as the main effect."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis of CFB in total corneal fluorescein staining at Day 57 is an ANCOVA with treatment and baseline value as a numeric covariate (PROC GLM with BASELINE in MODEL, not in CLASS). Baseline of the same outcome enters as a continuous covariate unconditionally, so ADJ under rule S1."
+}

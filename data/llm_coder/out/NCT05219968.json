@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05219968",
+  "endpoint_coded": "Change From Baseline in the 7-day Average Composite Score of 3 Cardinal Symptoms (3CS) at Week 24 in Participants Without Nasal Polyps",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "The primary analysis to test difference between LYR-210 and sham in the mean change from baseline in 3CS score at week 24 will be performed on the ITT Analysis Set without nasal polyp using a mixed model with repeated measures (MMRM)."},
+    {"page": 27, "file": "sap.txt", "quote": "The MMRM will use change from baseline as the dependent variable, and include the fixed, categorical effects of treatment, visit, tteatment-by-visit interaction, and covariates of baseline score and baseline score-by-visit interaction."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v4.0, section 3.4.1.1) is an MMRM on change from baseline in 3CS score. It explicitly includes baseline score and baseline score-by-visit as covariates. Decided from the SAP alone (S1)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02559895",
+  "endpoint_coded": "Change From Baseline in Monthly Migraine Days (Weeks 1-12)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 20, "file": "sap.txt", "quote": "An ANCOVA model will be used to test for a difference between treatment arms. This model\nwill include the change from baseline measure as the response variable. Treatment and the\nstratification variable: baseline migraine days (continuous covariate) will be the independent\nvariables."},
+    {"page": 28, "file": "sap.txt", "quote": "The ANCOVA model will also be used to test for a treatment\ndifference in the primary endpoint change from baseline in migraine days for Weeks 1-12"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP v1.4 Section 2.5 specifies the primary analysis of change from baseline in migraine days (Weeks 1-12) as an ANCOVA with treatment and baseline migraine days as a continuous covariate. Baseline of the outcome is explicitly a covariate, so ADJ under rule S1."
+}

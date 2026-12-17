@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02666664",
+  "endpoint_coded": "Change From Baseline to Week 52 in Uric Acid (Urate) Level (first listed primary change endpoint)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "Unless otherwise stated, descriptive summaries will be displayed by treatment group"},
+    {"page": 24, "file": "sap.txt", "quote": "will be summarized using descriptive statistics for the observed value and the change"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary change endpoints (uric acid, creatinine, hemoglobin) are safety laboratory parameters, which the final SAP (v2.4) handles under Primary Safety Endpoints and Analyses. Section 5.4.6 plans only descriptive summaries of observed values and change from baseline (plus abnormality counts and shift tables), with no between-arm test or model; ANCOVA is specified only for the LDL-C efficacy endpoints. Decided from the SAP alone (S1)."
+}

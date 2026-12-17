@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03564119",
+  "endpoint_coded": "Change From Baseline in Inflammatory Lesion Counts at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "Baseline lesion count will be a covariate for the primary efficacy endpoint for lesion counts."},
+    {"page": 28, "file": "sap.txt", "quote": "ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of absolute change from Baseline in inflammatory lesions (SAP 8.7.1/8.1.5) is an ANCOVA (unranked or ranked) with treatment and analysis center factors and the Baseline lesion count as a covariate. Baseline enters unconditionally as a continuous covariate (SAP 8.1.4), so the code is ADJ from the SAP alone (S1)."
+}

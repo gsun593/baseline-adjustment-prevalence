@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03353350",
+  "endpoint_coded": "Change from Baseline to Week 30 in HbA1c (%)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "The primary analysis will be an analysis of covariance (ANCOVA) modeling with missing values"},
+    {"page": 28, "file": "sap.txt", "quote": "The completed data sets will be analyzed using an ANCOVA model with the"},
+    {"page": 28, "file": "sap.txt", "quote": "classification effects, and Baseline HbA1c value as a continuous covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis of change in HbA1c from baseline to Week 30 is an ANCOVA on multiply imputed data. The model includes treatment, randomization strata and region as fixed effects and Baseline HbA1c as a continuous covariate. Decided from the SAP alone (S1)."
+}

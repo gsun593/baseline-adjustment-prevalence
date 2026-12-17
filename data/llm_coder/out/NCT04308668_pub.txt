@@ -1,0 +1,4 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7384270/
+Skipper CP et al. Hydroxychloroquine in Nonhospitalized Adults With Early COVID-19: A Randomized Trial. Ann Intern Med. 2020;173(8):623-631. PMID 32673060 (registry-linked RESULT reference; abstract states ClinicalTrials.gov: NCT04308668). Passage below copied from the full-text HTML (fetched with curl, tags stripped), Methods, Statistical Analysis:
+
+Both actual severity scores and changes in score from baseline were assessed for normality ( Supplement Figure 4 ). We used a longitudinal mixed model, adjusted for baseline severity score, to analyze the primary end point of change in symptom severity through day 14. The absolute difference and 95% CI for change in severity score from baseline between groups are presented, along with the relative difference, calculated as [(hydroxychloroquine mean − placebo mean) / placebo mean].

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03408639",
+  "endpoint_coded": "Mean Hb Change Level During the Last Four Weeks of Treatment (Week 22 to week 26)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 6, "file": "sap.txt", "quote": "if the lower limit (UL) of the one-sided 95% confidence interval (95% CI) of the mean Hb change, calculated by Two Sample T-test, was more than accepted non inferiority margin."},
+    {"page": 6, "file": "sap.txt", "quote": "For analyzing the primary efficacy outcomes using independent t-tests, following assumptions should be considered:"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis of mean Hb change is a two-sample (independent) t-test with a one-sided 95% CI compared against the non-inferiority margin. No covariates, including baseline Hb, enter the primary comparison. Decided from the SAP alone (S1)."
+}

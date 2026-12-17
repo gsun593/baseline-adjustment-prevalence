@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03751098",
+  "endpoint_coded": "Change in Pupil Diameter From Baseline at 35 minutes (vs. period-dependent baseline)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 21, "file": "sap.txt", "quote": "The model will contain an effect due to subject, eye, period (1, 2, or 3), direct effect of treatment, first order carryover, period-dependent baseline pupil diameter, and iris color (dark vs light)."},
+    {"page": 22, "file": "sap.txt", "quote": "model deltaPD = subject*eye period treatment carry baselinePD iris / s;"},
+    {"page": 22, "file": "sap.txt", "quote": "baselinePD=period-dependent baseline pupil diameter"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of this ABB/BAA crossover is a fixed-effects ANOVA (PROC MIXED) of change from period-dependent baseline in pupil diameter at 35 minutes, with baselinePD in the MODEL statement but not in CLASS, i.e., a continuous covariate. Per the crossover rule, a change from a period-specific baseline with baseline as covariate is ADJ; removal of baseline only as a last-resort convergence fallback is not a conditional-adjustment plan under S4. Decided from the SAP alone (S1)."
+}

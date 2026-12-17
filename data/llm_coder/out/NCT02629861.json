@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02629861",
+  "endpoint_coded": "Change From Baseline in the Monthly Average Number of Migraine Days During the 12-Week Period After the First Dose of Study Drug",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 37, "quote": "An analysis of covariance (ANCOVA) method will be applied for the primary analysis. The model will include treatment, sex, region (Table 2) , and baseline preventive migraine medication use (yes/no) as fixed effects; the baseline number of migraine days and years since onset of migraine as covariates."},
+    {"file": "sap.txt", "page": 37, "quote": "MODEL CHG=BASE YOD BMU SEX TREAT REGION/S;"},
+    {"file": "sap.txt", "page": 37, "quote": "In case that the Shapiro Wilk’s test has a p value ≤0.01, Wilcoxon rank-sum test will be conducted as the primary analysis using SAS procedure NPAR1WAY for each active treatment group and placebo group."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis (SAP Amendment 02, Section 6.2.2) is an ANCOVA on change from baseline with the baseline number of migraine days as a continuous covariate (BASE in MODEL, not in CLASS), so baseline adjusts the treatment comparison (S1). The SAP adds a contingency switching the primary analysis to an unadjusted Wilcoxon rank-sum test if residuals fail a Shapiro-Wilk test (p<=0.01); this is a normality fallback rather than conditional adjustment under S4, so the default pre-specified model is coded ADJ, with confidence lowered to medium."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03021187",
+  "endpoint_coded": "Change in HbA1c (Week 26): change from baseline (week 0) in HbA1c at week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "Analysis used for confirming superiority versus placebo at week 26:"},
+    {"page": 17, "file": "sap.txt", "quote": "HbA1c will be analysed using an ANCOVA with treatment, region, stratification factors and the interaction between the stratification factors as categorical fixed effects and base line HbA1c as covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (treatment policy estimand, SAP section 2.3.1) is an ANCOVA on change from baseline to week 26 in HbA1c, applied to each multiply imputed dataset and combined with Rubin's rule. Baseline HbA1c is explicitly a continuous covariate alongside treatment, region and stratification factors. Decided from the SAP alone (S1)."
+}

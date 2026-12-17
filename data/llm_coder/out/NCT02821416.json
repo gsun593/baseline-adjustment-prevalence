@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02821416",
+  "endpoint_coded": "Change in Percent of Eosinophils in Sputum 7 Hours Post Allergen Challenge (allergen-induced change, prechallenge to 7 hr, Allergen Challenge 1, week 9)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 31, "file": "sap.txt", "quote": "Time post-allergen challenge (7-hr and 24-hr, fitted as a categorical variable) and interaction between time post-allergen challenge and treatment will be fitted as fixed effects, and allergen-induced change at Screening will be fitted as a covariate."},
+    {"page": 31, "file": "sap.txt", "quote": "The allergen-induced change at Screening was selected as the covariate instead of the triad baseline because the allergen-induced change at Screening was obtained prior to receiving IP and does not reflect any treatment effects."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v2.0 section 4.2.5.1) is a repeated measures model of the allergen-induced change in sputum eosinophil percentage at 7 and 24 hr, with treatment, time, treatment*time and the pre-treatment (Screening) allergen-induced change as a continuous covariate. The outcome is itself a pre-to-post challenge difference and its baseline value is adjusted for, which counts as ADJ under the instructions; the SAP alone settles it (S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03070223",
+  "endpoint_coded": "Physical Function: Rate of Change in Chair Rise Rate (entry and months 12, 24, 36, 48, 60)",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "entry is time 0. The primary model will include intercept, the main effect of time and the interaction of time"},
+    {"page": 14, "file": "sap.txt", "quote": "and treatment group, and omit the main effect of treatment group (intercept). It takes advantage of the"},
+    {"page": 14, "file": "sap.txt", "quote": "fact that randomized group allocation in REPRIEVE means that there is no underlying difference in"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 8.2.2 specifies the primary analysis of chair rise rate as a linear mixed model with continuous time, time main effect and time x treatment interaction, explicitly omitting the treatment main effect because randomization implies no baseline difference. This is a constrained/shared-baseline longitudinal model (cLDA), which counts as ADJ (shared_baseline). Decided from the SAP alone (S1)."
+}

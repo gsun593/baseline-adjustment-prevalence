@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03223753",
+  "endpoint_coded": "Physiologic Cost Index (PCI), baseline and 24 weeks",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 28, "file": "sap.txt", "quote": "The analysis for the primary aim will be conducted by comparing differences between groups in PCI at the end of the intervention. Intent to treat analysis of variance (either transforming the data or employing a non-parametric equivalent if the data are not normally distributed) controlling for the stratification factors (sex, age, and treatment related risk group) will be used for comparison."},
+    {"page": 28, "file": "sap.txt", "quote": "General linear mixed models will be utilized to evaluate the effects of group assignment on changes in PCI over time to account for repeated measures on individual children, and for potential random effects such as original treating institution."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary-aim analysis (protocol section 6.3) is an ITT ANOVA comparing PCI between groups at the end of the intervention, controlling only for the stratification factors (sex, age, treatment-related risk group), with no baseline PCI covariate. The accompanying mixed model for changes over time lists no baseline covariate and reads as a group-by-time panel model. Coded UNADJ from the SAP (S1); confidence is medium because the mixed model's terms are not fully specified."
+}

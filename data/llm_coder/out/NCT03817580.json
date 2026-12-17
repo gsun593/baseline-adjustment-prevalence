@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03817580",
+  "endpoint_coded": "Change in Bacterial Microflora on the Inguinal Area (log10, cup scrub) at 30 seconds post-application (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "A linear regression model for each body area (abdomen and groin) and each post treatment sampling time point of immediate efficacy (30 seconds and 10 minutes post-application) will be used."},
+    {"page": 27, "file": "sap.txt", "quote": "the dependent variable used will be the post treatment bacterial count (log10 CFU/cm2) and predictors will be the treatment as a fixed effect and the Baseline as a covariate. The ATE corrected for Baseline will be estimated from the model and compared to non-inferiority criteria."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis for the immediate time points (30 seconds, 10 minutes) of each body area is a linear regression of post-treatment log10 count on treatment with Baseline as a covariate. Baseline of the same outcome enters as a continuous covariate, so ADJ under S1 from the SAP alone. (The 6-hour endpoints are analyzed only as descriptive responder rates, but the first listed change endpoint, groin 30 seconds, is coded.)"
+}

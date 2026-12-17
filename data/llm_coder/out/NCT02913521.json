@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02913521",
+  "endpoint_coded": "Mean Change From Baseline to Week 8 in WOMAC Pain Scale, Bioequivalence of Test to Reference",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "Bioequivalence for Test Drug is established if with 90% confidence\nthe ratio of means of the WOMAC Pain scores for Test and RLD\nremains within 0.80 and 1.25."},
+    {"page": 9, "file": "sap.txt", "quote": "Ratio of mean WOMAC Pain scores between Test and\nReference Products and their 90% confidence interval."},
+    {"page": 9, "file": "sap.txt", "quote": "Parametric method (ANCOVA) for the comparison of\nTreatment versus Placebo in the mean change from Baseline in the\nWOMAC Pain score"}
+  ],
+  "confidence": "medium",
+  "rationale": "The registered primary is Test-vs-Reference bioequivalence on WOMAC Pain change, and the document (a CSR synopsis) specifies its analysis as a ratio of means with a 90% CI, with no covariates or baseline adjustment. ANCOVA is specified only for the Test/Reference-vs-Placebo superiority (study sensitivity / secondary) comparison, not for the primary equivalence comparison. Coded UNADJ from the SAP text (S1), with medium confidence because the synopsis gives the equivalence estimator only briefly."
+}

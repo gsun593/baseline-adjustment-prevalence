@@ -1,0 +1,23 @@
+source,characteristic,sponsor,level,share_unadj,trials
+"posted analyses, mechanical class 'unadj'",era,Industry,2017 on,0.08204518430439953,841
+"posted analyses, mechanical class 'unadj'",era,Industry,before 2017,0.11970260223048328,1345
+"posted analyses, mechanical class 'unadj'",era,Industry,unknown,0.2,5
+"posted analyses, mechanical class 'unadj'",era,Non-industry,2017 on,0.44680851063829785,94
+"posted analyses, mechanical class 'unadj'",era,Non-industry,before 2017,0.46923076923076923,130
+"posted analyses, mechanical class 'unadj'",size,Industry,"(253.667,527]",0.08194622279129321,781
+"posted analyses, mechanical class 'unadj'",size,Industry,"(527,8246]",0.08939974457215837,783
+"posted analyses, mechanical class 'unadj'",size,Industry,"[10,253.667]",0.1547049441786284,627
+"posted analyses, mechanical class 'unadj'",size,Non-industry,"(253.667,527]",0.34615384615384615,26
+"posted analyses, mechanical class 'unadj'",size,Non-industry,"(527,8246]",0.15,20
+"posted analyses, mechanical class 'unadj'",size,Non-industry,"[10,253.667]",0.5112359550561798,178
+"posted analyses, mechanical class 'unadj'",double_blind,Industry,FALSE,0.12452830188679245,265
+"posted analyses, mechanical class 'unadj'",double_blind,Industry,TRUE,0.102803738317757,1926
+"posted analyses, mechanical class 'unadj'",double_blind,Non-industry,FALSE,0.39436619718309857,71
+"posted analyses, mechanical class 'unadj'",double_blind,Non-industry,TRUE,0.49019607843137253,153
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",era,Industry,2017 on,0.09322033898305085,118
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",era,Industry,before 2017,0.16666666666666666,6
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",era,Non-industry,2017 on,0.6551724137931034,29
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",size,Industry,above median,0.06756756756756757,74
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",size,Industry,at or below median,0.14,50
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",size,Non-industry,above median,0.5,2
+"SAP-only trials, hand-coded UNADJ among ADJ/UNADJ",size,Non-industry,at or below median,0.6666666666666666,27

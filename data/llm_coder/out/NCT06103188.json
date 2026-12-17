@@ -1,0 +1,17 @@
+{
+  "nct": "NCT06103188",
+  "endpoint_coded": "Change in the Anxiety Score Using the Visual Analogue Score for Anxiety Between Treatment Arms (before premedication to 1 hour after)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "Continuous primary outcomes, such as the changes in the Amsterdam Preoperative Anxiety and Information Scale (APAIS) and the Visual Analogue Anxiety Scale (VAAS), will be reported as the mean difference."},
+    {"page": 8, "file": "sap.txt", "quote": "This comparison will be conducted using either one-way analysis of variance (ANOVA) or the corresponding non-parametric test (e.g.Kruskal Wallis test), as appropriate."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 5.1 specifies the primary analysis of the change in VAAS (and APAIS) as a one-way ANOVA or Kruskal-Wallis test across the three arms. No baseline covariate enters the model; baseline ANOVA in section 5 is only a balance check. Decided from the SAP alone (S1)."
+}

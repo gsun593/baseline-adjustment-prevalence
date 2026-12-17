@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02729051",
+  "endpoint_coded": "Change From Baseline in Trough Forced Expiratory Volume in One Second (FEV1) at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "The model will include covariates of baseline FEV1,"},
+    {"page": 19, "file": "sap.txt", "quote": "model endpoint=baseline stratum visit cengroup treatment visit*baseline"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline in trough FEV1 at Week 24 is an MMRM in the mPP population with covariates baseline FEV1, stratum, visit, region, treatment, visit-by-baseline and visit-by-treatment. In the SAS code, baseline appears in the MODEL statement and not in CLASS, so it is a continuous covariate. The SAP is unambiguous, so rule S1 decides ADJ."
+}

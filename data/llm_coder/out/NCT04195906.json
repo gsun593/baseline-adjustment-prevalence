@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04195906",
+  "endpoint_coded": "Absolute Change in the BWAT-CUA Score for the Primary Lesion from Baseline to Week 12 (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 29, "file": "sap.txt", "quote": "The comparison of absolute change from baseline to Week 12 in BWAT-CUA score between"},
+    {"page": 29, "file": "sap.txt", "quote": "interaction; the model will also include baseline STS use as a fixed effect and baseline BWATCUA score will be included as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v1.3 Section 15.1.2) of change from baseline to Week 12 in BWAT-CUA is an MMRM with treatment, visit, treatment-by-visit, baseline STS use, and baseline BWAT-CUA score as a covariate. Baseline of the outcome enters as a continuous covariate, so ADJ under rule S1 from the SAP alone."
+}

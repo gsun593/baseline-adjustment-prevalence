@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02813265",
+  "endpoint_coded": "Change From Baseline/Visit 2 (Day 1) in Bulbar Conjunctival Hyperemia at Visit 4 (Day 15)",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "quote": "All primary endpoint comparisons will be performed between KPI-121 0.25% ophthalmic", "file": "sap.txt"},
+    {"page": 59, "quote": "The primary analysis of all ophthalmic efficacy measures will be based on the single study", "file": "sap.txt"},
+    {"page": 62, "quote": "using a 2-group t-test with a", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document is the protocol (labelled Prot_SAP): its Analysis of Efficacy section lists the four primary endpoints and the multiple-testing order but never names an analysis model, and the only method mentioned is a 2-group t-test in the sample-size section, which the rules say to ignore. There are no other posted documents and no registry-linked references, and web/PubMed searches found only a pooled safety paper and reviews, with no efficacy methods for this trial. Since nothing beyond a power calculation is specified and S2-S3 don't resolve it, the code is NO_METHODS."
+}

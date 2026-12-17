@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03034772",
+  "endpoint_coded": "Change in mean central subfield thickness (CST) on SD-OCT from baseline to the final visit (18 weeks)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 7, "file": "sap.txt", "quote": "For continuous variables, the mean difference and 95% confidence intervals"},
+    {"page": 8, "file": "sap.txt", "quote": "between the two groups were derived using analysis of covariance (ANCOVA) with the baseline value and type of anti-VEGF drug used as covariates."},
+    {"page": 7, "file": "sap.txt", "quote": "Statistical analyses were not pre-specified."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document's statistical analysis section (finalized 2/4/20) states that between-group differences for continuous variables, including the primary CST change endpoint, were derived by ANCOVA with the baseline value and anti-VEGF drug type as covariates. Baseline CST is therefore a continuous covariate, coded ADJ from the SAP alone (S1). Confidence is medium because the section was finalized late and itself notes the analyses were not pre-specified."
+}

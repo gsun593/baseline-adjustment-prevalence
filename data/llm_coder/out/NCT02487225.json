@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02487225",
+  "endpoint_coded": "Change in C-reactive Protein (C-RP) From Admission Baseline at One Week (first listed primary change endpoint)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 2, "file": "sap.txt", "quote": "Primary outcomes: Determine\nchanges in CRP, TNF-, IL-6, and IL-8 levels from admission baseline at one week."},
+    {"page": 8, "file": "sap.txt", "quote": "Outcomes will primarily be descriptive statistics such as means and percents.\nContinuous secondary end points will be analyzed with the t-test if the data are normally\ndistributed and the Wilcoxon Rank Sum test if non-normal."}
+  ],
+  "confidence": "low",
+  "rationale": "The combined protocol/SAP's only between-arm method for continuous endpoints (the inflammatory-marker changes are continuous and also framed as Aim 2) is a t-test or Wilcoxon rank-sum test, with no baseline covariate mentioned anywhere, so the comparison is unadjusted. The plan is thin and says outcomes will be 'primarily descriptive', so DESCRIPTIVE is the main alternative; no other posted documents or registry-linked references exist, and a web search found no results publication to resolve it."
+}

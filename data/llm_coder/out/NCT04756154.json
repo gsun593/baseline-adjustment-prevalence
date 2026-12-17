@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04756154",
+  "endpoint_coded": "Log Change (Reduction) in Skin Flora on the Inguinal Region at 10 Minutes (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 63, "file": "sap.txt", "quote": "The average treatment effect (ATE) for the investigational product will be estimated"},
+    {"page": 63, "file": "sap.txt", "quote": "using a linear regression of the 10-minute post-treatment bacterial count (log10 scale) on"},
+    {"page": 64, "file": "sap.txt", "quote": "Model LogRecovery=Treatment LogBaseline/ddfm=kr;"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary efficacy analysis (Section 8.1) is a linear regression of the 10-minute log10 bacterial count on a treatment indicator and the log10 baseline measurement. The example SAS code puts LogBaseline in the MODEL statement but not in CLASS, so it is a continuous covariate. Decided by S1 from the SAP alone."
+}

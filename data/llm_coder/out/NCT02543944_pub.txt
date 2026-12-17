@@ -1,0 +1,3 @@
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13618342 (PMID 41401348; consulted only as a check; code decided from SAP)
+
+COWS data were analyzed using a negative binomial generalized estimating equations (GEE) model with medication group and study visit as predictors, while SOWS data used a zero-inflated negative binomial two-stage model. UTS data were analyzed using GEE repeated measures logistic regression.

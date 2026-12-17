@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02777931",
+  "endpoint_coded": "Change From Baseline in ADHD-RS-5 Total Score (Baseline to Visit 8, Week 6)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "file": "sap.txt", "quote": "The analysis will be performed on the ITT population using an analysis of covariance (ANCOVA) model."},
+    {"page": 16, "file": "sap.txt", "quote": "treatment group (NFC-1 or placebo) as a fixed factor and baseline ADHD-RS-5 total score as a covariate."},
+    {"page": 20, "file": "sap.txt", "quote": "The SAP has ANCOVA with LOCF as the primary endpoint but this was noted as"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 8.1 specifies the primary analysis of change in ADHD-RS-5 total score to Visit 8 (LOCF, ITT) as an ANCOVA with treatment as a fixed factor and baseline ADHD-RS-5 total score as a covariate. The SAP explicitly supersedes the protocol's ANOVA (Section 10), so S1 decides the code as ADJ with baseline as a continuous covariate."
+}

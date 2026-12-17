@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03292458",
+  "endpoint_coded": "Symptom Severity: combined clinician-objective and patient-subjective change in VAS score (0-100) before and after drug vs. placebo intake, 40 min after administration",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The primary outcome within each group will be examined using a linear mixed effect model with treatment (sodium oxybate and placebo) and treatment visits as interacting fixed effects and a per subject random effect at overall p ≤ 0.01 to correct for multiple comparisons."},
+    {"page": 14, "file": "sap.txt", "quote": "If the interaction between the fixed effects is significant, the difference between treatments will be tested using linear contrasts of least-squares means for the fitted model at p ≤ 0.05 adjusted for multiple comparisons."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of this crossover trial (protocol statistical section, page 14) is a linear mixed model with treatment, treatment visits and their interaction as fixed effects plus a subject random effect. No baseline covariate is listed, so the pre-dose value enters at most as a visit level with a treatment main effect, matching the UNADJ panel-model pattern. Confidence is medium because 'treatment visits' is not fully defined, but under any reading the outcome's baseline is not a covariate."
+}

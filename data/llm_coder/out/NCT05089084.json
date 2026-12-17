@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05089084",
+  "endpoint_coded": "Percent Change From Baseline at Month 10 in Fasting Triglycerides (TG)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "A nonparametric approach will be used as the primary analysis for the primary efficacy endpoint. As an extension to the Wilcoxon rank-sum test, the Hodges-Lehmann method will be used to estimate the median difference and its corresponding 95% CI for percent changes between ARO-APOC3 doses and placebo."},
+    {"page": 34, "file": "sap.txt", "quote": "After the multiple imputation step, each imputed dataset will be analyzed by nonparametric Hodges-Lehmann method."},
+    {"page": 34, "file": "sap.txt", "quote": "For primary endpoint, an analysis of covariance (ANCOVA) model with treatment as a factor and baseline TG as a covariate will be performed using FAS instead of nonparametric analysis if normality assumption is not violated;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of Month 10 percent change in fasting TG is a Wilcoxon rank-sum test with Hodges-Lehmann median difference (proc npar1way, class trt01pn, var pchg), applied to each multiply imputed dataset; baseline TG enters only the imputation model, not the analysis model. The ANCOVA with baseline TG as a covariate is listed only under Sensitivity Analyses, so it does not count. Coded UNADJ from the SAP alone (S1)."
+}

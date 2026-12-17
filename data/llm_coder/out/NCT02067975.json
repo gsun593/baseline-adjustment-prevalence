@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02067975",
+  "endpoint_coded": "Change in Verbal Memory Scores (HVLT-R) From Baseline to 4 Hours Post-Treatment",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 11, "file": "sap.txt", "quote": "For each cognitive measure, we will fit a mixed model for repeated measures ANCOVA: poststudy drug score on i-th day = pre-study drug score on i-th day +treatment on i-th day +"},
+    {"page": 11, "file": "sap.txt", "quote": "In this model, the treatment effect estimates the average TRYP - placebo difference across the two possible orders of testing"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary aim 1 analysis for each MCCB cognitive measure (including HVLT-R) in this crossover is a mixed-model repeated-measures ANCOVA of post-study-drug score with the period-specific pre-study-drug score as a covariate plus treatment, day and treatment x day. Baseline of the same outcome enters as a continuous covariate, so ADJ per the crossover rule; decided from the SAP alone (S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03536949",
+  "endpoint_coded": "Mean Change From Baseline in Intraocular Pressure (IOP) at Day 84",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "Safety data will be presented in tables of descriptive statistics and frequency distribution using"},
+    {"page": 17, "file": "sap.txt", "quote": "Descriptive statistics of the observed and change from baseline IOP will be tabulated by visit and"},
+    {"page": 16, "file": "sap.txt", "quote": "Descriptive statistics will be used to summarize continuous outcomes (number of subjects [N],"}
+  ],
+  "confidence": "high",
+  "rationale": "The first registered change endpoint (IOP change at Day 84) is a safety measure for which the SAP plans only descriptive statistics by visit and treatment group, with no between-arm test, model or estimate anywhere in the SAP. Coded from the SAP alone (S1) as DESCRIPTIVE; the protocol likewise states no statistical tests will be performed."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT06217393",
+  "endpoint_coded": "Change in the Overall Severity of Functional Dyspepsia Between Baseline and Week 8, as Measured by the LDQ Severity Score",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "The model will include change in the LDQ"},
+    {"page": 9, "file": "sap.txt", "quote": "score as dependent variable and treatment groups, site and LDQ baseline value as covariates."},
+    {"page": 10, "file": "sap.txt", "quote": "model CHG = BASE TREATMENT SITE/solution;"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary efficacy analysis (Section 4.2.1) of change in LDQ severity score at week 8 is an ANCOVA with treatment, site and LDQ baseline value as covariates. The SAS code places BASE in the MODEL statement but not in CLASS, so baseline is a continuous covariate. Decided from the SAP alone (S1)."
+}

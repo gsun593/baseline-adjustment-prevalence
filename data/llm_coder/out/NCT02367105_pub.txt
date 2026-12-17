@@ -1,0 +1,12 @@
+https://academic.oup.com/jcem/article/106/3/e1096/6041721
+Barnouin Y, et al. Testosterone Replacement Therapy Added to Intensive Lifestyle Intervention in Older Men With Obesity and Hypogonadism. J Clin Endocrinol Metab. 2021;106(3):e1096-e1110. doi:10.1210/clinem/dgaa917. PMID 33351921.
+Matched to NCT02367105 by: LITROS design (VA Medical Center; 83 men aged >=65, obese, hypogonadal; LT+Test vs LT+Pbo for 6 months; primary outcome change in PPT score). Same PI/authors as the registry-linked derived paper.
+
+NOTE: the fetch tool would not return the full Statistical analysis subsection verbatim (it gave a summary). The only verbatim fragment returned for the primary-outcome sentence was:
+
+"mixed model repeated-measures analyses of covariance, adjusting for baseline values,"
+
+The tool's summary (NOT verbatim) of the primary model: "Mixed-model repeated-measures analysis of covariance, adjusted for baseline values. The main focus was the group-by-time interaction."
+
+Supporting (registry-linked DERIVED paper, PMC8588849, Am J Clin Nutr 2021, Statistical analysis; verbatim from fetched PMC text; describes the cognition secondary outcome, not PPT):
+"Longitudinal changes between groups were tested with the use of mixed-model repeated-measures ANCOVAs. Change from baseline was used as the dependent variable with group, visit, and group × time as independent effects and baseline values, age, and years of education as covariates."

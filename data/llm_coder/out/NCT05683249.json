@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05683249",
+  "endpoint_coded": "Change From Baseline in PERMP-C (Number of Math Problems Answered Correctly) at Week 6 (first listed dual primary)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "(NRCT-101SR and placebo), time (Week 3 and Week 6), the treatment-by-visit interaction; sex"},
+    {"page": 22, "file": "sap.txt", "quote": "and baseline PERMP-C value will be included as a fixed covariates and site (possibly pooled) as"},
+    {"page": 22, "file": "sap.txt", "quote": "a random effect. The outcome variables will be the PERMP-C change from baseline to each"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of dual primary endpoint #1 (PERMP-C change from baseline to Week 6) is a REML MMRM with treatment, time, treatment-by-visit, and sex and baseline PERMP-C as fixed covariates. Baseline of the outcome enters as a continuous covariate, so ADJ under S1 (SAP alone)."
+}

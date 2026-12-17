@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05449132",
+  "endpoint_coded": "LS-mean change from baseline in WOMAC pain subscale score (0-10 NRS) at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 12, "file": "sap.txt", "quote": "The primary efficacy analysis will be performed using a mixed-effects model for repeated measures"},
+    {"page": 12, "file": "sap.txt", "quote": "The model will include fixed effects of treatment, country/region, gender, time"},
+    {"page": 12, "file": "sap.txt", "quote": "The baseline value will be a"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis of change from baseline in WOMAC pain at Week 12 is an MMRM with fixed effects of treatment, country/region, gender, time and treatment-by-time. The SAP explicitly states the baseline value will be a covariate. Coded ADJ from the SAP alone (S1)."
+}

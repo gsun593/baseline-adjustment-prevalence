@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03997383",
+  "endpoint_coded": "Change From Baseline at Month 12 in Six-Minute Walk Test (6-MWT)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 23, "file": "sap.txt", "quote": "The primary analysis will be performed using the stratified Wilcoxon Rank Sum test for the\nFAS, stratified by baseline tafamidis use (yes vs. no)."},
+    {"page": 24, "file": "sap.txt", "quote": "The stratified Wilcoxon Rank Sum test will be applied to each imputed dataset\nfor the change from baseline in 6-MWT at Month 12."}
+  ],
+  "confidence": "high",
+  "rationale": "In the latest SAP (Amendment 2.1, 27 June 2022), the primary analysis of 6-MWT change at Month 12 is a stratified Wilcoxon rank sum test with a stratified Hodges-Lehmann estimate, stratified only by baseline tafamidis use; baseline 6-MWT appears only in the multiple-imputation model, not in the analysis model. The MMRM adjusting for baseline is only Sensitivity Analysis 3, so it does not count. Coded UNADJ from the SAP alone (S1)."
+}

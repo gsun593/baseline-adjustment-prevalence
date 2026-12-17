@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03292640",
+  "endpoint_coded": "Absolute Change in the Inflammatory Lesion Counts on the Face: baseline to Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 49, "file": "sap.txt", "quote": "analyzed using a two-way analysis of covariance (ANCOVA) model with factors of treatment group, site/analysis center, treatment*center interaction, baseline IGA and a covariate of baseline inflammatory lesion count."},
+    {"page": 49, "file": "sap.txt", "quote": "(with covariate of baseline non-inflammatory lesion count instead of inflammatory)."}
+  ],
+  "confidence": "high",
+  "rationale": "Section 11.4.1 (Primary Efficacy Analysis) of the protocol's statistical section specifies an ANCOVA for change in inflammatory lesion counts at Week 12 with baseline inflammatory lesion count as a covariate (same for non-inflammatory). Baseline of the outcome is an unconditional continuous covariate, so ADJ under S1."
+}

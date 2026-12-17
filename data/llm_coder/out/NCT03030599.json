@@ -1,0 +1,30 @@
+{
+ "nct": "NCT03030599",
+ "endpoint_coded": "Change in Weekly Number of Cataplexy Attacks from the 2 weeks of the Stable Dose Period to the 2 weeks of the Double Blind Randomized Withdrawal Period",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "SAP",
+ "publication": "",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 39,
+   "file": "sap.txt",
+   "quote": ")RU\u0003 WKH\u0003 SULPDU\\\u0003 DQDO\\VLV\u0003 RI\u0003 WKH\u0003 SULPDU\\\u0003 HIILFDF\\\u0003 HQGSRLQW\u000f\u0003 DQ\u0003 DQDO\\VLV\u0003 RI\u0003 FRYDULDQFH\u0003 $1&29$ \u0003 ZLOO\u0003 EH\u0003"
+  },
+  {
+   "page": 40,
+   "file": "sap.txt",
+   "quote": "\u0003WKH\u0003WUHDWPHQW\u0003JURXS\u0003DQG\u00033UH\u0010UDQGRPL]DWLRQ\u0003*URXS\u0003 UHIHU\u0003WR\u0003VHFWLRQ\u0003\u001a\u0011\u0016 \u0003DV\u0003IL[HG\u0003HIIHFWV\u0003"
+  },
+  {
+   "page": 40,
+   "file": "sap.txt",
+   "quote": "DV\u0003ZHOO\u0003DV\u0003WKH\u0003DYHUDJH\u0003ZHHNO\\\u0003QXPEHU\u0003RI\u0003FDWDSOH[\\\u0003DWWDFNV\u0003RYHU\u0003WKH\u0003\u0015\u0003ZHHNV\u0003RI\u0003WKH\u00032/\u00036'3\u0003DV\u0003FRYDULDWH\u0011\u0003\u0003"
+  }
+ ],
+ "confidence": "high",
+ "rationale": "The SAP text is font-encoded (Caesar-shifted by 29 code points); decoded, section 9.8.1.4 states the primary analysis is an ANCOVA (PROC GLM) of the change in average weekly cataplexy attacks from the OLSDP to the DB RWP with treatment and pre-randomization group as fixed effects 'as well as the average weekly number of cataplexy attacks over the weeks of the OLSDP as covariate'. The OLSDP value is the registered baseline, so baseline is a continuous covariate (the rank-ANCOVA fallback also uses the baseline rank as covariate). Decided by S1 (SAP); quotes are copied verbatim in their encoded form."
+}

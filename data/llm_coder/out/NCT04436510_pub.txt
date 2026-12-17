@@ -1,0 +1,47 @@
+https://cdn.clinicaltrials.gov/large-docs/83/NCT04297683/Prot_000.pdf
+Source: HEALEY ALS Platform Trial Master Protocol v6.0 (10/14/2024), posted on ClinicalTrials.gov under NCT04297683 (master protocol of the platform including Regimen B, NCT04436510). Image-only PDF; text below is tesseract OCR output of PDF pages 62-63 (protocol pages 60-61), Section 11.2.2 Primary Efficacy Analysis, copied verbatim from the OCR (including OCR errors).
+
+11.2.2 Primary Efficacy Analysis
+
+Unless otherwise specified in the RSA or R-SAP, the primary analysis for each focal regimen is
+a Bayesian shared parameter model of function and survival. The functional component is a
+repeated measures ALSFRS-R model that measures the slowing in the mean rate of progression
+for ALSFRS-R in active treatment participants relative to control participants and uses all
+available longitudinal data for all participants within the primary analysis population. The
+survival component is an exponential proportional hazards model. The functional and survival
+components are connected through a shared common treatment effect (slowing in rate of
+progression of the disease) and participant-level random effects (frailty term). The shared
+treatment effect between the functional and survival components allows for an integrated
+assessment of the effect of treatment on function and survival. The degree to which treatment
+effects on mortality inform the shared treatment effect parameter depends on the mortality rate
+within the study. The shared participant-level random effects allow for an assessment of the
+association between rate of progression in ALSFR-R and survival.
+
+The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R
+for placebo participants and a proportional slowing in the rate of progression for active treatment
+participants at each time point. The survival component is a piece-wise exponential proportional
+hazards model. The treatment effect is quantified by the disease rate ratio (DRR), which
+represents the ratio of the rate of decline of discase progression (rate of ALSFRS-R and mortality
+rate) of active treatment participants relative to placebo participants (i.¢. a proportional slowing).
+The model incorporates participant-level random effects in the baseline value of the ALSFRS-R
+(intercept) and in the rate of progression (slope); covariate effects to account for covariate-
+explainable differences in rates of progression based on participant-specific baseline covariates;
+and regimen-specific random effects in the rate of progression (slope). Regimen-specific
+random effects are used to account for potential differences in the shared control group not
+explained by the included covariates. Full specification of the primary efficacy analysis is
+described in Appendix | of the M-SAP.
+
+11.2.3 Handling of Missing Data
+
+The Bayesian repeated-measures model of ALSFRS-R naturally accommodates differential length
+of follow-up and utilizes all available longitudinal data for each participant. The model also
+accommodates missing data due to death (via the included mortality component), as well as data
+HEALEY ALS Platform Trial Protocol
+
+Version 6.0 Page 61 of 82
+Version date 10/14/2024
+
+
+-----
+Supporting registry-linked publication: PMID 40067754, PMC11833655 (https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11833655/unicode), Methods, statistical analysis passage, verbatim:
+The primary analysis is a bayesian shared parameter model of function and survival that provides an integrated estimate of the increase or decrease in the rate of disease progression among participants on verdiperstat relative to control. The model has components for function (measured by the ALSFRS-R) and survival that are linked through an integrated estimate of disease slowing in treatment relative to controls across the 2 end points (denoted as the disease rate ratio [DRR]). A DRR of 1 corresponds to no difference between treatments, whereas DRR values of less than 1 indicate slowing in disease progression on treatment relative to placebo. In the functional component, ALSFRS-R data are measured for those who have survived using a linear repeated measure model that adjusts for baseline covariates and accommodates potential differences in the shared control across regimens. The survival component is measured through an exponential proportional hazards model. The shared treatment effect between the ALSFRS-R and mortality components allows the participants who were lost to follow-up due to mortality to inform treatment effect estimates beyond their censored ALSFRS-R longitudinal data. The degree to which treatment effects on mortality inform the shared treatment effect parameter depends on the mortality rate within the study. Models included covariates for months since ALS symptom onset, prebaseline slope of ALSFRS-R, and baseline edaravone and riluzole use. Primary efficacy analyses used available baseline and postbaseline data for all participants, including those who discontinued trial drug but continued in the trial. When reporting DRR values with credible interval (CrI), please note that the term CrI is used in bayesian analyses and refers to the central 95% interval of the posterior distribution. Posterior probability is an estimate from bayesian analyses and refers to the distribution of the parameter of interest after updating the prior distribution with the likelihood of the observed data. Data analysis was conducted using SAS software, version 9.4 (SAS Institute), R, version 4.1.2 (R Project for Statistical Computing), and JAGS, version 4.2.0 (open source). A 2-sided P value <.05 was considered statistically significant.

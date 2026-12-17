@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02251431",
+  "endpoint_coded": "Galectin-3: Mean change in plasma galectin-3 (pg/ml) [time frame: 38 weeks] (first listed registered primary change endpoint)",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_UNADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "Before the last subject has completed the trial, a full statistical analysis plan will be written and agreed to by the investigators."},
+    {"page": 24, "file": "sap.txt", "quote": "Univariate statistics will be reported in means with standard deviations or counts with proportions as appropriate with comparisons by one-way analysis of variance or Chi-square (Exact) for dichotomous variables."},
+    {"page": 15, "file": "sap.txt", "quote": "Individual components of cardiac biomarker MISS score, mean paired change from baseline"}
+  ],
+  "confidence": "low",
+  "rationale": "The posted document is a protocol (Amendment 3) that defers the full SAP; galectin-3 change appears only as a MISS-score component, and the only analysis description is generic (univariate comparisons by one-way ANOVA; a treatment*time linear mixed model appears only in the power section, which is ignored), with no model terms stated for this endpoint. No other posted documents exist, the registry description adds nothing, all registry-linked references are BACKGROUND, and web search found no results publication, so S1-S3 do not resolve it. The generic one-way ANOVA comparison and treatment*time framing with no baseline covariate give a lean toward UNADJ."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02672332",
+  "endpoint_coded": "Absolute Change From Baseline in Inflammatory Lesion Counts at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 14, "quote": "The analysis of treatment differences in the absolute change in inflammatory lesion counts at Week\n12/ET will be conducted using an analysis of covariance with factors for treatment, pooled site,\nsex, and age group (<18 years vs. 18+ years). The baseline inflammatory lesion count will be\nincluded as a covariate."},
+    {"file": "sap.txt", "page": 14, "quote": "Treatment group\nand baseline will always remain in the model."},
+    {"file": "sap.txt", "page": 20, "quote": "model inflam=tmt inflbas agegrl sex poolsite / solution covb noint;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 4.6.1.1 specifies the primary analysis of change in inflammatory lesion counts at Week 12 as an ANCOVA with the baseline inflammatory lesion count as a covariate, and baseline is never removed during model reduction (sample code includes inflbas in MODEL). Baseline enters as a continuous covariate unconditionally, so ADJ under S1."
+}

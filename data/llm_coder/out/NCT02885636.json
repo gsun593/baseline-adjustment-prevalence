@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02885636",
+  "endpoint_coded": "Change in 20 Watt Exercise Pulmonary Vascular Resistance (PVR)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 5, "file": "sap.txt", "quote": "The effect of albuterol relative to placebo on primary and secondary endpoints will be evaluated by\nanalysis of covariance (ANCOVA) taking into account rest/exercise values prior to study drug and\nfollowing albuterol or placebo."},
+    {"page": 3, "file": "sap.txt", "quote": "Compare resting and exercise hemodynamic response after albuterol or placebo relative to the\ninitial assessment (analysis of covariance, ANCOVA)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary endpoint (exercise PVR) is analysed by ANCOVA 'taking into account rest/exercise values prior to study drug', i.e., the pre-drug (baseline) value of the outcome enters as a covariate. The SAP's statistical section states this directly, so S1 decides ADJ; confidence is medium because the model terms are described in prose rather than listed explicitly."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02497001",
+  "endpoint_coded": "FEV1 AUC0-4 (change from baseline in FEV1 AUC0-4) at Week 24, efficacy estimand",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 43, "quote": "will be evaluated using an RM linear mixed model with baseline FEV1, percent reversibility to Ventolin HFA, and baseline eosinophil count as continuous covariates and treatment, visit, treatment by visit interaction, and ICS use at Screening as categorical covariates."},
+    {"file": "sap.txt", "page": 42, "quote": "The change from baseline in morning pre-dose trough FEV1 will be analyzed using an RM linear mixed model. The model will include treatment, visit, treatment by visit interaction, and ICS use at Screening as categorical covariates and baseline FEV1, baseline eosinophil count, and percent reversibility to Ventolin HFA as continuous covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of FEV1 AUC0-4 (the first registered change endpoint; trough FEV1 is analyzed identically) is a repeated-measures linear mixed model on the efficacy estimand. Baseline FEV1 is explicitly a continuous covariate in the model. Decided from the SAP alone (S1)."
+}

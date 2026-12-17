@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03087773",
+  "endpoint_coded": "Changes of NT-proBNP levels: difference in the change of NT-proBNP between treatment groups from randomization to week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "file": "sap.txt", "quote": "the fixed effects are treatment, visit, treatment by visit interaction, the stratification factors Sex andT2DM and the level of NT-proBNP at baseline."},
+    {"page": 12, "file": "sap.txt", "quote": "Analysis will also be adjusted for baseline levels of the dependent variables."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (SAP v1.10, section 7.1) is a linear mixed effect model on NT-proBNP with fixed effects for treatment, visit, treatment by visit, Sex, T2DM and baseline NT-proBNP. Baseline of the outcome enters as an unconditional covariate, so ADJ under S1."
+}

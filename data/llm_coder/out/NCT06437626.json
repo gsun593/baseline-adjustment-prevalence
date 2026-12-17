@@ -1,0 +1,18 @@
+{
+  "nct": "NCT06437626",
+  "endpoint_coded": "Change From Baseline in the Modified Rankin Scale (mRS) Scores at the End of the Course of Therapy (Day 71)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 29, "file": "sap.txt", "quote": "over placebo therapy will be based on the magnitude of change in the patient's mRS\n(Modified Rankin Scale) scores at the end of the therapy (Day 71) vs. baseline (in scores)."},
+    {"page": 30, "file": "sap.txt", "quote": "To compare quantitative data distributed according to the normal distribution law, it is\nplanned to use standard parametric criteria: Student's t-test for dependent/independent samples,\nanalysis of variance (ANOVA) for repeated measures."},
+    {"page": 42, "file": "sap.txt", "quote": "T-test for independent samples or Mann-Whitney test depending on the type of distribution of the indicator"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis compares the change in mRS (Day 71 minus baseline) between Mexidol and placebo; the SAP's primary endpoint table (Table 4) specifies a t-test for independent samples or Mann-Whitney test depending on distribution, with a difference in means and 95% CI. No baseline covariate or ANCOVA is specified anywhere for the primary analysis, so it is an unadjusted comparison of change scores. Decided from the SAP alone (S1)."
+}

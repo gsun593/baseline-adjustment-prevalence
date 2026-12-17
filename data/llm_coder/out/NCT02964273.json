@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02964273",
+  "endpoint_coded": "Phase A: Change From Baseline in Spot Urine Osmolality (Pre-morning Dose) to Week 1 (co-primary; first listed)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "quote": "Descriptive statistics will be presented on the co-primary endpoints by treatment group,", "file": "sap.txt"},
+    {"page": 10, "quote": "Since the data collected will be summarized using descriptive statistics", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's Primary Endpoint Analysis section (8.1) specifies only descriptive statistics by treatment group for the co-primary change endpoints, and the sample-size section states the data will be summarized descriptively and are not aimed at testing a hypothesis. No between-arm test or model is planned, so the SAP alone (S1) gives DESCRIPTIVE."
+}

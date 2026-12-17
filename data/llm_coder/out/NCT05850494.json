@@ -1,0 +1,30 @@
+{
+  "nct": "NCT05850494",
+  "endpoint_coded": "Change From Baseline in Normalized FEV1 AUC0-15 min Post-dose (HFO vs HFA, crossover)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "file": "other_docs/Prot_002.txt",
+      "page": 58,
+      "quote": "A Mixed Model Repeated Measures analysis with treatment sequence, period, average"
+    },
+    {
+      "file": "other_docs/Prot_002.txt",
+      "page": 58,
+      "quote": "baseline FEV1, and treatment as fixed effects, and participant within sequence as the random"
+    },
+    {
+      "file": "sap.txt",
+      "page": 10,
+      "quote": "participant within treatment sequence as a random effect, to"
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's primary analysis section (4.2.1.4) is redacted (blank pages/CCI), and its amendment log only changes the random-effect structure to align with the protocol, so the SAP alone does not settle the model terms (S2). The protocol's primary analysis is a crossover mixed model with treatment sequence, period, average baseline FEV1 and treatment as fixed effects, i.e. the (average) period-specific baseline of the outcome is a continuous covariate. Per the crossover rule this codes ADJ."
+}

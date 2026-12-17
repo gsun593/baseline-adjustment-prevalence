@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02637427",
+  "endpoint_coded": "Change in Hemoglobin Level: change from pre-procedure hemoglobin to lowest within 2 days after procedure",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The change in hemoglobin level will be compared\naccording to assigned plasma strategy using a Wilcoxon rank sum test with an alpha level of\n0.05."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP specifies that the primary clinical outcome, change in hemoglobin from baseline to the 2-day nadir, is compared between assigned arms with a Wilcoxon rank sum test. Baseline hemoglobin is not a covariate, so the code is UNADJ. The SAP alone settles this (S1)."
+}

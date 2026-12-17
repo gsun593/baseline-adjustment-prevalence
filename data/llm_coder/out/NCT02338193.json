@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02338193",
+  "endpoint_coded": "Change in absolute body weight with combination therapy compared to monotherapy from baseline to week 24",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The posted document is not a SAP or protocol for this trial: it is the protocol/SAP for NCT03480022 (DAPA/EQW/DAPA-MET XR/PHEN-TPM in obese PCOS women), not the dapagliflozin/metformin trial in prior-GDM women.",
+  "evidence": [
+    {"page": 1, "file": "sap.txt", "quote": "on metabolic profiles and body composition in obese PCOS women"},
+    {"page": 1, "file": "sap.txt", "quote": "NCT03480022"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered trial studies dapagliflozin and metformin in overweight women with prior gestational diabetes, but the posted document is the plan for a different trial (NCT03480022, obese PCOS women, five arms, primary endpoint ISSI/disposition index). Per §4 EXCLUDE, the document is not a SAP or protocol for this trial, so no primary-analysis model can be coded from it."
+}

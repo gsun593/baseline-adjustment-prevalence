@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04642950",
+  "endpoint_coded": "2-rank Improvement on a 7-point Ordinal Scale: Number of days to achieve at least 2-rank improvement on a 7-point ordinal scale from baseline until Day 28",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event outcome (days to first >=2-rank improvement on an ordinal scale relative to baseline), analyzed by Kaplan-Meier/log-rank; not a continuous change-from-baseline comparison.",
+  "evidence": [
+    {"page": 7, "file": "sap.txt", "quote": "(2) Analysis item : period to the first improvement by at least 2-rank between baseline and Day 28 on a 7point ordinal scale."},
+    {"page": 7, "file": "sap.txt", "quote": "As the main analysis, the improvement rate will be estimated by treatment group using KaplanMeier method, and the comparison between groups using the log-rank test with a significance level"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary endpoint is time to first at-least-2-rank improvement on a 7-point ordinal scale, with the main analysis a Kaplan-Meier/log-rank comparison. This is a time-to-event outcome with the event defined relative to baseline, not a continuous change from baseline, so it is EXCLUDE under section 4."
+}

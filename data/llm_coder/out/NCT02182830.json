@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02182830",
+  "endpoint_coded": "Change From Baseline in Glycated Haemoglobin (HbA1c) (%) at 24 Weeks",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 42, "file": "sap.txt", "quote": "HbA1c change from baseline at each on-treatment visit = overall mean + HbA1c"},
+    {"page": 42, "file": "sap.txt", "quote": "classification effects, and ‘HbA1c baseline’ is a linear covariate. The interaction ‘visit by"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 7.4.1) is an REML-based MMRM on the FAS (OC) for change from baseline in HbA1c at week 24. The model includes HbA1c baseline as a linear covariate plus a visit-by-baseline interaction, alongside treatment, renal function, metformin pretreatment, visit and visit-by-treatment. The SAP is explicit, so the code is decided under S1."
+}

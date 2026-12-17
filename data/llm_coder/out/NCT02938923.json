@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02938923",
+  "endpoint_coded": "Change in Six Minute Walk Distance (Baseline to 6 months)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 78, "file": "sap.txt", "quote": "The primary analysis will be a mixed model repeated measures analysis of variance that evaluates statistical contrasts to determine if the change from baseline to 6 months for EX+T are significantly different compared to EX alone and compared to EUC."},
+    {"page": 78, "file": "sap.txt", "quote": "Additional analyses of covariance will be performed that adjust for baseline values and covariates that differed across groups at baseline."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis is a mixed-model repeated-measures ANOVA with contrasts comparing the change from baseline to month 6 between arms, so baseline enters only as a time point with arm-specific means. Adjustment for baseline values is specified only in 'additional' ANCOVA analyses, which are supportive and do not count (only the primary analysis counts). The SAP decides it (S1); the registry description's 'unadjusted baseline to 6 month comparison' is consistent with this."
+}

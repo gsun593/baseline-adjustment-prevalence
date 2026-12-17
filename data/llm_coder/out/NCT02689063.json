@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02689063",
+  "endpoint_coded": "Time-adjusted Summed Pain Intensity Difference (SPID48) from baseline over 48 hours after the first dose",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 10, "quote": "The analysis of Time-adjusted SPID48 will be performed on the Intention to Treat (ITT)\npopulation using an analysis of covariance (ANCOVA) model, which will include treatment\neffect as the fixed factor and baseline pain intensity as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 8.1 specifies the primary analysis of time-adjusted SPID48 (built from pain intensity differences from baseline VAS) as an ANCOVA with treatment as fixed factor and baseline pain intensity as a covariate. Baseline of the outcome (VAS pain intensity) enters as a continuous covariate, so ADJ under S1."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03037931",
+  "endpoint_coded": "Change in 6MWT (Six Minute Walk Test) Distance: change in meters walked from baseline to 6 months (third tier of the hierarchical primary composite)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 228, "file": "sap.txt", "quote": "The primary outcome follows an ordinal scale of clinical severity comprised of 1) confirmed death at one year, 2) number of confirmed hospitalizations for heart failure evaluated at one year; or 3) change in 6MWT from baseline evaluated at 6 months."},
+    {"page": 229, "file": "sap.txt", "quote": "The main comparison will be conducted using the Wilcoxon-Mann-Whitney test in ITT population relying on multiple imputation model as summarized in Section 4.4.1."},
+    {"page": 233, "file": "sap.txt", "quote": "(4) Mean change in the 6MWT distance from baseline to six months will be compared using linear regression adjusting for baseline value of 6MWT distance and region."}
+  ],
+  "confidence": "low",
+  "rationale": "In the final SAP (v1.3, 6 March 2023), the registered 6-month 6MWT change endpoint enters the primary analysis only as the third tier of a hierarchical composite. That composite is compared with an unadjusted Wilcoxon-Mann-Whitney rank test, where participants are ordered by their raw change in 6MWT and baseline 6MWT is not a covariate, so the code is UNADJ. The baseline-adjusted linear regression of 6-month 6MWT change is listed only as an exploratory analysis and is ignored; EXCLUDE (primary estimand is a hierarchical composite, not a change comparison) is the plausible alternative code."
+}

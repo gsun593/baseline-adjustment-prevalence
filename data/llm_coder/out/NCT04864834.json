@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04864834",
+  "endpoint_coded": "Change from baseline in BCVA (ETDRS letters) at Week 8",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 21, "quote": "ANCOVA will be performed, and the model will include treatment as a factor, and Baseline\nBCVA and age as continuous covariates."},
+    {"file": "sap.txt", "page": 35, "quote": "Change from Baseline in BCVA at Week 8 will be the dependent variable in the\nmodel and categorical effect of randomized treatment assignment, Baseline BCVA value and\nage at Screening as continuous variables will be the independent variables."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (PPS) of change from baseline in BCVA at Week 8 is an ANCOVA with treatment as a factor and baseline BCVA and age as continuous covariates. Baseline of the outcome is an explicit continuous covariate, so ADJ under S1 (SAP Final V6.0)."
+}

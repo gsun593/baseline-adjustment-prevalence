@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02348593",
+  "endpoint_coded": "Change in Maintenance of Wakefulness Test (MWT) From Baseline to Week 12 (first listed co-primary)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 32, "file": "sap.txt", "quote": "For both co-primary efficacy endpoints, a mixed-effect model with repeated measures"},
+    {"page": 33, "file": "sap.txt", "quote": "Baseline of the respective efficacy endpoint, a continuous covariate"},
+    {"page": 33, "file": "sap.txt", "quote": "“Baseline” refers to the baseline value of the response variable (mean MWT sleep"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis for both co-primary endpoints (including MWT change to Week 12) is an MMRM on change from baseline. Fixed effects explicitly include the baseline of the respective endpoint as a continuous covariate, defined as the baseline mean MWT sleep latency. Decided from the SAP alone (S1)."
+}

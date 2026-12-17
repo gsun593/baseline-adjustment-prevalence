@@ -1,0 +1,30 @@
+{
+  "nct": "NCT02534844",
+  "endpoint_coded": "Parts A/B: Change From Baseline to Week 52 in 4-Item Composite Score of NPC-SS",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 33,
+      "quote": "An ANCOVA, with treatment group, study part, and baseline",
+      "file": "sap.txt"
+    },
+    {
+      "page": 33,
+      "quote": "NPC‐SS composite score included in the model, will be performed to test for differences in the",
+      "file": "sap.txt"
+    },
+    {
+      "page": 33,
+      "quote": "in which the subject was randomized to (A or B) and baseline NPC‐SS composite score.",
+      "file": "sap.txt"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "The co-primary analysis of change from baseline to Week 52 in NPC-SS composite score is a (rank-based nonparametric) ANCOVA with treatment group, study part, and baseline NPC-SS composite score in the model. Baseline of the outcome is a covariate, so ADJ under S1 from the SAP alone."
+}

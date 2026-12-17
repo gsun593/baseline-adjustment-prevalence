@@ -1,0 +1,24 @@
+nct,code,source,reason,date
+NCT03675776,ADJ,coder (user),A70 skipped in coder by accident; user confirmed ADJ in chat,2026-12-09
+NCT04085601,ADJ,SAP (user re-check),B56 originally coded UNADJ; user re-checked SAP: genuine miss,2026-12-09
+NCT04322604,ADJ,SAP (user re-check),B78 originally coded UNADJ (evidence was PROC FREQ for a binary endpoint); user re-checked: genuine miss,2026-12-09
+NCT04099667,DESCRIPTIVE,SAP v2.0 (OCR),"A2: SAP v2.0 (28APR2023) s3.4 Efficacy: MAS and change from baseline only summarized by group and visit; no between-arm test. Protocol s11 defers to SAP. SAP unambiguous -> rule 1",2026-12-09
+NCT05850494,ADJ,Protocol (Prot_002 s.~p56),"B59: SAP redacted (ambiguous) -> rule 2, protocol: MMRM with sequence, period, average baseline FEV1, treatment as fixed effects (crossover)",2026-12-09
+NCT03448419,UNADJ,SAP (user re-check after LLM second coder),"B72: SAP s7.4.1 primary = Wilcoxon rank test on change in 6MWTD + Hodges-Lehmann; baseline-residual ranks only if baseline imbalance >15m (conditional, S4); prior evidence was an eGFR passage from the publication (wrong endpoint)",2026-12-14
+NCT03997383,UNADJ,SAP (user re-check after LLM second coder),"B52: primary = stratified Wilcoxon/HL stratified only by baseline tafamidis use (not baseline 6-MWT); baseline 6-MWT only in MI model and sensitivity MMRM",2026-12-14
+NCT02608476,ADJ,human slip (LLM second coder),A177: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT03263494,ADJ,human slip (LLM second coder),A27: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT04060199,ADJ,human slip (LLM second coder),A271: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT05073835,ADJ,human slip (LLM second coder),B117: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT04688775,ADJ,human slip (LLM second coder),B69: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT03070223,ADJ,human slip (LLM second coder),B102: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT05062330,ADJ,human slip (LLM second coder),A71: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from registry outcome description (rung 2),2026-12-15
+NCT03486938,ADJ,human slip (LLM second coder),"A103: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from publication, web search (rung 3)",2026-12-15
+NCT03536949,DESCRIPTIVE,human slip (LLM second coder),A167: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT02964273,DESCRIPTIVE,human slip (LLM second coder),A184: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT04955626,DESCRIPTIVE,human slip (LLM second coder),A187: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT03095599,DESCRIPTIVE,human slip (LLM second coder),A195: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT05493111,DESCRIPTIVE,human slip (LLM second coder),A263: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT02666664,DESCRIPTIVE,human slip (LLM second coder),A310: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT06175273,DESCRIPTIVE,human slip (LLM second coder),A78: coding slip confirmed by user after LLM second-coder comparison; evidence = LLM coder's quote(s) from SAP,2026-12-15
+NCT02688985,EXCLUDE,coder review after LLM second coder,A53: all arms receive open-label ocrelizumab; randomization only sets timing of the second lumbar puncture. SAP s4.4.1 plans only by-arm summaries of the primary change (no randomized between-arm estimand) -> EXCLUDE (instructions s4). Originally UNADJ from the SAP general-methods paragraph.,2026-12-16

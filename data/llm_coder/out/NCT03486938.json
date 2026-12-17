@@ -1,0 +1,25 @@
+{
+  "nct": "NCT03486938",
+  "endpoint_coded": "Change in Clinical Dementia Rating Scale - Sum of Boxes (CDR-SB) Score From Baseline to week 78",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "publication_web_search",
+  "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865488",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "file": "sap.txt",
+      "page": 12,
+      "quote": "In the primary analysis, we will use a pre-specified,\nintention-to-treat estimator that simultaneously (i) adjusts for\n78-week outcomes missing at random (due to subject loss to\nfollow up), and (ii) adjusts for chance imbalances in key\nbaseline variables between the study arms."
+    },
+    {
+      "file": "publication",
+      "page": "Methods, Statistical analysis",
+      "quote": "The prespecified baseline variables that were adjusted for by this estimator are: CDR‐SB score, APOE‐4 (carrier or noncarrier), Trail Making Test part A (number of errors), and Trail Making Test part B (number of errors)."
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document (protocol v6.1) specifies a TMLE primary estimator that adjusts for 'key baseline variables' without naming them, so S1-S2 cannot confirm baseline CDR-SB is among them (no other docs or registry-linked refs available). Web search found the primary results paper (Mohs et al. 2024, NCT03486938 stated), which reports the prespecified TMLE adjusted for baseline CDR-SB score plus APOE-4 and Trail Making A/B. Coded ADJ via S3 web search."
+}

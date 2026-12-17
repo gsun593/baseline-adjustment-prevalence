@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02667444",
+  "endpoint_coded": "Absolute Change From Baseline in Inflammatory Lesion Counts at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "will be conducted using an analysis of covariance with factors for treatment, pooled site,\nsex, and age group (<18 years vs. 18+ years). The baseline inflammatory lesion count will be\nincluded as a covariate."},
+    {"page": 14, "file": "sap.txt", "quote": "Treatment group\nand baseline will always remain in the model."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary efficacy analysis (Section 4.6.1.1) of absolute change in inflammatory lesion counts at Week 12/ET is an ANCOVA with the baseline inflammatory lesion count as a covariate. Baseline is always retained in the model (only age group, site and gender may be dropped), so the adjustment is unconditional. Decided under S1 from the SAP alone."
+}

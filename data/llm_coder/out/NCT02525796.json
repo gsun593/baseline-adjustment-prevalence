@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02525796",
+  "endpoint_coded": "Change in Parathyroid Hormone Levels (PTH at 4 weeks minus PTH at baseline), active vs placebo",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 2, "file": "sap.txt", "quote": "The primary outcome, ΔPTH in response to randomized drug therapy, will be analyzed using a 2-arm ANOVA analysis evaluating the difference between EPL and placebo."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP specifies the primary analysis of ΔPTH as a 2-arm ANOVA (EPL vs placebo) on the change score, with no baseline PTH covariate mentioned. ANOVA on the change score is UNADJ; the SAP is unambiguous, so S1 decides."
+}

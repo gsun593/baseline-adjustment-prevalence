@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03422198",
+  "endpoint_coded": "Change in Quality of Life (EORTC QLQ-C30 Global Health Status) From Baseline to 1 Month",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "A two sample t test will be used for the primary analysis. As a sensitivity analysis we will be use analysis of"},
+    {"page": 24, "file": "sap.txt", "quote": "covariance with Global Health Status at one month post therapy as Gaussian response variable, treatment group"},
+    {"page": 24, "file": "sap.txt", "quote": "as a fixed effect and baseline Global Health Status as a continuous adjustment variable."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 10.1.1 specifies a two-sample t test as the primary non-inferiority analysis of Global Health Status, with no baseline covariate. The baseline-adjusted ANCOVA is explicitly labelled a sensitivity analysis and is ignored per the instructions. Decided from the SAP alone (S1)."
+}

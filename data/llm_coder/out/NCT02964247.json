@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02964247",
+  "endpoint_coded": "Change from baseline (week 0) to week 26 in HbA1c (primary estimand, in-trial observation period)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "quote": "For each of the 1000 (now complete) imputed data sets the change in HbA1c from baseline to week\n26 will be analysed using an ANCOVA with treatment, country and the stratification factor\n(metformin use at baseline: yes vs. no) as categorical fixed effects and baseline HbA1c as covariate.", "file": "sap.txt"},
+    {"page": 12, "quote": "The primary estimand will be estimated based on the FAS using week 26 measurements from the\nin-trial observation period. The primary statistical analysis will be a pattern mixture model using\nmultiple imputation", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change in HbA1c to week 26 is a multiple-imputation pattern mixture model whose analysis model on each imputed dataset is an ANCOVA with treatment, country and stratum as factors and baseline HbA1c as a covariate. Per the MI-wrapper rule, the analysis model governs, so baseline enters as a continuous covariate. Decided by the SAP alone (S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02164578",
+  "endpoint_coded": "Change in Post-ischemic Forearm Blood Flow (max FBF ml/100ml, venous occlusion plethysmography), baseline to week 20",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "quote": "by test procedures for continuous data. In case of non-rejection of the normality hypothesis an ANCOVA procedure for repeated measurements will be applied. For repeated measurements per subject an AR(1)-covariance-structure will be specified. Otherwise ANCOVA for repeated measurements will be based on (Blom-transformed) rank data.", "file": "sap.txt"},
+    {"page": 15, "quote": "groups treatments will be compared by an ANCOVA procedure which includes “treatment” as the main factor and “baseline value” as covariate.", "file": "sap.txt"},
+    {"page": 15, "quote": "Point estimates and 95% CI of the difference in (adjusted) mean change from baseline will be provided if data are evaluated on basis of an ANCOVA procedure.", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of ΔFBF at week 20 (SAP 6.11.1) is an ANCOVA for repeated measurements with AR(1) structure, falling back to rank-based (Blom) ANCOVA under non-normality, so both branches are ANCOVA and adjustment is not conditional. The SAP's general procedure (6.3) defines its ANCOVA as including treatment as main factor and the baseline value as covariate. Coded ADJ from the SAP alone (S1); confidence medium because the primary-endpoint section itself does not restate the baseline term."
+}

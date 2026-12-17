@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04688775",
+  "endpoint_coded": "Change From Baseline in the Number of Weekly Cluster Headache (CH) Attacks, Averaged Over Weeks 1-2",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 57, "file": "sap.txt", "quote": "PRIMARY ANALYSIS"},
+    {"page": 58, "file": "sap.txt", "quote": "class usubjid country (ref=’xxx’) trt01p avisit;\nmodel chg = base*avisit country trt01p*avisit /s ddfm=kr;\nrepeated avisit /subject=usubjid type=UN;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis is a placebo-based multiple imputation followed by an MMRM on change from baseline in weekly attacks, with the SAS code given in the SAP appendix under 'PRIMARY ANALYSIS'. BASE is in the MODEL statement (as base*avisit) and is not in CLASS, so baseline is a continuous covariate. The main-text section (pp. 24-25) is font-encoded and can't be read directly, but the SAS code is unambiguous, so the code was decided from the SAP alone (S1)."
+}

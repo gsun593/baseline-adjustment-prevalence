@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02935699",
+  "endpoint_coded": "Change from baseline to 2 hours in patient-rated pruritus severity score (values at 2 hours minus Baseline)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "No covariates are planned. However, in the event there are some treatment disparities in baseline"},
+    {"page": 17, "file": "sap.txt", "quote": "The point estimate of the treatment differences of D2 and the 95% CI will be calculated using 2-side ttest from a generalized linear mixed-effects model"},
+    {"page": 17, "file": "sap.txt", "quote": "adjust for site and site by"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of D2 (change from baseline in pruritus at 2 hr) is a model adjusting for site and site-by-treatment, and SAP Section 9.4 states that no covariates are planned (baseline-characteristic covariates such as age/weight only possibly added in the PP analysis, which does not involve the outcome's baseline). Part of the model description and the code are redacted, so confidence is medium, but the explicit 'No covariates are planned' settles it under S1. The protocol adds no further model detail."
+}

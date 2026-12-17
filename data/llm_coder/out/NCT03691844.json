@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03691844",
+  "endpoint_coded": "Change from baseline in WOMAC pain sub-score (target knee) at week 4",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "The primary analysis will use a restricted maximum likelihood based repeated measures mixed model (MMRM) on the dependent variable absolute change from baseline of the WOMAC pain sub-score. The analysis will include covariates of baseline value (WOMAC pain sub-score),"},
+    {"page": 13, "file": "sap.txt", "quote": "model response = treatment visit treatment*visit sex country status baseline / ddfm=kr s;"},
+    {"page": 14, "file": "sap.txt", "quote": "where response is the change from baseline in WOMAC pain sub-score and baseline is the WOMAC pain sub-score at baseline"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP Final 3.0, section 4.2.1.2) is an MMRM on change from baseline in WOMAC pain sub-score. Baseline WOMAC pain sub-score is an explicit covariate, appearing in the MODEL statement and not in CLASS, so it enters as a continuous covariate. Decided by S1 from the SAP alone."
+}

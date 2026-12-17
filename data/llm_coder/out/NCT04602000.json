@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04602000",
+  "endpoint_coded": "Time to Clinical Recovery (Part 1) up to Day 14",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event outcome (time to clinical recovery, defined relative to baseline symptom intensity), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "Time to clinical recovery up to Day 14 (after study drug administration)"},
+    {"page": 24, "file": "sap.txt", "quote": "Time to event endpoints will be analyzed\nusing Kaplan-Meier analysis presenting 25th percentile, 50th percentile (median) and 75th\npercentile with 95% CI."},
+    {"page": 24, "file": "sap.txt", "quote": "using log-rank and Wilcoxon test for time to event endpoints"}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary 'change' endpoint is time to clinical recovery up to Day 14, a time-to-event outcome whose event is defined relative to baseline symptom intensity. The SAP analyzes it with Kaplan-Meier, log-rank/Wilcoxon tests and a Cox model, so there is no continuous change-from-baseline comparison. Per §4, time-to-event outcomes defined relative to baseline are EXCLUDE."
+}

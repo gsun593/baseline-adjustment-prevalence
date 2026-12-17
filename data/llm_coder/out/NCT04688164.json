@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04688164",
+  "endpoint_coded": "Change in the MADRS10 Total Score From Baseline to Day 28",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 1, "file": "sap.txt", "quote": "Certain information within this protocol has been redacted to protect either personally"},
+    {"page": 4, "file": "sap.txt", "quote": "INVESTIGATOR SIGNATURE PAGE"}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document (protocol REL-1017-301) has only title, redaction notice and signature pages; pages 2-3 and 6-16 contain no text, so there is no description of the primary analysis. No other posted documents exist and the registry description is silent on the model (S2). The registry-linked results paper (PMID 38917366) was reachable only as an abstract, which gives no model terms, and the full text could not be retrieved (403), so S3 does not resolve it either."
+}

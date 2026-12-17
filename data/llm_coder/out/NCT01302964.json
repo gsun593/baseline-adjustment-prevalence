@@ -1,0 +1,17 @@
+{
+  "nct": "NCT01302964",
+  "endpoint_coded": "Mean 10-Week Change in Pediatric Anxiety Rating Scale 5-Item Total Score, Double-blind Phase",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "registry_description",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 11, "file": "sap.txt", "quote": "The primary outcome measure, PARS score, and other continuous measures will be\nanalyzed using a mixed effects linear model using PROC MIXED in SAS with a REPEATED\nstatement."},
+    {"page": "header", "file": "sap.txt", "quote": "Means were estimated using a repeated measures linear regression model with treatment group, study week (in categories), and their interaction as covariates, and assuming a common mean between treatment groups at baseline."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP (protocol-style document, p.11) specifies the primary PARS analysis only as a PROC MIXED model with a REPEATED statement, with no terms listed, so S1 does not settle it; there are no other posted documents. Under S2 step 2, the registry outcome description states a repeated measures model assuming a common mean between treatment groups at baseline, i.e. a constrained/shared-baseline (cLDA) model, which counts as ADJ."
+}

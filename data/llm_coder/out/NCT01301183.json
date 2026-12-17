@@ -1,0 +1,30 @@
+{
+  "nct": "NCT01301183",
+  "endpoint_coded": "Change in lumbar spine BMD z-score over 12 months (DXA)",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "publication_web_search",
+  "publication": "PMID 33693703; PMC8427708; doi:10.1210/clinem/dgab145",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "file": "sap.txt",
+      "page": 2,
+      "quote": "we found that the variance covariance matrix of the random effects model was as follows:"
+    },
+    {
+      "file": "publication",
+      "page": "Methods, Statistical analysis",
+      "quote": "For our primary longitudinal analysis, a repeated measures data analysis of variance with a shared baseline was used to estimate the treatment effect at 6 and 12 months"
+    },
+    {
+      "file": "publication",
+      "page": "Methods",
+      "quote": "This study was registered with ClinTrials.gov (NCT01301183)."
+    }
+  ],
+  "confidence": "low",
+  "rationale": "The SAP (Aim 1A) gives the primary analysis only as a random-effects (intercept/slope) longitudinal model comparing change in BMD, without listing its terms; the protocol has no statistical model and refs.json is empty, so S1-S2 leave it unresolved. The primary results paper, found by web search and matched by the NCT number it states, describes its primary longitudinal analysis as a repeated-measures ANOVA with a shared baseline (cLDA), so the code is ADJ (shared_baseline) under S3. Confidence is low because the paper reports what was done rather than the plan, and the verbatim quote was assembled from WebFetch excerpts because PMC blocked direct download."
+}

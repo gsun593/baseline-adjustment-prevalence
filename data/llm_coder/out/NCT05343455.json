@@ -1,0 +1,16 @@
+{
+  "nct": "NCT05343455",
+  "endpoint_coded": "Change in Total Inflammatory Lesion Count Compared to Placebo (Baseline to Week 16)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 11, "file": "sap.txt", "quote": "lesion count at Week 16 will be tested using an analysis of covariance (ANCOVA) model with\ntreatment, world region, and analysis center included in the model as fixed effects and Baseline\ntotal inflammatory lesion count as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Final 3.0 section 5.5.1 (Primary Efficacy Analyses) specifies that the DFD-29 vs placebo difference in change from baseline in total inflammatory lesion count at Week 16 is tested by ANCOVA with treatment, world region and analysis center as fixed effects and baseline total inflammatory lesion count as a covariate. Baseline of the outcome enters as a continuous covariate, so ADJ under S1."
+}

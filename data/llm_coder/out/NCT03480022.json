@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03480022",
+  "endpoint_coded": "Absolute Body Weight (BW): Treatment impact on change in body weight after 32 weeks of treatment",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "For all analyses, in which the measures are continuous, data from evaluable subjects will be submitted to a repeated-measures general linear model (SS/ Drug treatments x repeated measures ANOVA) including the arm of drug treatment (liraglutide 3mg vs. placebo) as the between-subjects effect, and the visit (baseline and 30 wks) as the within-subjects effect."},
+    {"page": 22, "file": "sap.txt", "quote": "To evaluate the differences in the response to each treatment over visits, the interaction effect will be calculated."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP specifies that all continuous measures (including body weight) are analyzed with a repeated-measures ANOVA with treatment arm as between-subjects factor and visit (baseline, 30 wks) as within-subjects factor, testing the treatment x visit interaction. Baseline enters only as a time level with arm-specific baseline means and no baseline covariate, so UNADJ under S1."
+}

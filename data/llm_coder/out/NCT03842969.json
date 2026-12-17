@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03842969",
+  "endpoint_coded": "Change From Baseline in Cognition, Using Montreal Cognitive Assessment (MoCA), up to approximately 3 years",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 84, "file": "sap.txt", "quote": "All safety data, including AEs, laboratory tests, neurologic examination, C-SSRS, MoCA, ECG, and vital signs, will be reported in individual listings and summarized by treatment for each assessment time using descriptive statistics. For continuous variables, both the original value as well as the change from baseline will be reported."},
+    {"page": 83, "file": "sap.txt", "quote": "STATISTICAL CONSIDERATIONS AND ANALYSIS PLAN"}
+  ],
+  "confidence": "high",
+  "rationale": "The posted document is the protocol (v7) of an open-label extension whose statistical section treats MoCA as a safety assessment. MoCA (original value and change from baseline) is only summarized by treatment and assessment time using descriptive statistics, with no between-arm test or model planned. Coded DESCRIPTIVE from the posted document under S1."
+}

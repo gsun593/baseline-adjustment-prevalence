@@ -1,0 +1,18 @@
+{
+  "nct": "NCT01808690",
+  "endpoint_coded": "Change in Insulin Sensitivity (euglycemic-hyperinsulinemic clamp GIR), Baseline to Month 3",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 30, "file": "sap.txt", "quote": "The primary analysis will be a treatment group comparison of mean change in whole body IR (GIR, mg/kg/min, 1º"},
+    {"page": 30, "file": "sap.txt", "quote": "outcome) obtained at the 3 month visit adjusted for baseline IR, tanner stage, sex, and race/ethnicity in an"},
+    {"page": 30, "file": "sap.txt", "quote": "analysis of covariance (ANCOVA) model."}
+  ],
+  "confidence": "high",
+  "rationale": "The 'Analysis plan' section of the protocol/SAP states the primary analysis is an ANCOVA of mean change in whole-body IR (GIR) at 3 months adjusted for baseline IR, Tanner stage, sex and race/ethnicity. Baseline of the outcome is an explicit covariate, so ADJ under S1; the earlier Aim 1a mixed-model text is a power/sample-size description."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02642393",
+  "endpoint_coded": "Rate of Clinical Decline: rate of change in MDS-UPDRS I-III total score over 24 months (shared-baseline, random-slopes mixed model)",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 25, "file": "sap.txt", "quote": "scores during period 1 in a random slopes model with shared baseline, censoring observations"},
+    {"page": 25, "file": "sap.txt", "quote": "time, treatment x time, and sex, baseline MAO-B inhibitor use, baseline Schwab and England"},
+    {"page": 25, "file": "sap.txt", "quote": "and slopes, each with unstructured covariance. Use of a shared baseline adjusts for baseline"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP 6.6.1 specifies the primary analysis as a random-slopes mixed model with shared baseline, with fixed terms for time and treatment x time (no treatment main effect) plus sex, MAO-B use and Schwab & England ADL and their time interactions. The SAP explicitly states the shared baseline adjusts for baseline MDS-UPDRS, i.e. a constrained-baseline (cLDA) model. Coded ADJ from the SAP alone (S1)."
+}

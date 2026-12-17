@@ -1,0 +1,18 @@
+{
+  "nct": "NCT01603602",
+  "endpoint_coded": "Average Change From Baseline in Modified Ashworth Scale-Bohannon (MAS-B) Score of the Principal Muscle Group at Weeks 4 and 6",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "file": "sap.txt", "quote": "The hypothesis will be tested using Mixed Model\nRepeated Measures (MMRM) at significance level of 0.05."},
+    {"page": 16, "file": "sap.txt", "quote": "The model will include baseline MAS-B as a covariate and factors of age group, principal\nmuscle group, treatment group, visit, treatment-by-visit interaction, study center, and previous\nbotulinum toxin exposure."},
+    {"page": 16, "file": "sap.txt", "quote": "Baseline MAS-B grade is a continuous variable included\nas a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP Section 5.2.1) of the average change from baseline in MAS-B at weeks 4 and 6 is an MMRM. The model explicitly includes baseline MAS-B as a continuous covariate along with treatment, visit, treatment-by-visit and stratification factors. Coded ADJ from the SAP alone (rule S1)."
+}

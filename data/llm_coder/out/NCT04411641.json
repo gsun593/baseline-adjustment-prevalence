@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04411641",
+  "endpoint_coded": "Time to Onset of 6-Month Confirmed Disability Progression (CDP) as Assessed by EDSS",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event outcome (time to 6-month confirmed disability progression, an event defined relative to baseline EDSS), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 15, "quote": "The primary analysis of the primary endpoint, time to onset of 6-month CDP, will be performed on the ITT population.", "file": "sap.txt"},
+    {"page": 16, "quote": "The time to onset of 6-month CDP will be modeled by a Cox proportional hazards model with robust variance estimation (1).", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary endpoint is time to onset of 6-month CDP, a time-to-event outcome whose event is defined as a sustained increase from baseline EDSS. The SAP analyzes it with a Cox proportional hazards model, so there is no continuous change-from-baseline between-arm comparison; per §4 this is EXCLUDE (time-to-event defined relative to baseline)."
+}

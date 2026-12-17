@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02720198",
+  "endpoint_coded": "Change from baseline to Week 8 in MADRS total score",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 18, "file": "sap.txt", "quote": "Treatment group comparisons will base on\nchanges in MADRS from baseline to week 8/end of treatment from repeated measures\nANOVA or analysis-of-covariance (ANCOVA) model containing treatment site, gender\nand baseline MADRS score included as a covariate."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary efficacy analysis (ITT, LOCF) compares change in MADRS from baseline to week 8 using a repeated measures ANOVA or ANCOVA model stated to contain treatment, site, gender and baseline MADRS score as a covariate. Baseline of the outcome is specified as a covariate unconditionally, so ADJ under S1. Confidence is medium because the 'repeated measures ANOVA or ANCOVA' wording is loose, although the stated model terms include baseline MADRS."
+}

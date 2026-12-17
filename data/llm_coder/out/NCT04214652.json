@@ -1,0 +1,16 @@
+{
+  "nct": "NCT04214652",
+  "endpoint_coded": "Absolute Change From Baseline to Week 12 in Inflammatory Lesion Counts (first listed co-primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 50, "file": "sap.txt", "quote": "Specifically, the tests of superiority will be based on an ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a covariate or on ranked data submitted to an ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of absolute change from baseline in inflammatory lesion counts (Section 12.1.4) is an ANCOVA, or a rank ANCOVA if residuals are skewed, with treatment and analysis center as factors. In both versions the baseline lesion count is a continuous covariate. The SAP is unambiguous, so the code was decided from the SAP alone (S1)."
+}

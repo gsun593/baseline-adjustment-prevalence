@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05493111",
+  "endpoint_coded": "Mean Change From Baseline in Heart Rate at Each Study Visit (first listed primary change endpoint)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "The actual and change from baseline in vital signs will be summarized using continuous descriptive statistics by visit for each treatment group. A subject listing of vital signs will be produced."},
+    {"page": 10, "file": "sap.txt", "quote": "No formal statistical testing will be conducted in this long-term safety study. All inferential analyses conducted in the study will be for descriptive purposes only."}
+  ],
+  "confidence": "high",
+  "rationale": "The first registered primary change endpoint is change from baseline in heart rate, a vital-sign safety outcome. The SAP states no formal statistical testing will be done and specifies that change from baseline in vital signs will only be summarized descriptively by visit and treatment group, with no between-arm test or model. Coded DESCRIPTIVE from the SAP alone (S1)."
+}

@@ -1,0 +1,16 @@
+# superseded scripts and data from earlier designs
+archive/
+
+# downloaded from ClinicalTrials.gov, or derived from those downloads; rebuilt by the pipeline
+# (see "What is in this repository" in README.md)
+data/trials.jsonl.gz
+data/sap_pdf/
+data/sap_pages/
+data/sap_marked/
+data/llm_coder/inputs/
+1_registry_to_coder/coder/coder_data.js
+
+# system and tool files
+.DS_Store
+__pycache__/
+.Rhistory

@@ -1,0 +1,25 @@
+{
+  "nct": "NCT03287791",
+  "endpoint_coded": "Percent Change From Baseline in the Inflammatory Lesions (Papules and Pustules) Counts at Week 12",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 17,
+      "file": "sap.txt",
+      "quote": "first an ANOVA model will be fit with percent change from Baseline in lesion count as outcome and treatment, center and treatment-by-center interaction, as factors on the data from Test and Reference treatments only (excluding Vehicle patients)."
+    },
+    {
+      "page": 27,
+      "file": "sap.txt",
+      "quote": "model <Percent change from baseline in lesion count at week 12> = <treatment> <center>"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "The primary analyses (equivalence via Fieller's method on ANOVA means, and superiority vs vehicle) use an ANOVA on percent change from baseline with treatment, center and treatment-by-center only. Baseline lesion count is not a covariate in the model, as the SAS code fragments confirm. Decided from the SAP alone (S1)."
+}

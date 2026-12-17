@@ -1,0 +1,17 @@
+https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856964
+(ABBV-CLS-7262 in Amyotrophic Lateral Sclerosis: A Randomized Clinical Trial. JAMA Netw Open 2026;9(11):e2645545. PMID 43071379. Lists NCT05740813.)
+NOTE: The fetch tool returned only a summary with short verbatim segments, not the full source text. The segments below are exactly as the tool returned them; they were not stitched together.
+
+"The primary analysis was a bayesian shared parameter model of function and survival that provided an integrated estimate"
+
+"Within the multicomponent model, ALSFRS-R was measured for participants who survived using a linear repeated measure model"
+
+"that adjusted for baseline covariates and accommodated potential differences in the shared control across regimens,"
+
+"Models included covariates for months since ALS symptom onset, prebaseline slope of ALSFRS-R, log-transformed serum NfL,"
+
+"and baseline edaravone, riluzole and PB-TURSO use"
+
+"and their interactions with visit."
+
+Tool's note: baseline ALSFRS-R total score is not named as a covariate in the Statistical Analysis section; no shared/common baseline is mentioned.

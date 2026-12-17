@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04058353",
+  "endpoint_coded": "Absolute change in ppFEV1 from baseline through Week 8 for the ELX/TEZ/IVA group",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered and SAP primary estimand is the within-group change from baseline in the ELX/TEZ/IVA arm (null hypothesis: mean change = 0), not a between-arm comparison of change.",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "The primary null hypothesis to be tested is that the mean absolute\nchange in ppFEV1 from baseline through Week 8 is 0 for the ELX/TEZ/IVA treatment group."},
+    {"page": 14, "file": "sap.txt", "quote": "The primary results obtained from the model will be the estimated within-group treatment\ndifference through Week 8 (average of Week 4 and Week 8) for the ELX/TEZ/IVA group."},
+    {"page": 14, "file": "sap.txt", "quote": "The model will include treatment group, visit, and treatment-by-visit\ninteraction as fixed effects, with continuous baseline ppFEV1, continuous baseline SwCl, and\ncomparator group (IVA comparator versus TEZ/IVA comparator) as covariates."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary endpoint is the within-group change in ppFEV1 for the ELX/TEZ/IVA arm, tested against zero, so the primary estimand is not a randomized between-arm comparison of change and is excluded under §4 EXCLUDE. Note that the primary MMRM does include continuous baseline ppFEV1 as a covariate, so if the trial were judged in scope it would code ADJ (continuous_covariate)."
+}

@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02516202",
+  "endpoint_coded": "Most Bothersome Symptom (MBS) Severity: Mean change from baseline to 12 weeks in the severity of the MBS (0-3)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 20, "file": "sap.txt", "quote": "Treatment arm differences will be assessed by repeated measures linear regression models of the 4- and 12-\nweek continuous outcome measures (MBS severity, VSI, dyspareunia, MENQOL, epithelial thickness, VMI as\n% parabasal cells) as a function of randomization assignment, baseline value of the outcome measure, and\nClinical site."}
+  ],
+  "confidence": "high",
+  "rationale": "The protocol's statistical analysis section (10.2) specifies repeated measures linear regression (GEE robust SEs) of the 4- and 12-week MBS severity outcomes as a function of randomization assignment, baseline value of the outcome measure, and clinical site. Baseline of the same outcome is an explicit covariate in the primary model; the t-test is only in the power section. Coded from the SAP alone (S1)."
+}

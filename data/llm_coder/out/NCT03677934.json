@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03677934",
+  "endpoint_coded": "Change From Baseline in Best-Corrected Visual Acuity (BCVA) Score at the Average of Week 36 and Week 40 (ETDRS chart, 4 m)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "file": "sap.txt", "quote": "The primary analysis will be performed using the mixed-effect model with repeated measures (MMRM) based on all available data up to Week 40."},
+    {"page": 15, "file": "sap.txt", "quote": "The dependent variable in the MMRM model is the change from baseline in BCVA score at post-baseline visits, up to 40 weeks, and the independent variables are the treatment group, time, treatment-by-time interaction, baseline BCVA score (continuous), and the"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Version 3, Section 4.4.1 specifies the primary analysis as an MMRM on change from baseline in BCVA with treatment, time, treatment-by-time, baseline BCVA score (continuous) and the baseline BCVA stratification factor as fixed effects. Baseline of the outcome is an unconditional continuous covariate, so ADJ under rule S1."
+}

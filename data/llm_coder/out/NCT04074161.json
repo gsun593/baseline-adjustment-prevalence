@@ -1,0 +1,16 @@
+{
+  "nct": "NCT04074161",
+  "endpoint_coded": "Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "The analysis model for % weight change is a linear regression (ANCOVA) of % weight change\nwith randomised treatment as a factor and baseline body weight (kg) as covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis addressing the primary estimand is an ANCOVA of % weight change at week 68 (on multiply imputed data) with randomised treatment as factor and baseline body weight (kg) as covariate. Baseline body weight is the baseline of the outcome measure, entered as a continuous covariate. Decided from the SAP alone (S1)."
+}

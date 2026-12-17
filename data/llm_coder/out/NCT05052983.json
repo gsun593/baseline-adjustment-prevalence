@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05052983",
+  "endpoint_coded": "Time From Baseline to Relapse Meeting At Least 1 of the Defined Criteria (Baseline up to Week 24)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is a time-to-event outcome (time to relapse, with relapse defined relative to baseline PP NRS/IGA), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 40, "file": "sap.txt", "quote": "The primary endpoint is the time to relapse which is defined as meeting at least 1 of the following criteria:"},
+    {"page": 40, "file": "sap.txt", "quote": "The primary endpoint will be analyzed using Cox proportional hazard model with treatment group, dosing regimen as a factor, and baseline PP NRS score and IGA score as covariates on ITT population."}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary is time to relapse, where relapse is an event defined relative to baseline, analyzed by a Cox proportional hazards model. Per §4 EXCLUDE (time-to-event outcomes where the event is defined relative to baseline), this is out of scope even though the Cox model includes baseline PP NRS and IGA as covariates."
+}

@@ -1,0 +1,9 @@
+{
+  "api": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-07T10:00:05"
+  },
+  "query": "AREA[StudyType]INTERVENTIONAL AND AREA[DesignAllocation]RANDOMIZED AND AREA[HasResults]true",
+  "n_downloaded": 48683,
+  "totalCount": 48683
+}

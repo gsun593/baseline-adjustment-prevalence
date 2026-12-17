@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02128763",
+  "endpoint_coded": "Mean of Change From Baseline in Ocular Surface Disease Index (OSDI) Score at 6 and 12 Months",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 86, "file": "sap.txt", "quote": "For each patient in the Primary Trial, the difference in OSDI score between baseline and 6 months and the difference between baseline and 12 months will be averaged and the mean of the averaged values will be compared between treatment groups."},
+    {"page": 86, "file": "sap.txt", "quote": "the sample sizes of the treatment groups are sufficiently large that the means should be normally distributed so that pvalues and confidence intervals based on independent t-tests are accurate. If the baseline OSDI score is imbalanced (p < 0.10) between active supplement and placebo groups, the baseline OSDI score will be used as a covariate in a linear regression model."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP section 6.4.3) compares the mean averaged change in OSDI between groups with an independent t-test. Baseline OSDI is used as a covariate only if it is imbalanced between groups (p < 0.10), which is conditional adjustment, so rule S4 gives UNADJ with conditional = true. The SAP alone settles it (S1)."
+}

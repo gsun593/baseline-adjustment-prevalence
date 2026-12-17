@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03066804",
+  "endpoint_coded": "Change From Baseline in N-terminal Pro-brain Natriuretic Peptide (NT-proBNP) at Week 12 (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 25, "file": "sap.txt", "quote": "The changes from baseline in log(NT-proBNP) will be analyzed using a mixed model for repeated measures (MMRM), in which, the response variable will be the changes from baseline in log(NT proBNP)"},
+    {"page": 25, "file": "sap.txt", "quote": "baseline log(NTproBNP) (BLNTBNP), stratum-by-BLNTBNP and visit-by-BLNTBNP interactions will be included as covariates"},
+    {"page": 26, "file": "sap.txt", "quote": "The FAS will be used for the above primary analyses."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline in log(NT-proBNP) at Week 12 (SAP Section 2.5.2, hypothesis H1) is an MMRM. Baseline log(NT-proBNP) is a continuous covariate, along with stratum-by-baseline and visit-by-baseline interactions. The SAP states this explicitly, so the code was decided under rule S1."
+}

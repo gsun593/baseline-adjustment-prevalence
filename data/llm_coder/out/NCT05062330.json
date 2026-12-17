@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05062330",
+  "endpoint_coded": "Schirmer Test Mean Change From Baseline (overall mean CFB before and after the fourth dose on Day 1)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "registry_description",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 37, "file": "sap.txt", "quote": "10.4.5 Primary Efficacy Analysis"},
+    {"page": "header", "file": "sap.txt", "quote": "The least squares mean (standard error) was derived from a mixed model repeated measures analysis of change from baseline, with baseline as a covariate, and time point and treatment group as factors."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document (a protocol deferring to the SAP) has its Primary Efficacy Analysis sections (pp. 10, 37-38) redacted/blank, no other documents or registry references were available, so S1 and S2.1 do not resolve it. Under S2.2 the registry outcome description states the primary MMRM on change from baseline includes baseline as a covariate, so the code is ADJ with a continuous baseline covariate."
+}

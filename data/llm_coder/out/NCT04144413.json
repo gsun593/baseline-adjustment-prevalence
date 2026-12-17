@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04144413",
+  "endpoint_coded": "The Correlation Between Mean Change From Baseline in Corneal Fluorescein Staining (CFS) Score and Symptom Assessment iN Dry Eye (SANDE) Symptoms Score at Each Visit (Months 3, 6, 9, 12)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a Spearman correlation between change in CFS and SANDE score, computed in the single-arm open-label Period 1; it is not a randomized between-arm comparison of change from baseline.",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "For Period 1 analysis, Spearman correlation coefficient and its 95% confidence interval will be calculated for the correlation analysis between change from baseline in CFS score at visit X and SANDE symptoms score at each visit X+i in period 1 using the FAS Period 1 population."},
+    {"page": 13, "file": "sap.txt", "quote": "Period 1 of the study is open-label, single arm treatment with IKERVIS . No randomization is needed in Period 1 (from Baseline for the first 12 months of treatment)."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 8.1.1) is a Spearman correlation between change in CFS and SANDE score in the single-arm open-label Period 1 FAS population. There is no randomized between-arm estimand of change from baseline, so the trial is out of scope under the EXCLUDE rule (correlation endpoint, single-arm period), matching the worked example."
+}

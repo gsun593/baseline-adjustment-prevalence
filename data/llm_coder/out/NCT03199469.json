@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03199469",
+  "endpoint_coded": "Change From Baseline in Hours of Ventilation Support at Week 24",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Primary estimand is not a randomized comparison: final SAP (v4.0) analyzes by dose received (low vs high dose, non-randomized cohorts), excludes the non-dosed delayed-treatment controls, and removes all between-group hypothesis testing.",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "As such, data is not analyzed as randomized, but instead, data analysis\nis based on low dose or high dose received and excludes the two non-dosed delayed control\nparticipants."},
+    {"page": 14, "file": "sap.txt", "quote": "Considering that the study is no longer able to address the stated objectives, there will be no\nstatistical hypothesis testing. All summaries by treatment group will be descriptive in nature.."},
+    {"page": 20, "file": "sap.txt", "quote": "The estimated change from baseline in hours of ventilation support at Week 24 will be\nsummarized by AT132 dose level based on this model, including the standard error (SE) and\n95% confidence interval (CI)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The final SAP (v4.0) states that after the clinical hold the data are not analyzed as randomized: analysis is by dose received (low/high), the delayed-treatment controls are excluded, and there is no hypothesis testing. The primary MMRM does include baseline hours of ventilation as a covariate, but it only yields within-dose-level change estimates, so there is no randomized between-arm estimand (EXCLUDE; DESCRIPTIVE is the alternative code)."
+}

@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02827708",
+  "endpoint_coded": "Change in HbA1c from baseline (week 0) to week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "26 will be analysed using an ANCOVA with treatment, region, stratification factors and the\ninteraction between the two stratification factors as categorical fixed effects and baseline HbA1c as\ncovariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis for the primary estimand (SAP section 2.9.1) is an ANCOVA on change in HbA1c at week 26, applied to each of 1000 multiply imputed datasets and combined with Rubin's rule. Baseline HbA1c is a continuous covariate in this model; the MI wrapper doesn't affect the code. Decided from the SAP alone (S1)."
+}

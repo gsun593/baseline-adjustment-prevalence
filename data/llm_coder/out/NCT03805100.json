@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03805100",
+  "endpoint_coded": "Change in Best Corrected Visual Acuity (BCVA): Change(s) in BCVA letters at Week 8 compared to baseline using the ETDRS protocol",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 74, "quote": "The change in BCVA letters at Week 8 compared to Baseline using the ETDRS protocol will be analyzed using a mixed model for repeated measures (MMRM)."},
+    {"file": "sap.txt", "page": 74, "quote": "visit, eye color (light iris vs dark iris), treatment, and treatment-by-visit interaction as fixed effects, with the baseline BCVA letters and baseline BCVA letters-by-visit interaction as covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "The posted document (protocol Amendment 5, section 11.3.3.1) specifies the primary analysis of change in BCVA at Week 8 as an MMRM. Baseline BCVA letters and baseline-by-visit interaction are explicit continuous covariates. Decided from the SAP text alone (S1)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT06010732",
+  "endpoint_coded": "Percent Surface Microhardness Recovery (%SMH Recovery) at the end of each two-week treatment period",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "The treatments will be compared using analysis of variance models (ANOVA) suitable for a crossover study. The models will include random effects for subject and fixed effects for study period, and product."},
+    {"page": 14, "file": "sap.txt", "quote": "%SMH recovery = (D1-R)/(D1-B) ×100"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of %SMH recovery (a normalized change from the post-demineralization specimen value) is a crossover ANOVA with random subject and fixed period and product effects. No baseline value (B or D1) enters the model as a covariate; the change is only built into the outcome definition. Coded UNADJ from the SAP alone (S1); confidence medium because the endpoint is a ratio-type in situ specimen recovery measure rather than a conventional change score."
+}

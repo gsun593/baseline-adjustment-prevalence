@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05487300",
+  "endpoint_coded": "Change in Systolic Blood Pressure From Supine to Tilt at 3 Minutes",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "The response variable in our models will be ΔSBP-3’, and\nthe primary predictors will be the ON vs. OFF levodopa state and the period (visit 2 versus\nvisit 3). A random intercept will be included for each subject to account for the within-subject\ncorrelation."},
+    {"page": 4, "file": "sap.txt", "quote": "The primary endpoint will be the change in systolic blood pressure from supine to tilt at\n3 minutes. Results of autonomic testing on levodopa will be compared to testing off levodopa\nin all participants."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of this randomized-order crossover is a linear mixed model of ΔSBP-3' (change from period-specific supine baseline to 3-minute tilt) with ON vs OFF levodopa state and period as predictors plus a subject random intercept. The supine (baseline) SBP is not included as a covariate, so the treatment comparison is unadjusted for the outcome's baseline. Decided from the SAP alone (S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT07648628",
+  "endpoint_coded": "Mean Increase in Haemoglobin at 4 Weeks and 6 Weeks in Group I Versus Group II (change in Hb from baseline)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 20, "file": "sap.txt", "quote": "Rise in Hb from baseline to 4 and 6 weeks"},
+    {"page": 21, "file": "sap.txt", "quote": "Baseline characteristics and treatment differences for means will be assessed with the Student t-test for independent groups, assuming equal variances."},
+    {"page": 21, "file": "sap.txt", "quote": "Logistic regression will be used to assess the effect of baseline characteristics on the primary endpoint."}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol's primary outcome is the rise in Hb from baseline, and the statistical section specifies that treatment differences for means are tested with an independent-samples Student t-test, with no baseline Hb covariate. The logistic regression of baseline characteristics on the primary endpoint is an exploratory analysis of predictors, not the primary treatment comparison (and the Fisher's exact test applies to proportions). Coded UNADJ from the SAP (S1); confidence is medium because the statistical section is brief and mixes the mean-change and proportion framings of the primary endpoint."
+}

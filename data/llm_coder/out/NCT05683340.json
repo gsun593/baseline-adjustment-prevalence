@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05683340",
+  "endpoint_coded": "Percent Change in LDL-C From Baseline to Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "file": "sap.txt", "quote": "The MMRM model will include the treatment group, randomization stratification factor, visit, and treatment group-by-visit interaction as factors, with baseline and baseline-by-visit interaction as covariates using an unstructured error covariance matrix."},
+    {"page": 16, "file": "sap.txt", "quote": "model pchange = treatment visit baseline treatment*visit baseline*visit strata /"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 8.1.1) is an MMRM on percent change in LDL-C with baseline and baseline-by-visit as covariates; the SAS code places baseline in the MODEL statement but not in CLASS. Baseline LDL-C is therefore a continuous covariate, so ADJ under rule S1."
+}

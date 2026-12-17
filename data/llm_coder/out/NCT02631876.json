@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02631876",
+  "endpoint_coded": "Progression-Free Survival (PFS), as Assessed by BIRC Per RECIST Version 1.1 in All Participants Randomized to the Study",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary endpoints are progression-free survival (time-to-event); 'baseline' appears only in the RECIST progression definition, not as a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "The study has 2 primary endpoints, PFS as assessed by BIRC in all randomized patients and"},
+    {"page": 17, "file": "sap.txt", "quote": "the null hypothesis that the survival function for PFS is the same between the IMGN853 arm"}
+  ],
+  "confidence": "high",
+  "rationale": "Both registered primary endpoints are PFS (time from randomization to progression or death), tested by comparing survival functions between arms. This is a time-to-event outcome where progression is defined relative to baseline/nadir tumor size, not a continuous change-from-baseline endpoint, so it is out of scope (EXCLUDE per §4)."
+}

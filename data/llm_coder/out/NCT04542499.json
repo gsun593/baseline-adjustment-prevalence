@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04542499",
+  "endpoint_coded": "Change From Baseline in the Total \"On\" Time Without Troublesome Dyskinesia Based on the 2-day Average of the Self-completed Home Diary (Hauser Diary) at Week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 32, "file": "sap.txt", "quote": "A mixed model repeated measures (MMRM)\nanalysis will be used to analyze the data from all post-randomization timepoints up to Week 27\nwith fixed effect of treatment group, visits, and interaction between treatment group and visit."},
+    {"page": 32, "file": "sap.txt", "quote": "average prior to the baseline visit) will be included as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's main analytical approach (Section 5.9.2) for the primary endpoint is an MMRM on post-randomization timepoints with treatment, visit and treatment-by-visit. The baseline value (2-day diary average prior to the baseline visit) is included as a covariate; the extracted sentence is partially truncated but clearly refers to the baseline value, consistent with the protocol. Coded ADJ from the SAP alone (S1)."
+}

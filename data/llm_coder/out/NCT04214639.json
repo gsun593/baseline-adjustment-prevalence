@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04214639",
+  "endpoint_coded": "Absolute Change From Baseline to Week 12 in Inflammatory Lesion Counts",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 50, "file": "sap.txt", "quote": "Specifically, the tests of superiority will be based on an ANCOVA with"},
+    {"page": 50, "file": "sap.txt", "quote": "factors of treatment and analysis center and the respective Baseline lesion count as a covariate or"},
+    {"page": 50, "file": "sap.txt", "quote": "on ranked data submitted to an ANCOVA with factors of treatment and analysis center and the"}
+  ],
+  "confidence": "high",
+  "rationale": "The provided document (the protocol's statistical section, Section 12.1.4) specifies the primary test of absolute change from baseline in lesion counts as an ANCOVA with treatment and analysis center factors and the respective baseline lesion count as a covariate. The rank-based alternative chosen after a skewness test is also an ANCOVA with the baseline lesion count as a covariate, so the baseline adjustment applies either way. Decided under S1."
+}

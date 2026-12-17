@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03659929",
+  "endpoint_coded": "Change from baseline in AISRS total score at Week 5 (Visit 7)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 26, "file": "sap.txt", "quote": "Model: Restricted maximum likelihood (REML)-based MMRM analysis"},
+    {"page": 26, "file": "sap.txt", "quote": "Fixed effects: The following fixed effects are planned:"},
+    {"page": 26, "file": "sap.txt", "quote": "Baseline AISRS total score"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 7.4.1 specifies the primary analysis as an REML MMRM of change from baseline in AISRS total score with fixed effects for treatment, week, baseline AISRS total score, and treatment-by-week interaction. Baseline of the outcome is an explicit continuous covariate, so ADJ under rule S1."
+}

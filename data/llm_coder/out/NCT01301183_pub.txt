@@ -1,0 +1,9 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8427708 (Singhal et al., J Clin Endocrinol Metab 2021;106(7):2021-2035, doi:10.1210/clinem/dgab145, PMID 33693703)
+
+[Methods] "This study was registered with ClinTrials.gov (NCT01301183)."
+
+[Methods, Statistical analysis] "For our primary longitudinal analysis, a repeated measures data analysis of variance with a shared baseline was used to estimate the treatment effect at 6 and 12 months for cortical, trabecular, and total vBMD at the radius and tibia,"
+
+[Methods, Statistical analysis] "We further used multivariable regression to control for confounding variables, including age, height, and the baseline measure of the specific bone parameter being assessed (as this may impact the rate of change over time)."
+
+(Note: PMC blocked direct download (publisher disallows full-text download); passages were retrieved via WebFetch in excerpted pieces and joined at the stated boundaries.)

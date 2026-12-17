@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03358147",
+  "endpoint_coded": "Change From Baseline in Forced Expiratory Volume in 1 Second (FEV1) Area Under the Curve From 0 to 4 Hours (AUC0-4) at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "FEV1 AUC0-4 at Week 24 is the primary efficacy endpoint."},
+    {"page": 33, "file": "sap.txt", "quote": "The model will include treatment, visit,\nbackground ICS/LABA, and treatment by visit interaction as categorical covariates and baseline\nFEV1, percent reversibility to ipratropium, and logarithm of baseline blood eosinophil count as\ncontinuous covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's Primary Efficacy Analysis evaluates change from baseline in FEV1 AUC0-4 at Week 24 with a linear repeated measures ANCOVA. Baseline FEV1 (the outcome's baseline, which is also subtracted to form the AUC change) is entered as a continuous covariate. Decided from the SAP alone (S1)."
+}

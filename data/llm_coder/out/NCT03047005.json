@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03047005",
+  "endpoint_coded": "Change in Body Mass Index (reported as percent change in weight from baseline), baseline to post-treatment (4 months); coded as the Stage 2 maintenance RCT (NB vs placebo among Stage 1 responders) primary weight outcome",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 29, "quote": "In models for each outcome, we will include fixed effects of time, BWL, NB and all possible interactions, and random participant-level effects.", "file": "sap.txt"},
+    {"page": 30, "quote": "In the mixed models for testing these hypotheses, the dependent variables will be (a) change in binge eating frequency and (b) percent weight change.", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of percent weight change (Stage 2 Primary Aim #2, and likewise Stage 1 Aim #1) is a mixed-effects model whose fixed effects are specified as time, treatment factors and all their interactions, plus random participant effects. No baseline weight/BMI covariate is included; baseline characteristics enter only in exploratory moderator analyses. Coded UNADJ from the SAP (S1), medium confidence because the Stage 2 model is described by reference to the overall strategy."
+}

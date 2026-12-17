@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02608450",
+  "endpoint_coded": "Change From Baseline in Non-inflammatory Lesion Counts (absolute change from Baseline in NILC at Week 12)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "An analysis of covariance (ANCOVA) will be used to compare the absolute change from\nBaseline in NILC in each treatment group at Week 12, with treatment and analysis center as\nfixed effects and the Baseline NILC as covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary efficacy analysis (section 6.7.1.2, ITT) of absolute change from Baseline in NILC at Week 12 is an ANCOVA with treatment and analysis center as fixed effects and Baseline NILC as a covariate. Baseline of the outcome is a continuous covariate, so ADJ under rule S1 (the ILC co-primary is analyzed identically with Baseline ILC as covariate)."
+}

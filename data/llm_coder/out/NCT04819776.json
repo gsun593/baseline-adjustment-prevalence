@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04819776",
+  "endpoint_coded": "Change From Baseline to Week 4 in Young Mania Rating Scale (YMRS) Total Score",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "The primary statistical method will be mixed effect model\nrepeat measurement (MMRM). A detailed description of the primary analysis model, and other\nsupportive analyses will be included in the SAP."},
+    {"page": 6, "file": "sap.txt", "quote": "Details of the model and the analyses will be specified in the SAP."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted document is a protocol-style statistical plan; it names MMRM as the primary analysis of change in YMRS at Week 4 but gives no model terms and defers the details to a separate SAP, so it can't be classed as ADJ or UNADJ. There are no other posted documents, and the registry description is silent on the model. The registry-linked publication (PMID 38236020, J Clin Psychiatry 2024) is not open access: the abstract reports only LS-mean differences, and the full-text methods couldn't be retrieved (HTTP 403), so S3 doesn't resolve it."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03861780",
+  "endpoint_coded": "Change in Bacterial Microflora on the Inguinal Area (log10), 30 seconds post-application",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "The statistic to be used is a multiple linear regression with one quantitative and one\nqualitative predictor."},
+    {"page": 24, "file": "sap.txt", "quote": "x1 = Log10 Baseline"},
+    {"page": 22, "file": "sap.txt", "quote": "The determination of non-inferiority will be based on the\nregression model used with a 95% confidence interval around the Average Treatment\nEffect (ATE)."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary non-inferiority analysis of the 30-second (and 10-minute) log10 recoveries at each site is a multiple linear regression of log10 recoveries on product and log10 baseline count. Baseline of the same outcome enters as a continuous covariate, so ADJ under S1 from the SAP alone."
+}

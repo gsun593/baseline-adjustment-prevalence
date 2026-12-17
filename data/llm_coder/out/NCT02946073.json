@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02946073",
+  "endpoint_coded": "Change From Baseline in Weekly Average of (Daily) Average Pain Intensity (WAAPI), primary timepoint Week 12 of the Double-Blind Phase (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The model will include treatment, post-baseline weeks, treatment by week\ninteraction as fixed effects, and baseline WAAPI as the covariate."},
+    {"page": 14, "file": "sap.txt", "quote": "model Change in WAAPI = treatment week treatment*week baseline;"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis (Section 9.3) is an MMRM of change in WAAPI with treatment, week, and treatment-by-week fixed effects plus baseline WAAPI as a covariate; baseline appears in the MODEL statement but not in CLASS, so it is a continuous covariate. Decided from the SAP alone (rule S1)."
+}

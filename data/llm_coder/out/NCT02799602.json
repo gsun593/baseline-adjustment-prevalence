@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02799602",
+  "endpoint_coded": "OS From Date of Randomization Until Death From Any Cause",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary endpoint is overall survival, a time-to-event outcome, not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 18, "file": "sap.txt", "quote": "The primary efficacy variable is OS, defined as the time from date of randomization until\ndeath from any cause."},
+    {"page": 18, "file": "sap.txt", "quote": "The primary analysis of OS will be a stratified log-rank test with the same IxRS stratification\nfactors as used for randomization."}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary endpoint is overall survival (time from randomization to death), analyzed by a stratified log-rank test and Cox model. It is a time-to-event outcome, not a continuous change from baseline, so it falls outside scope under the EXCLUDE rule in section 4."
+}

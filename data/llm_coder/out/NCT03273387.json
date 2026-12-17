@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03273387",
+  "endpoint_coded": "Changes in Right Ventricular Ejection Fraction (RVEF %) After 3 Months Intervention",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 5, "file": "sap.txt", "quote": "Numerical data were analyzed using independent t tests between trimetazidine and placebo group. Multivariate analysis of covariance (ANCOVA) was performed to determine treatment effect."}
+  ],
+  "confidence": "low",
+  "rationale": "The combined protocol/SAP names both independent t tests for numerical data and an ANCOVA 'to determine treatment effect' but never lists the ANCOVA covariates, so it is unstated whether baseline RVEF enters the primary model. No other posted documents or registry-linked references exist, and web search found only a conference abstract (no methods) and an unrelated Chilean crossover trial, so S2/S3 do not resolve it. The explicit ANCOVA for the treatment effect gives a lean toward ADJ."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03337308",
+  "endpoint_coded": "Percent Change From Baseline to Week 12 in Low-density Lipoprotein Cholesterol (LDL-C)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "An ANCOVA with treatment group and randomization stratification as factors and\nbaseline LDL-C as a covariate will be performed to compare treatment groups (LDL-C:"},
+    {"page": 13, "file": "sap.txt", "quote": "model pchg = blres armcd stratum / solution ddfm=kenwardroger;"}
+  ],
+  "confidence": "high",
+  "rationale": "The co-primary analysis (SAP Final v1.1, Section 5.3.1) of percent change in LDL-C at Week 12 is an ANCOVA with treatment and stratification as factors and baseline LDL-C as a covariate. The SAS code puts blres in the MODEL statement but not in CLASS, so baseline is a continuous covariate. Decided from the SAP alone (S1)."
+}

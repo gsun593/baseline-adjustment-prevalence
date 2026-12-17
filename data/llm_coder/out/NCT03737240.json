@@ -1,0 +1,30 @@
+{
+  "nct": "NCT03737240",
+  "endpoint_coded": "Change in Hemoglobin A1c (HbA1c) from baseline to Week 26",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 28,
+      "file": "sap.txt",
+      "quote": "This is a randomized, open-label study. We will first compare the primary outcome (i. e."
+    },
+    {
+      "page": 28,
+      "file": "sap.txt",
+      "quote": "using nonparametric and parametric two-sample tests, such as Wilcoxon tests and t-tests."
+    },
+    {
+      "page": 28,
+      "file": "sap.txt",
+      "quote": "We will apply standard variable selection and model checking procedures to decide"
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis compares the HbA1c change score between arms with two-sample Wilcoxon tests and t-tests, with no baseline covariate specified. The only hint at modelling is unspecified 'standard variable selection' to decide a final model, which is data-driven/conditional and names no baseline HbA1c covariate, so per rule S4 it is coded UNADJ with conditional = true."
+}

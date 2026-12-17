@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05178810",
+  "endpoint_coded": "Change From Baseline in ALSFRS-R Score After 48 Weeks",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "The model will include factors for treatment, time, treatment-by-time interaction, the stratification\nfactor concomitant use of riluzole (yes/no), baseline ALSFRS-R score and the stratification factor\nslope of disease progression as fixed effects."},
+    {"page": 23, "file": "sap.txt", "quote": "model cfb=trt time trt*time riluse base disslope / ddfm=kr;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v4.0, Section 5.6.1) is an MMRM on change from baseline in ALSFRS-R total score with placebo-reference multiple imputation. Baseline ALSFRS-R score is a fixed-effect covariate (base in the MODEL statement, not in CLASS). Decided from the SAP alone (S1)."
+}

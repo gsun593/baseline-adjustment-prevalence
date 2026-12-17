@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02795117",
+  "endpoint_coded": "Mean Percent Change From Baseline in the Inflammatory (Papules and Pustules) Lesion Count, Day 1 to Day 84",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 10, "file": "sap.txt", "quote": "T h e k e y pr o c e d ur e us e d t o c o m p ar e m e a n v al u es of a n a c ti v e tr e at m e nt ar m t o v e hi cl e:"},
+    {"page": 10, "file": "sap.txt", "quote": "M O D E L p c h g _i nf = trt i n vi d /ss 3;"},
+    {"page": 39, "file": "other_docs/Prot_000.txt", "quote": "r es ults usi n g a st atisti c al m o d el c o nt ai ni n g t er ms f or Tr e at m e nt a n d Sit e ."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary-endpoint SAS code is PROC GLM with MODEL pchg_inf = trt invid, i.e. an ANOVA of percent change on treatment and site with no baseline lesion-count covariate. The protocol's statistical section (consistent with the SAP) specifies the equivalence and superiority ANOVAs with terms for Treatment and Site only. Coded UNADJ under S1, with the protocol corroborating the equivalence model whose SAP page is blank."
+}

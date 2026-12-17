@@ -1,0 +1,17 @@
+{
+  "nct": "NCT06510504",
+  "endpoint_coded": "Change From Baseline to the Average Subjective Units of Distress Scale (SUDS) Score of the 5-minute Performance Phase of a Public Speaking Challenge",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 31, "file": "sap.txt", "quote": "The MMRM model will include fixed effects for treatment, phase (resting, anticipation, or performance), interaction between treatment and phase, sex, and a covariate for Baseline score, using an unstructured covariance structure."},
+    {"page": 10, "file": "sap.txt", "quote": "The analysis model will include fixed effects for treatment, phase (resting, anticipation, or performance), interaction between treatment and phase, sex, and a covariate for Baseline SUDS score."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 9.1.1) is a REML-based MMRM with MI on SUDS change from baseline by phase, with a linear contrast for the performance phase. The model explicitly includes a covariate for Baseline SUDS score, so baseline enters as a continuous covariate. Decided from the SAP alone (S1)."
+}

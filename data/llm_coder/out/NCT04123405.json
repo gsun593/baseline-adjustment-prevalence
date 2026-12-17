@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04123405",
+  "endpoint_coded": "Mean Change From Baseline in the Daily Major Symptom Score (MSS) Over the Entire Treatment Period, Full Analysis Set",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "For the primary endpoint, analysis of covariance (ANCOVA) will be carried out using\ntreatment and center as factors and baseline MSS as a covariate."},
+    {"page": 27, "file": "sap.txt", "quote": "class treatment center;\nmodel mss=treatment center baseline_mss;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 7.4.1 specifies the primary analysis of mean change in daily MSS as an ANCOVA with treatment and center as factors and baseline MSS as a covariate. The PROC GLM code has baseline_mss in the MODEL statement but not in CLASS, so it is a continuous covariate. Decided from the SAP alone (S1)."
+}

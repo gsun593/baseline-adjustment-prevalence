@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04499924",
+  "endpoint_coded": "Maximum Percentage Change From Baseline in Weight (maximum percent decrease from baseline, Day 1 up to 30 days after last dose)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The primary estimand is not a randomized comparison: the SAP covers only the single-arm Phase 2 paclitaxel dose optimization stage (randomized Phase 3 never enrolled), and weight change is a safety vital-sign summary with no between-arm test.",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "This single-arm stage is to determine the recommended dose of paclitaxel when"},
+    {"page": 12, "file": "sap.txt", "quote": "There is no formal hypothesis testing in the Phase 2 portion."},
+    {"page": 20, "file": "sap.txt", "quote": "For weight, the maximum percent decrease from baseline will also be summarized."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP covers only the single-arm Phase 2 dose optimization stage, since enrollment closed before the randomized Phase 3. The registered weight endpoint is just a descriptive safety summary, and no formal hypothesis testing or covariate adjustment is planned. With no randomized between-arm estimand, this is EXCLUDE under §4, decided from the SAP alone (S1)."
+}

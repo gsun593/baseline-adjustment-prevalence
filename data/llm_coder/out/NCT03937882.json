@@ -1,0 +1,30 @@
+{
+  "nct": "NCT03937882",
+  "endpoint_coded": "Change From Baseline in Inferior Corneal Staining Change From Pre-CAE to Post-CAE at Day 15 (Visit 4) Using the Ora Calibra Scale (first registered change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 23,
+      "quote": "Changes from baseline in pre­CAE® to post­CAE® change in inferior corneal fluorescein staining will be compared between 0.1% RGN­259 and placebo using an analysis of covariance (ANCOVA) model that adjusts for baseline pre­CAE® to post­CAE® change and study site.",
+      "file": "sap.txt"
+    },
+    {
+      "page": 24,
+      "quote": "MODEL CFB = SITE BASELINE TREATMENT / SOLUTION COVB;",
+      "file": "sap.txt"
+    },
+    {
+      "page": 25,
+      "quote": "BASELINE is the baseline pre­CAE® to post­CAE® change in inferior corneal fluorescein staining score in the study eye",
+      "file": "sap.txt"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 14.1.1 specifies the primary analysis as an ANCOVA (run on each MCMC-imputed dataset) of the change from baseline in pre- to post-CAE inferior staining change, adjusting for the baseline pre- to post-CAE change and site. The SAS MODEL statement includes BASELINE (not in CLASS) as a continuous covariate. Decided from the SAP alone (S1); the outcome is a difference with its baseline value as covariate."
+}

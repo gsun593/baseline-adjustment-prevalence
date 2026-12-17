@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04674358",
+  "endpoint_coded": "Conjunctival Redness Assessed Over 90 Minutes in the Dry Eye Chamber (change from baseline, Day 2)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 25, "quote": "MIXED MODEL REPEATED MEASURES"},
+    {"file": "other_docs/Prot_000.txt", "page": 8, "quote": "assessed via mixed effect model for repeated measures"},
+    {"file": "other_docs/Prot_000.txt", "page": 8, "quote": "with baseline score"}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's primary analysis section (14.1.1) is redacted apart from the heading 'Mixed Model Repeated Measures', so S1 does not settle it. Under S2, the protocol synopsis (Amendment 3.0) says the primary endpoint is analyzed by an MMRM of change from baseline 'with baseline score' (redacted fragments; secondary analyses spell out 'baseline score as a covariate'), and the registry outcome description confirms baseline as a fixed effect. Coded ADJ with baseline as a continuous covariate."
+}

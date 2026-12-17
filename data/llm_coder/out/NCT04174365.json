@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04174365",
+  "endpoint_coded": "Mean Change From Baseline to Week 8 in Aberrant Behavior Checklist - Irritability (ABC-I) Subscale Score",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "other_docs/Prot_002.txt", "page": 80, "quote": "fixed-class effect terms of treatment, trial center, visit week, and an interaction term of treatment-by-visit week, and includes the interaction term of baseline values of ABC-I subscale score by visit week as a covariate."},
+    {"file": "other_docs/Prot_002.txt", "page": 80, "quote": "The primary statistical comparison of interest is the difference between brexpiprazole and placebo at Week 8, analyzed using a MMRM analysis with an unstructured (UN)"}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP (Final 4.0) pages describing the primary efficacy MMRM are blank in the extracted text, so the SAP alone does not give the model terms (S2 applies). The posted protocol specifies the primary MMRM on change from baseline in ABC-I with baseline ABC-I score by visit week as a covariate, so baseline of the outcome is a continuous covariate (ADJ)."
+}

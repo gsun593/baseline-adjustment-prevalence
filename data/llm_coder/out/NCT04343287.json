@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04343287",
+  "endpoint_coded": "Ocular Sign: Change From Baseline in Total Corneal Staining Score to Day 14 (first listed primary change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 3, "file": "sap.txt", "quote": "The primary efficacy analyses, including FCS and ODS dryness, were performed"},
+    {"page": 3, "file": "sap.txt", "quote": "The difference from baseline in pre-CAE values for active treatment was tested\nversus placebo using a two-way ANCOVA model adjusting for baseline at α = 0.05."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP states the primary efficacy analyses (including corneal fluorescein staining, FCS) compare change from baseline in pre-CAE values versus placebo using a two-way ANCOVA adjusting for baseline. Baseline of the outcome is a covariate, so ADJ under S1; the Wilcoxon and t-tests are additional assessments, not the primary model."
+}

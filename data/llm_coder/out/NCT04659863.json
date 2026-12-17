@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04659863",
+  "endpoint_coded": "Percentage Change in LDL-C From Baseline to Day 330 (Part 1/Year 1)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "The primary analysis will summarize change from baseline using summary statistics to characterize change from baseline in LDL-C by treatment group and the difference between treatment groups along with 95% CI at the Day 330 time point."},
+    {"page": 23, "file": "sap.txt", "quote": "The above supplementary analysis was planned but will not be performed due to the small sample size in the placebo group."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis (SAP Amendment 4, section 2.5.2) is a summary-statistics comparison: the difference between treatment groups in mean percent change in LDL-C at Day 330 with a 95% CI, with no formal hypothesis testing and no baseline covariate. The baseline-LDL-C-adjusted MMRM is only a supplementary analysis, and the SAP says it will not be performed, so it does not count. Because a between-arm estimate with a CI is planned, this is coded UNADJ (unadjusted difference in mean change) rather than DESCRIPTIVE, decided from the SAP alone (S1)."
+}

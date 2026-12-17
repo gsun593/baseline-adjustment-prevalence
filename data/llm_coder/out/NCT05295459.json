@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05295459",
+  "endpoint_coded": "Change From Baseline (CFBL) in the 7-day Average Composite Score of 3 Cardinal Symptoms (3CS) in Participants Without Nasal Polyps at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 26, "file": "sap.txt", "quote": "The MMRM will use CFBL as the dependent variable, and include the fixed, categorical effects\nof treatment, visit, treatment-by-visit interaction, and covariates of baseline score and baseline\nscore-by-visit interaction."},
+    {"page": 25, "file": "sap.txt", "quote": "categorical effects of treatment, visit, treatment-by-visit interaction, and nasal polyp stratum as\nwell as covariates of baseline score and baseline score-by-visit interaction."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 3.4.1.1) is an MMRM on CFBL in 3CS score with treatment, visit, treatment-by-visit, and covariates of baseline score and baseline score-by-visit. Baseline of the outcome enters as a continuous covariate, so ADJ under rule S1."
+}

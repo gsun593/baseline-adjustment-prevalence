@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03331185",
+  "endpoint_coded": "Overall Horizontal Change in Alveolar Ridge Width (CBCT, 11 weeks after extraction and grafting vs post-extraction)",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_UNADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 12, "file": "sap.txt", "quote": "To compare groups at T1 and T2, independent samples t-tests were used. Equal variances were not assumed and the significance levels were corrected as such."},
+    {"page": 12, "file": "sap.txt", "quote": "To test for differences at time 1 vs time 2, within and between groups, a linear mixed model was used with restricted maximum likelihood (REML) approach."}
+  ],
+  "confidence": "medium",
+  "rationale": "The between-group comparison of change from T1 to T2 is a linear mixed model (REML) whose terms are not specified; the t-tests compare groups at each time point, and baseline is never named as a covariate. No other posted documents exist, registry-linked references are all BACKGROUND, and web search found no peer-reviewed results paper (only a thesis record that could not be confirmed as this trial), so the code stays UNCLEAR. The description (within/between groups over time 1 vs time 2, no baseline covariate) is panel-style, hence leans_UNADJ."
+}

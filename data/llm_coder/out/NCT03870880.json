@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03870880",
+  "endpoint_coded": "PANSS Total Score Mean Change From Baseline to Endpoint (OLE Day 365 or last post-baseline assessment)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary (change to Day 365) is measured in the open-label extension phase, where all patients receive active Risperidone ISM; the SAP plans only summaries and no between-group testing, so there is no randomized between-arm estimand.",
+  "evidence": [
+    {"page": 44, "quote": "For the DB phase, endpoint is defined as study day 85 or the last post-baseline DB assessment. For the OLE phase, endpoint is defined as study day 365 or the last post-baseline OLE assessment.", "file": "sap.txt"},
+    {"page": 58, "quote": "Efficacy variables PANSS, PANSS subscale scores, CGI-I, CGI-S, Overall response, PANSS response in the OLE phase of the study will be summarized and listed similarly as in the DB phase of the study, although none of the formal testing between treatment groups will be conducted.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "This registry record is the open-label extension; its primary endpoint is PANSS change to Day 365, which falls in the OLE phase where all patients receive active open-label Risperidone ISM. The SAP says OLE efficacy will only be summarized, with no formal between-group testing, so the primary is not a randomized comparison (EXCLUDE). The DB-phase MMRM with baseline covariate concerns the Day 85 endpoint, not this registered primary."
+}

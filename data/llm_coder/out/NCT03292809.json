@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03292809",
+  "endpoint_coded": "Change From Baseline in Total Corneal Fluorescein Staining at Day 29",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 48, "file": "sap.txt", "quote": "The primary efficacy endpoints (e.g. change from baseline in corneal"},
+    {"page": 48, "file": "sap.txt", "quote": "ANCOVA model with terms for baseline value, treatment, and the interaction of"},
+    {"page": 48, "file": "sap.txt", "quote": "Two-sample t-tests and Wilcoxon rank sum tests comparing treatment groups will"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (section 10.4.5) analyzes change from baseline in total corneal fluorescein staining at Day 29 with an ANCOVA including baseline value, treatment, and a treatment-by-baseline interaction retained only if p<0.10. Baseline is an unconditional continuous covariate (only the interaction term is conditional), and t-tests/Wilcoxon/MMRM are sensitivity analyses only. Decided from the SAP alone (S1)."
+}

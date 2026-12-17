@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03602859",
+  "endpoint_coded": "Progression Free Survival (PFS)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event outcome (PFS), not a continuous change-from-baseline comparison between arms; 'change' appears only in the RECIST progression definition (percent change from nadir).",
+  "evidence": [
+    {"page": 38, "file": "sap.txt", "quote": "The PFS comparison between Arm 2 and Arm 3 will be performed using a stratified log-rank test with a 2-sided type I error rate of α=0.05. A stratified Cox proportional hazards model will be used to estimate the treatment effect by HR and its 95% CI."}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary endpoint is PFS, a time-to-event outcome whose event is defined by tumor growth relative to nadir. The SAP analyzes it with a stratified log-rank test and stratified Cox model, so there is no continuous change-from-baseline endpoint. Coded EXCLUDE per §4 (time-to-event outcome)."
+}

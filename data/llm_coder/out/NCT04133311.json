@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04133311",
+  "endpoint_coded": "Intraocular Pressure (IOP) Change (mmHg) at Week 12: change from baseline peak (9:00 am) IOP (first listed change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 35, "file": "sap.txt", "quote": "The analysis of primary efficacy endpoint will be performed on the FAS population using a\nmixed-effects model for repeated measures (MMRM) on observed cases collected up to Week 12"},
+    {"page": 35, "file": "sap.txt", "quote": "will include treatment, visit, and treatment-by-visit interaction as fixed effects, baseline IOP at\nthe respective timepoint (peak or trough) and country as covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis of change from baseline in peak (and trough) IOP at Week 12 is an MMRM on the FAS. The model explicitly includes baseline IOP at the respective timepoint as a covariate alongside treatment, visit, treatment-by-visit and country. Decided from the SAP alone (S1)."
+}

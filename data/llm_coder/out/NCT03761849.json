@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03761849",
+  "endpoint_coded": "Change From Baseline in the Composite Unified Huntington's Disease Rating Scale (cUHDRS) Score (Weeks 21 for ODC and 69 for NDC)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 16, "file": "sap.txt", "quote": "For continuous endpoint the baseline of the endpoint will also be included in the model unless stated otherwise."},
+    {"page": 16, "file": "sap.txt", "quote": "the primary efficacy endpoint will be evaluated by means of a Mixed Model Repeated Measurements (MMRM) analysis using the covariates described in Section 4.4.1 as fixed effects. The model will also include visit (as a categorical factor) and visit-by-treatment interaction."}
+  ],
+  "confidence": "high",
+  "rationale": "The latest SAP (Version 3) specifies the primary cUHDRS analysis as an MMRM with the Section 4.4.1 covariates as fixed effects, replacing the protocol ANCOVA. Section 4.4.1 states that for continuous endpoints the baseline of the endpoint is included in the model, so baseline cUHDRS is a continuous covariate. The SAP alone decides it under rule S1, and the earlier version and protocol ANCOVA also adjust for endpoint baseline."
+}

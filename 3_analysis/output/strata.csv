@@ -1,0 +1,11 @@
+sponsor,mech_class,trials,with_sap,coded,ADJ,UNADJ,not_determinate,EXCLUDE,rate_applied,rate_source
+Industry,no_analysis,639,177,139,112,12,7,8,0.0967741935483871,stratum
+Industry,adj,1664,644,27,27,0,0,0,0,stratum
+Industry,unadj,231,68,15,5,10,0,0,0.6666666666666666,stratum
+Industry,ambiguous,258,113,12,12,0,0,0,0,stratum
+Industry,other,38,16,0,0,0,0,0,0.18518518518518517,pooled posted-analysis rate
+Non-industry,no_analysis,253,108,33,10,19,2,2,0.6551724137931034,stratum
+Non-industry,adj,47,14,14,7,7,0,0,0.5,stratum
+Non-industry,unadj,103,42,14,2,12,0,0,0.8571428571428571,stratum
+Non-industry,ambiguous,60,29,19,7,11,0,1,0.6111111111111112,stratum
+Non-industry,other,14,10,4,3,1,0,0,0.25,stratum

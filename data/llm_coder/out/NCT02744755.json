@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02744755",
+  "endpoint_coded": "Study Period 1: Change in DAS28-CRP Score From Baseline at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 20, "file": "sap.txt", "quote": "the interaction between time\n(visits) and treatment all as categorical variables, and baseline DAS28-CRP as a continuous\nvariable in the model."},
+    {"page": 20, "file": "sap.txt", "quote": "DAS28CRP CFB = treat + strata + time + (time*treat) + baseline DAS28CRP"},
+    {"page": 31, "file": "sap.txt", "quote": "model CHG = BSL VISIT TREATMENT VISIT*TREATMENT REGION\nRA_MED BODY_WEIGHT / solution ddfm=KR;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 2.4.1 / 4.5) is an MMRM on DAS28-CRP change from baseline up to Week 12 on the W12 PPS. Baseline DAS28-CRP enters as a continuous covariate (BSL in the MODEL statement, not in CLASS). Decided from the SAP alone (S1)."
+}

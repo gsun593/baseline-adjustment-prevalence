@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03968224",
+  "endpoint_coded": "Change in Weight (dapagliflozin/metformin vs. metformin) at one, three, six, nine and twelve months",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 28, "file": "sap.txt", "quote": "a mixed model analysis was performed using the\nrestricted maximum likelihood (REML) method, as well as a mixed model considering the fixed\neffects of assigned treatment, sex, and prediabetes or diabetes status, and the random effects of\nvariability in weight loss over time."},
+    {"page": 28, "file": "sap.txt", "quote": "Comparisons between groups were analyzed using Sidak's\npost-hoc test."}
+  ],
+  "confidence": "medium",
+  "rationale": "The only analysis described for weight is a REML mixed model whose fixed effects are listed as assigned treatment, sex, and prediabetes/diabetes status, with random effects for weight loss over time. Baseline weight is not among the listed covariates, and the covariates given are not the outcome's baseline, so the code is UNADJ under the SAP alone (S1). Confidence is medium because the section is brief and written in the past tense."
+}

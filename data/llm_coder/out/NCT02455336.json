@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02455336",
+  "endpoint_coded": "Triglyceride Concentration (Percent Change From Baseline) at 2 months",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "factorial ANOVA will be performed to identify the presence of group differences in the percent change from baseline to 2 and 4 months, respectively in the serum TG, HDL-C, and LDL-C."},
+    {"page": 7, "file": "sap.txt", "quote": "Separate 2 (group: treatment, control) X 3 (visit: baseline, Mo2, Mo4) mixed-model repeated measures ANOVA (RMANOVA) will be performed to determine if differences were present for serum lipoprotein profile"},
+    {"page": 4, "file": "sap.txt", "quote": "The proposed investigation is an open-label, parallel-group intervention and randomized trial"}
+  ],
+  "confidence": "medium",
+  "rationale": "Randomized fenofibrate vs untreated control; the SAP compares percent change in TG between groups by factorial ANOVA (group x time) and also runs a group x visit RMANOVA with baseline as a visit level. No baseline TG covariate is specified in either model, so the primary comparison is unadjusted (S1, SAP alone)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03552575",
+  "endpoint_coded": "Change in Left Ventricular End Systolic Volume Index (LVESVI, cardiac MR, ml/m2) from baseline to 12 months",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "compared between randomised groups using a linear regression model adjusted for\nbaseline LVESVI, diuretic use at baseline and time from baseline to the 12 month\nfollow-up visit."},
+    {"page": 6, "file": "sap.txt", "quote": "All efficacy outcomes will be analysed using regression analysis models that are\nadjusted for the baseline value of the outcome in question and whether or not taking\ndiuretics at baseline."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP v1.1 section 2.4.1 specifies the primary analysis of change in LVESVI as a linear regression comparing randomised groups adjusted for baseline LVESVI, baseline diuretic use and time to the 12-month visit. Baseline LVESVI is an explicit continuous covariate, so the code is ADJ under S1."
+}

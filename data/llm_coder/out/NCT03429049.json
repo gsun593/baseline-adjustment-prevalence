@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03429049",
+  "endpoint_coded": "Change From Baseline in Average Weekly Pain With Walking (NPRS 0-10) in the Index Knee at Week 12",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Document unreadable: pages 1-90 of the posted Prot_SAP text are empty (no extractable text, likely scanned images); the only readable text (pages 91-118) is patient questionnaires (HADS, FSS, WOMAC, EQ-5D, PGIC), with no protocol or SAP content. No other posted documents, no registry-linked references, and a web search found no Phase 3 results publication.",
+  "evidence": [
+    {"page": 91, "quote": "Centrexion 301 Study: HADS Assessment: Final V1.0—27-Sep-2017", "file": "sap.txt"},
+    {"page": 117, "quote": "QUESTIONS TO BE ADMINISTERED AT ALL VISITS SUBSEQUENT TO BASELINE VISIT (TREATMENT VISIT 1/ DAY 1)", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The extracted SAP/protocol text has no readable statistical content: pages 1-90 are blank and pages 91-118 contain only questionnaire forms, so the primary analysis of the NPRS change endpoint cannot be found. S2 (no other documents; the registry description is silent on the model) and S3 (no registry references; web search found only a Phase 2 paper on a different trial) do not resolve it. Coded EXCLUDE as an unreadable document; NO_METHODS would be the alternative if unreadable extraction is not treated as exclusion."
+}

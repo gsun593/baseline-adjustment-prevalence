@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03939533",
+  "endpoint_coded": "IgG Trough Levels From Baseline to End of Study (28 Weeks): mean change from baseline in total IgG trough levels (cohort 3 weekly to every-other-week; cohorts 1 and 2 weekly)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Primary estimand is not a randomized between-arm comparison: open-label, non-controlled cohort study; the change endpoint is analyzed descriptively per cohort and tested confirmatorily only as a within-patient paired t-test in Cohort 3.",
+  "evidence": [
+    {"page": 7, "quote": "Study SCGAM-06 is designed as a prospective, open-label, non-controlled, 3-arm, multicenter, phase 3", "file": "sap.txt"},
+    {"page": 10, "quote": "The co-primary endpoints will be analyzed descriptively, and no formal sample size calculation was", "file": "sap.txt"},
+    {"page": 10, "quote": "This one-sided hypothesis will be tested by a paired t-test atuthe alpha=2.5% level of significance.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The study is an open-label, non-controlled 3-cohort study with no randomized comparison between arms. The primary IgG trough change is summarized descriptively by cohort and tested only within patients (paired t-test of every-other-week vs weekly trough in Cohort 3). There is no randomized between-arm estimand, so the trial is EXCLUDE under §4."
+}

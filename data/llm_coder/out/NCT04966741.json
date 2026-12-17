@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04966741",
+  "endpoint_coded": "Mean Percent Change From Baseline in BMI to Week 52",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Single-arm open-label study: the primary estimand is within-group percent change in BMI, not a randomized between-arm comparison.",
+  "evidence": [
+    {"page": 6, "quote": "This is a Phase 3 multi-center, open-label study of setmelanotide in pediatric patients", "file": "sap.txt"},
+    {"page": 20, "quote": "For the analysis of Mean percent change in BMI from baseline, percent changes in BMI from baseline over time will be summarized using descriptive statistics.", "file": "sap.txt"},
+    {"page": 20, "quote": "A 2-sided 95% CI with Student’s t-distribution will be provided for Mean percent change in BMI from baseline.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP describes a single-arm, open-label study of setmelanotide with no control group. The primary endpoint (mean percent change in BMI to Week 52) is analyzed as a within-group mean with a t-based 95% CI, so there is no randomized between-arm estimand. Coded EXCLUDE per §4 from the SAP alone (S1)."
+}

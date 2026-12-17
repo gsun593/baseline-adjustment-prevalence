@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03011450",
+  "endpoint_coded": "Percent Change in Fasting TG From Baseline to Week 12",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 45, "file": "sap.txt", "quote": "A nonparametric approach will be used as the primary analysis for the primary efficacy endpoint. As an extension to the Wilcoxon rank-sum test, the Hodges-Lehmann method will be used to estimate the median difference and its corresponding 95% CI for percent changes between K-877 0.2 mg and placebo."},
+    {"page": 45, "file": "sap.txt", "quote": "proc npar1way hl alpha=.05;\nclass TRT01PN;\nvar PCHG;\nrun;"},
+    {"page": 46, "file": "sap.txt", "quote": "After the multiple imputation step, each imputed dataset will be analyzed by nonparametric Hodges-Lehmann method."}
+  ],
+  "confidence": "high",
+  "rationale": "In the latest SAP (v2.0, 21 June 2019), the primary analysis of Week 12 percent change in fasting TG is a Hodges-Lehmann/Wilcoxon rank-sum comparison (PROC NPAR1WAY with only treatment as class variable) with no covariates. Baseline TG enters only the pattern-mixture multiple-imputation model, which per §5 does not count; the baseline-adjusted ANCOVA applies only to other secondary/exploratory endpoints. Decided from the SAP alone (S1)."
+}

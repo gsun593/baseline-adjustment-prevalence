@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03445650",
+  "endpoint_coded": "Change from baseline in VIIS Scaling Score (investigator-assessed) in ADX-102 treated patients, Week 1 through Week 24",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The primary estimand is not a randomized between-arm comparison: the primary MMRM is fit only in drug-treated subjects (vehicle excluded) and tests the within-group change from baseline at Visit 8.",
+  "evidence": [
+    {"page": 33, "quote": "The within-group change from baseline will be the primary focus of interest in the primary analysis.", "file": "sap.txt"},
+    {"page": 34, "quote": "A Mixed Model Repeated Measures (MMRM) model will be used to perform the primary analysis of the VIIS scaling score in drug-treated subjects (not vehicle-treated subjects).", "file": "sap.txt"},
+    {"page": 34, "quote": "The primary endpoint will be deemed to have been met if the Visit 8 (week 24) term is significant, and the term coefficient is negative.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary and the SAP primary analysis concern within-group change in ADX-102 treated patients only; the MMRM excludes vehicle subjects and tests the Visit 8 term against zero. With no randomized between-arm estimand for the primary, the trial is out of scope under the EXCLUDE rule (even though baseline would enter as a conditional covariate 'if useful')."
+}

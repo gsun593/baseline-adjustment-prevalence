@@ -1,0 +1,30 @@
+{
+  "nct": "NCT03952806",
+  "endpoint_coded": "Change From Baseline in the Modified UMSARS Score at Week 48",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "file": "other_docs/Prot_000.txt",
+      "page": 96,
+      "quote": "M o d el f or R e p e at e d M e as ur es ( M M R M) t h at will i n cl u d e fi x e d eff e ct f a ct ors f or tr e at m e nt"
+    },
+    {
+      "file": "other_docs/Prot_000.txt",
+      "page": 96,
+      "quote": "c o u ntr y), visit, a n d t h e tr e at m e nt gr o u p b y visit i nt er a cti o n. B as eli n e m o difi e d U M S A R S s c or e"
+    },
+    {
+      "file": "other_docs/Prot_000.txt",
+      "page": 96,
+      "quote": "will e nt er t h e m o d el as a c o v ari at e, a n d s u bj e ct will b e a r a n d o m eff e ct."
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The posted SAP text is blank/redacted (no visible content), so per S2 the protocol (V07) statistical section was used. Its primary analysis of change from baseline in modified UMSARS at Week 48 is an MMRM with treatment, strata, visit and treatment-by-visit, and states that baseline modified UMSARS score enters the model as a covariate. Baseline of the same outcome is a continuous covariate, so ADJ."
+}

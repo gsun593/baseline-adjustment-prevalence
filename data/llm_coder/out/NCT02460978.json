@@ -1,0 +1,30 @@
+{
+  "nct": "NCT02460978",
+  "endpoint_coded": "Adjusted Mean Change From Baseline in HbA1c at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 39,
+      "file": "sap.txt",
+      "quote": "WUHDWPHQW\u0011\u0003\u00037KH\u0003SULPDU\\\u0003DQDO\\VLV\u0003RI\u0003WKH\u0003FKDQJH\u0003LQ\u0003+E$\u0014F\u0003IURP\u0003EDVHOLQH\u0003 WR\u0003 :HHN\u0003 \u0015\u0017\u0003ZLOO\u0003EH\u0003"
+    },
+    {
+      "page": 31,
+      "file": "sap.txt",
+      "quote": "IDFWRUV \u0003DQG\u0003WUHDWPHQW\u0010E\\\u0010ZHHN\u0003LQWHUDFWLRQ\u000f\u0003DV\u0003ZHOO\u0003DV\u0003WKH\u0003FRQWLQXRXV\u0003IL[HG\u0003FRYDULDWHV\u0003RI\u0003"
+    },
+    {
+      "page": 31,
+      "file": "sap.txt",
+      "quote": "EDVHOLQH\u0003PHDVXUHPHQW\u0003DQG\u0003EDVHOLQH\u0003PHDVXUHPHQW\u0010E\\\u0010ZHHN\u0003LQWHUDFWLRQ\u0011\u0003)RU\u0003SDUDPHWHUV\u0003"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "The SAP text is font-encoded (each character shifted by a constant offset), so the quotes are copied verbatim in that encoding. Decoded, SAP section 'Primary efficacy analysis' (p.39) states the primary analysis of change in HbA1c from baseline to Week 24 is a longitudinal repeated measures analysis (direct likelihood) per section on p.31, whose preferred model includes treatment, week, stratification factors, treatment-by-week, 'as well as the continuous fixed covariates of baseline measurement and baseline measurement by week interaction'. Baseline HbA1c is a continuous covariate in the primary MMRM, so ADJ under S1."
+}

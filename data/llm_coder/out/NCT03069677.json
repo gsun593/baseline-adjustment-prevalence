@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03069677",
+  "endpoint_coded": "Change in STAI-6 Scores From Post to Pre.",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 11, "file": "sap.txt", "quote": "Repeated measurements (STAI-6 scores) will be analyzed by using the t-test or Mann-Whitney U-test as appropriate."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 6.2.2 (Analysis of Primary Outcome of Interest) specifies the t-test or Mann-Whitney U-test for STAI-6 scores. Neither test uses the baseline score as a covariate, so this is UNADJ under S1, and no covariate adjustment is mentioned anywhere."
+}

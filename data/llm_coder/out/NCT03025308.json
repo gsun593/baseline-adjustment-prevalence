@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03025308",
+  "endpoint_coded": "Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP) at Week 312 (first listed change endpoint)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 51, "file": "sap.txt", "quote": "Descriptive statistics will be provided by treatment group for body weight, BMI and vital signs\n(systolic and diastolic blood pressures [mmHg], pulse [beats/min], respiration [breaths/min]) as\nfollows:"},
+    {"page": 51, "file": "sap.txt", "quote": "In the case of multiple values in an analysis window, data will be selected for analysis as\ndescribed in Section 3.6.3. No formal statistical testing is planned."}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary endpoints are vital-sign changes from LTE baseline, analyzed in SAP Section 7.3 (Body Weight and Vital Signs). The SAP plans only descriptive statistics by treatment group (baseline, postbaseline values, change) and states no formal statistical testing is planned, so there is no between-arm test or estimate. The MMRM adjusting for baseline applies only to efficacy endpoints, not this endpoint; decided from the SAP alone (S1)."
+}

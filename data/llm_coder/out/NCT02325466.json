@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02325466",
+  "endpoint_coded": "Mean Change in Low Shear Blood Viscosity (aspirin-ticagrelor and ticagrelor monotherapy vs aspirin; baseline, week 16)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 31, "file": "sap.txt", "quote": "The data will be analyzed within the crossover design framework using repeated measures"},
+    {"page": 31, "file": "sap.txt", "quote": "ANOVA. The analyses of treatment effect, period effect, and sequence effect will be"},
+    {"page": 31, "file": "sap.txt", "quote": "0.025 will be used for both contrasts. The above contrasts shall act effectively as a paired ttest on the dependent variable blood viscosity."}
+  ],
+  "confidence": "medium",
+  "rationale": "This is a 3-period crossover; the primary analysis is a repeated-measures ANOVA (proc mixed) with treatment, period and sequence effects, using contrasts of each ticagrelor regimen vs aspirin that act as a paired t-test on blood viscosity, with no baseline viscosity covariate. Under S1 this is UNADJ. Confidence is medium because the SAP analyses end-of-period levels while the registered endpoint is labelled a change, so EXCLUDE (crossover comparing period-end levels) is a possible alternative."
+}

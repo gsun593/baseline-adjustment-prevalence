@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03526874",
+  "endpoint_coded": "Mean Change in Pain Intensity Scores Measured by the Numeric Analog Scale (NRS), pre-injection to 30 minutes post-injection (lidocaine vs saline)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 27, "quote": "T h e pri m ar y a n al ysis will b e b as e d o n a n i nt e nti o n t o tr e at a p pr o a c h . F or O bj e cti v e 1 t his"},
+    {"file": "sap.txt", "page": 27, "quote": "i nj e cti o n gr o u ps will b e c o m p ar e d usi n g a n i n d e p e n d e nt t -t est."}
+  ],
+  "confidence": "high",
+  "rationale": "Section 6.3.2 (Efficacy Analysis) specifies the primary analysis: the difference in mean change in pain score between the lidocaine and saline injection groups is compared with an independent t-test. Pre-injection pain is not entered as a covariate, so the code is UNADJ under S1 (t-test on the change score)."
+}

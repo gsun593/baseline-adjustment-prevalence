@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03717506",
+  "endpoint_coded": "Mean Percent Change from Baseline to Week 12 in inflammatory lesion counts (first listed co-primary)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 45, "file": "sap.txt", "quote": "For each of the co-primary endpoints (percent change from Baseline at Week 12 in the inflammatory lesion counts and in the non-inflammatory lesion counts), the 90% confidence interval of the ratio of the mean percent reduction in lesion counts between the"},
+    {"page": 46, "file": "sap.txt", "quote": "compared against VEH group at an alpha=0.05 (p<0.05) in the mITT population using last observation carried forward (LOCF) imputation using analysis of variance (ANOVA) with factor of treatment in the statistical model using original percent change values."},
+    {"page": 45, "file": "sap.txt", "quote": "Subject randomization will be stratified by the number of non-inflammatory lesions (≤70 / >70) present at the Baseline Visit in order to ensure balanced enrollment of subjects across the treatment groups by non-inflammatory lesion count."}
+  ],
+  "confidence": "medium",
+  "rationale": "The document (protocol v3.0 statistical section) specifies the primary equivalence test as a 90% CI for the ratio of mean percent reductions (test vs reference) and the superiority comparisons vs vehicle as an ANOVA with only a treatment factor on the raw percent change values. No baseline lesion count covariate appears in any primary model; the stratification by baseline non-inflammatory count is not entered into the model, and the ratio-of-means CI implies no covariate adjustment, so UNADJ under S1. Confidence is medium because the model behind the equivalence CI is not spelled out term by term."
+}

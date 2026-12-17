@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05357989",
+  "endpoint_coded": "Change From Baseline to Month 6 in MDS-UPDRS Part II (OFF-state)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "file": "sap.txt", "quote": "The primary endpoint will be analyzed via MMRM. The model will include treatment, timepoint,"},
+    {"page": 15, "file": "sap.txt", "quote": "treatment-by-timepoint interaction as the fixed effects and baseline as the covariate."},
+    {"page": 23, "file": "sap.txt", "quote": "Baseline value will be used as a covariate in the MMRM analyses for the primary efficacy endpoint"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline to Month 6 in MDS-UPDRS Part II is an MMRM with treatment, timepoint and treatment-by-timepoint as fixed effects and baseline as a covariate. The Adjustment for Covariates section confirms baseline value is a covariate in the primary MMRM. Coded ADJ from the SAP alone (S1)."
+}

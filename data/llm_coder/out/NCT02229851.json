@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02229851",
+  "endpoint_coded": "Change in Truncal Fat Percentage (Week 34)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 80, "file": "other_docs/Prot_000.txt", "quote": "For each of the complete data sets, the change from baseline to 34 weeks is analysed using an\nANCOVA model with treatment, GHD onset type, sex, region, DM and sex by region by DM\ninteraction as factors and the baseline truncal fat value as a covariate."},
+    {"page": 7, "file": "sap.txt", "quote": "The SAP describes in details\nthe updated planned analysis of the TRIM-AGHD based endpoints and the reason for the update of\nthe analysis and a detailed description of the planned analysis of supportive secondary endpoint\nbody weight."}
+  ],
+  "confidence": "medium",
+  "rationale": "The posted SAP (v2.0) only updates analyses of TRIM-AGHD and body weight and does not specify the primary model, so rule S2 sends us to the protocol. Protocol section 17.3 specifies the primary analysis as multiple imputation, with each completed dataset analysed by ANCOVA on change from baseline to Week 34 that includes baseline truncal fat as a covariate. Baseline enters as a continuous covariate, so the code is ADJ."
+}

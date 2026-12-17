@@ -1,0 +1,8 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10865488 (text retrieved via NCBI BioC PMC OA API: https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC10865488/unicode)
+Mohs et al., Alzheimer's & Dementia: TRCI 2024. Matched to this trial: Introduction states "(NCT03486938)".
+
+[Introduction]
+Here, we report the results of a randomized, double‐blind, placebo‐controlled, phase 2b trial of patients with MCI due to AD (NCT03486938).
+
+[Methods, Statistical analysis]
+To estimate the average treatment effect, we used a targeted minimum loss‐based estimator (TMLE). This estimator is similar to commonly used methods including analysis of covariance (ANCOVA) in that it adjusts for chance imbalances in prespecified baseline variables between study arms to improve precision, and it has potential to better account for missing outcome data by a combination of regression modeling and inverse propensity score weighting. The prespecified baseline variables that were adjusted for by this estimator are: CDR‐SB score, APOE‐4 (carrier or noncarrier), Trail Making Test part A (number of errors), and Trail Making Test part B (number of errors). Also, study arm assignment and CDR‐SB change score at 26 and 52 weeks were used in the aforementioned regression and inverse propensity score models in order to account for participant dropout that may differ by study arm and by CDR‐SB progression during the study. The entire estimation procedure was prespecified in the statistical analysis plan, included in the Supplemental Materials.

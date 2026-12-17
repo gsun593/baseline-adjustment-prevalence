@@ -1,0 +1,5 @@
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11562754/fullTextXML
+(Miller A et al. Pain. 2024;165(12):2762-2773. PMID 38875121, PMC11562754; registry-linked DERIVED reference; full text retrieved via Europe PMC full-text XML, tags stripped, HTML entities unescaped.)
+
+Section 2.5. Statistical analysis plan:
+The prespecified primary and secondary end points were analyzed using a restricted maximum likelihood–based mixed model for repeated measures with fixed effects for treatment (SP-102 or placebo), week, site, Pain Catastrophizing Scale group (<30 or ≥30), baseline averaged daily leg pain score, and treatment-by-week interaction. Study week was included in the model as a categorical variable (weeks 1 through 4) along with the treatment-by-week interaction. The unstructured covariance was used for the analysis. The primary comparison used a linear contrast of the least squares (LS) means comparing the mean weekly mean scores up to week 4 (average of weeks 1, 2, 3, and 4 change from baseline LS means estimated from the model).

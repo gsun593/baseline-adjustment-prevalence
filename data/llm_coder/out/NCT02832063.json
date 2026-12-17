@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02832063",
+  "endpoint_coded": "Change in Inflammatory and Non-inflammatory Lesion Count at 12 weeks (SAP primary: reduction in inflammatory lesion count at week 12)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "For primary efficacy variables (all at week 12) Reduction in inflammatory lesion count and IGA\nSuccess will be analyzed using ANCOVA controlling for Site and Baseline."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 13.1 specifies the primary analysis of the week-12 reduction in inflammatory lesion count as ANCOVA controlling for site and baseline. Baseline lesion count enters as a covariate, so the code is ADJ under rule S1 (SAP unambiguous)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02709655",
+  "endpoint_coded": "Change From Baseline in Children Depression Rating Scale - Revised (CDRS-R) Total Score at Week 8 of Phase B",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 19, "quote": "approach with freely varying mean and covariance structure and with country, treatment"},
+    {"file": "sap.txt", "page": 19, "quote": "factors and Baseline B CDRS-R total score as a continuous covariate, the treatment-by-week"},
+    {"file": "sap.txt", "page": 53, "quote": "model CHG = COUNTRY TRT02P*NOMWEEK BASE*NOMWEEK /s ddfm=kr;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 10.4.1 specifies the primary analysis of change from Baseline B in CDRS-R total score as an MMRM with country, treatment, week, treatment-by-week, Baseline B CDRS-R total score as a continuous covariate and baseline-by-week interaction. The Appendix IV SAS code confirms BASE*NOMWEEK in the MODEL statement. Baseline of the outcome is a continuous covariate, so ADJ under S1."
+}

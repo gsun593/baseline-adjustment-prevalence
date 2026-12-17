@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03946111",
+  "endpoint_coded": "Change in Binge-Eating Frequency (EDE interview), from baseline interview at study enrollment to 3 months after the 12-week treatment (NB vs placebo among Stage 1 LDX non-responders)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "In models for each outcome, we will include fixed effects of time, treatment, and interaction between time and treatment, and random subject-level effects."},
+    {"page": 29, "file": "sap.txt", "quote": "Among Non-responders to Stage 1 treatments with LDX, Explore the effectiveness of switching to an alternative medication (NB versus placebo). Primary outcomes will be reducing binge-eating and reducing weight"},
+    {"page": 29, "file": "sap.txt", "quote": "We will use similar analyses to Primary Aim 1: mixed models for the continuous outcome variables and logistic regression for categorical (remission) variable."}
+  ],
+  "confidence": "medium",
+  "rationale": "For the non-responder NB vs placebo comparison (this registration), the protocol/SAP specifies mixed models for continuous outcomes following the overall strategy, which lists fixed effects of time, treatment, and time x treatment plus random subject effects. There is a treatment main effect and no baseline covariate, so baseline enters only as a time level (UNADJ). Confidence is medium because the NB-arm analysis is described by reference to the overall strategy rather than with an explicit term list."
+}

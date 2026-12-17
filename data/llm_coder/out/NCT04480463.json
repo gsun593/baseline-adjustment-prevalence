@@ -1,0 +1,25 @@
+{
+  "nct": "NCT04480463",
+  "endpoint_coded": "Change From Baseline in BCVA (ETDRS letters score or 2702 charts), Baseline to Week 8",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 30,
+      "file": "sap.txt",
+      "quote": "include the change from baseline as the dependent variable; treatment, visit and visit-by-treatment"
+    },
+    {
+      "page": 30,
+      "file": "sap.txt",
+      "quote": "as fixed effects, and baseline BCVA as a covariate. An unstructured covariance matrix will be"
+    }
+  ],
+  "confidence": "high",
+  "rationale": "SAP v2 section 8.2.1 specifies the primary analysis as an MMRM on change from baseline in BCVA (Weeks 4 and 8) with treatment, visit and visit-by-treatment as fixed effects. Baseline BCVA is explicitly included as a covariate, so the code is ADJ from the SAP alone (S1)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04077437",
+  "endpoint_coded": "Change From Baseline to Primary Endpoint in CAPS-5 Total Severity Score (Baseline to 18 weeks post baseline, Visit 19)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "Covariates included in the MMRM\nmodel are treatment, visit by treatment interaction, baseline CAPS-5 Total Severity\nScore, a binary variable indicating dissociative subtype at Baseline, and investigative site."},
+    {"page": 18, "file": "sap.txt", "quote": "model CAPS = X T X*T Baseline_CAPS DS Site / s DDFM=SATTERTH ;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (SAP v3 section 8.8.1) is an MMRM on change from baseline in CAPS-5 total severity at Visits 8, 13 and 19, comparing arms at Visit 19. Baseline CAPS-5 Total Severity Score is a continuous covariate (Baseline_CAPS in the MODEL statement, not in CLASS). Decided from the SAP alone (S1)."
+}

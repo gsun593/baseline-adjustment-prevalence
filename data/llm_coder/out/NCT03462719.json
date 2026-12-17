@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03462719",
+  "endpoint_coded": "Progression Free Survival (PFS) [time frame: Up to 2 years 10 months]",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary endpoint is progression-free survival, a time-to-event outcome (the 'change' wording only refers to progression criteria relative to baseline/nadir), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "The primary efficacy endpoint of this study is PFS. The null statistical hypothesis is that there is\nno difference in PFS between Ibr+Ven and Clb+Ob as first-line treatment for CLL/SLL subjects:"},
+    {"page": 19, "file": "sap.txt", "quote": "A stratified Cox regression model with study intervention as the sole explanatory variable\nwill be performed, with stratification factors of IGHV gene mutational status and presence\nof del11q."}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary outcome is PFS, analysed with a stratified log-rank test and stratified Cox model. It is time-to-event, picked up only because the progression definition mentions increases from baseline, so it is out of scope under the EXCLUDE rule for time-to-event outcomes."
+}

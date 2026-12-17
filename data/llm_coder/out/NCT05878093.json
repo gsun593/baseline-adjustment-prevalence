@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05878093",
+  "endpoint_coded": "Change From Baseline in Nasal Polyps Score at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "Model with study intervention and screening blood eosinophil\ncount strata, and baseline measurement as covariates will be used."},
+    {"page": 13, "file": "sap.txt", "quote": "analyzed by fitting an ANCOVA model with the baseline covariate and factor for study\nintervention and screening blood eosinophil count strata."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 3.2.2 / Table 2) of change from baseline in NPS at Week 24 is an ANCOVA on each multiply-imputed dataset with study intervention, screening eosinophil strata, and baseline NPS as covariates. Baseline of the outcome enters as a continuous covariate, so ADJ under S1."
+}

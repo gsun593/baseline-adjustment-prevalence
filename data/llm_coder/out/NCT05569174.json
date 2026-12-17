@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05569174",
+  "endpoint_coded": "Change From Baseline in the Western Ontario Rotator Cuff (WORC) Patient Reported Outcome (PRO) Percentage Score at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 18, "file": "sap.txt", "quote": "Between-treatment differences in the change from Baseline in WORC percentage"},
+    {"page": 18, "file": "sap.txt", "quote": "as factors, and Baseline WORC percentage score as continuous covariate. Treatment group by"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP 2.5.2) is an MMRM on change from baseline in WORC percentage score with treatment, visit and treatment-by-visit as factors and baseline WORC percentage score as a continuous covariate. Baseline of the outcome is an explicit covariate, so ADJ under S1."
+}

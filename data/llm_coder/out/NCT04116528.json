@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04116528",
+  "endpoint_coded": "Change in Scale for Suicidal Ideation (SSI) total scores (Day 1 to Day 31)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 27, "file": "sap.txt", "quote": "Repeated measurements of the SSI will be compared across treatment groups using a linear\nmixed-effects model. The mixed model makes use of all available SSI scores across the study timepoints\nto estimate group differences in means. The model will include fixed effects of treatment group, time, time\nby treatment group interaction, and a random effect of participant intercept."},
+    {"page": 27, "file": "sap.txt", "quote": "The result of the hypothesis test for efficacy of Ketamine followed by Buprenorphine will be\ndetermined by the statistical significance of the treatment by time interaction (two-sided alpha=.05)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis in the Statistical Considerations section (p.26-27) is a linear mixed model on repeated SSI scores with fixed effects for treatment group, time and treatment x time plus a random participant intercept; baseline enters only as a time point and no baseline covariate is listed, which is UNADJ under S1 (matches the worked example). Confidence is medium because the SPSS syntax lists /FIXED time time*treatment (no treatment main effect), and the earlier objectives table (p.14) says the model 'will include Day 3 score as well'; that Day 3 score is post-ketamine, not the Day 1 baseline of the registered endpoint. The detailed analysis section was taken as controlling."
+}

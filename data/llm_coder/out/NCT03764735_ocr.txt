@@ -1,0 +1,12 @@
+https://cdn.clinicaltrials.gov/large-docs/35/NCT03764735/Prot_SAP_000.pdf
+NOTE: Not a publication. Pages 42-46 of the posted protocol are image-only (empty in sap.txt). Text below is tesseract OCR of PDF page 46 (Section 10.4.5 continued), copied as OCR output; covariate list appears blacked out/not visible.
+
+The primary efficacy endpoints will be analyzed using an analysis of
+covariance (ANCOVA) model.
+
+adjusted least squares means and their standard errors (SEs) will be
+presented along with their two-sided 95% confidence intervals (CIs) for
+each treatment group and the difference between the active treatment
+group and the placebo treatment group. In addition, a two-sample t-test
+and Wilcoxon rank sum test will be used to compare the active and
+placebo groups in the change from baseline at Visit 5 a.

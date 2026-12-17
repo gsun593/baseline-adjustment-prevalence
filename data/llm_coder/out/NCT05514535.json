@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05514535",
+  "endpoint_coded": "Change in HbA1c from baseline (week 0) to end of treatment (week 40) [Noninferiority]",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "The 500 complete datasets will be analysed using an ANCOVA with randomised treatment, SGLT-2\ninhibitor use (Y/N) and region as factors and baseline HbA1c as a covariate."},
+    {"page": 22, "file": "sap.txt", "quote": "The primary estimand, presented in Section 1.1.1.1, will be estimated based on the FAS and DPS1."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's main analytical approach for the primary estimand (change from baseline to week 40 in HbA1c) is an ANCOVA on multiply imputed datasets with treatment, SGLT-2 inhibitor use and region as factors and baseline HbA1c as a covariate. Baseline of the outcome enters as a continuous covariate, so ADJ under S1; the MI wrapper does not affect the classification."
+}

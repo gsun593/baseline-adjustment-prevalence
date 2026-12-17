@@ -1,0 +1,17 @@
+{
+  "nct": "NCT01642901",
+  "endpoint_coded": "Change in Areal Bone Mineral Density at Hip: percent change in aBMD by DXA at 4 months compared to baseline (first listed change primary)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 17, "file": "sap.txt", "quote": "a percent change from baseline ([baseline BMD –\nfollow-up BMD]/baseline BMD) will be modeled using mixed effects linear regression. Fixed effects will\nbe included for treatment assignment, time, treatment by time interaction, and baseline BMD level."},
+    {"page": 17, "file": "sap.txt", "quote": "Within this regression model, we will estimate the difference between treatment groups at\n4 and 12 months and test for significance of this difference."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis for Specific Aim 1 (percent change in BMD at each site at 4 and 12 months) is a mixed effects linear regression. Baseline BMD level is an explicit fixed effect (continuous covariate) alongside treatment, time and treatment-by-time. Decided from the SAP alone (S1)."
+}

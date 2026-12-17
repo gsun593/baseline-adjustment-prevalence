@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04436510",
+  "endpoint_coded": "Disease Progression as Assessed by the ALSFRS-R-Slope: change in ALSFRS-R total score, baseline to 24 weeks (Bayesian repeated measures model accounting for mortality)",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "publication_web_search",
+  "publication": "https://cdn.clinicaltrials.gov/large-docs/83/NCT04297683/Prot_000.pdf (HEALEY Master Protocol v6.0, Section 11.2.2; supported by registry-linked PMID 40067754)",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 5, "quote": "Revision of Section 6.5.2 Repeated-measures Model to add a fixed term for treatment group (removing the shared-baseline assumption at the recommendation of the FDA)"},
+    {"file": "publication", "page": "Section 11.2.2 Primary Efficacy Analysis", "quote": "The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R for placebo participants and a proportional slowing in the rate of progression for active treatment participants at each time point."},
+    {"file": "publication", "page": "Section 11.2.2 Primary Efficacy Analysis", "quote": "The model incorporates participant-level random effects in the baseline value of the ALSFRS-R (intercept) and in the rate of progression (slope); covariate effects to account for covariate-"}
+  ],
+  "confidence": "medium",
+  "rationale": "The R-SAP's primary analysis is the Bayesian shared-parameter repeated-measures model, whose terms are only given by reference to the Master Protocol appendix; neither the R-SAP nor the RSA protocol lists them (the R-SAP notes that only the supportive MMRM had its shared-baseline assumption removed). The Master Protocol (found by web search, under S3) and the registry-linked JAMA Neurology paper describe a model where treatment enters only as a proportional slowing (DRR) of the placebo slope, with the baseline ALSFRS-R as a common intercept carrying participant random effects and no treatment main effect. That is a constrained/shared baseline, so the code is ADJ (shared_baseline); the other covariates (time since onset, pre-baseline slope, riluzole, edaravone) are not the outcome's baseline."
+}

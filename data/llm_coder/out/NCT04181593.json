@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04181593",
+  "endpoint_coded": "Tear Osmolarity: Mean change from baseline in tear osmolarity to Day 84 in the study eye",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 10, "file": "sap.txt", "quote": "The primary analysis will use a statistical model that adjusts for trial center as well as the prerandomization value of the efficacy variable."},
+    {"page": 11, "file": "sap.txt", "quote": "Each of these output datasets will be analyzed using the statistical model that adjusts for trial center as well as the pre-randomization value of"},
+    {"page": 45, "file": "other_docs/Prot_000.txt", "quote": "Statistical significance for the comparison of means will utilize an analysis of covariance using treatment, center, and baseline values as covariates."}
+  ],
+  "confidence": "medium",
+  "rationale": "SAP Section 7.3 states the primary analysis model adjusts for center and the pre-randomization value of the efficacy variable, and Section 7.4 repeats this for the multiply-imputed primary analysis; the written Model (1) equation in Section 9 lists only center and treatment, an internal inconsistency. The explicit primary-analysis statements (corroborated by the protocol's ANCOVA with baseline values as covariates) indicate baseline is a covariate, so ADJ; confidence is medium because of the omitted term in the formula."
+}

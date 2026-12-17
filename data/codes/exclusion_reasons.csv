@@ -1,0 +1,12 @@
+nct,label,exclusion_reason,source,date
+NCT02585843,A12,"The SAP's title describes the trial as a pilot study, not a Phase 3 trial.",author,2026-12-17
+NCT03439254,A18,Open-label extension study.,author,2026-12-17
+NCT02688985,A53,"All arms receive open-label ocrelizumab; randomization only sets the timing of the second lumbar puncture, so there is no randomized comparison of the change.",author,2026-12-17
+NCT04144413,A56,Not randomized.,author,2026-12-17
+NCT03946111,A57,"Three participants; no between-arm test is possible, adjusted or not.",author,2026-12-17
+NCT04499924,A69,"The SAP covers only the single-arm Phase 2 stage; enrollment closed before the randomized Phase 3 stage, so there is no randomized comparison.",author (wording from the LLM coder's rationale),2026-12-17
+NCT03870880,A87,Open-label extension study.,author,2026-12-17
+NCT03842969,A109,Open-label extension study.,author,2026-12-17
+NCT03025308,A231,Open-label extension study.,author,2026-12-17
+NCT04051463,A267,"The results publication describes the trial as a pilot study, not a Phase 3 trial.",author,2026-12-17
+NCT02543944,B115,The primary endpoint is binary.,author,2026-12-17

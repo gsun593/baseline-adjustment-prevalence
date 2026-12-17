@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03448419",
+  "endpoint_coded": "Change From Baseline to Week 12 in Exercise Capacity as Measured by the 6-Minutes-Walking-Test (6MWT) Distance",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "the change from baseline to week 12 in distance walked in 6 minutes will be evaluated using a normal approximation of the Wilcoxon rank test using the randomised set."},
+    {"page": 33, "file": "sap.txt", "quote": "For estimation of effect, non-parametric Hodges-Lehmann estimate for the median difference will be used."},
+    {"page": 34, "file": "sap.txt", "quote": "If the mean difference between the treatment groups in 6MWTD is above 15m at baseline, the primary analysis will be repeated, but using the ranks of the residuals from the following linear regression model"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 7.4.1 specifies the primary analysis of change in 6MWTD as a Wilcoxon rank test on the change score with a Hodges-Lehmann estimate, with no baseline covariate. The MMRM with baseline-by-visit and the baseline-residual rank analysis (triggered only if baseline imbalance exceeds 15 m) are sensitivity analyses and are ignored. Decided by S1 (SAP alone)."
+}

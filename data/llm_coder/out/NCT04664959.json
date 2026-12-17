@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04664959",
+  "endpoint_coded": "Percent Change From Baseline in Lumbar Spine BMD at Month 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 23, "file": "sap.txt", "quote": "the primary efficacy analysis will be\nperformed for the PPS using an analysis of covariance (ANCOVA) with the baseline value of lumbar\nspine BMD as a covariate and treatment group as a factor."},
+    {"page": 23, "file": "sap.txt", "quote": "For the US FDA submission, the primary efficacy analysis will be performed for the FAS using an\nANCOVA with the baseline value of lumbar spine BMD as a covariate and treatment group as a\nfactor."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 7.1.1 specifies the primary analysis of percent change from baseline in lumbar spine BMD at Month 12 as an ANCOVA (PPS for EMA/MFDS, FAS for FDA) with baseline lumbar spine BMD as a covariate and treatment as a factor. Baseline of the outcome enters as a continuous covariate, so ADJ under rule S1."
+}

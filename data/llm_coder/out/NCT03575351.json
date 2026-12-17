@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03575351",
+  "endpoint_coded": "Event-free Survival (EFS) Per Independent Review Committee (IRC)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary endpoint is event-free survival, a time-to-event outcome (time from randomization to death, PD, failure to achieve CR/PR by 9 weeks, or new therapy), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 101, "quote": "The primary endpoint is EFS, defined as the time from randomization to death due to any cause,", "file": "sap.txt"},
+    {"page": 101, "quote": "Event-free survival will be analyzed with a stratified Cox-PH model if the proportional hazards assumption hold (unstratified Cox-PH model as supportive analysis).", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary endpoint is EFS, a time-to-event outcome analyzed with a stratified Cox-PH model with treatment as the only covariate. It is not a continuous change from baseline, so it is out of scope under the EXCLUDE rule for time-to-event endpoints."
+}

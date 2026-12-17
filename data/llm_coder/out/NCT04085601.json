@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04085601",
+  "endpoint_coded": "Change From Baseline in Lactate Dehydrogenase (LDH) Concentration At Week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 28, "file": "sap.txt", "quote": "of covariance (ANCOVA) with CFB for LDH level at Week 26 as the response\nvariable and with treatment as fixed effect, adjusted for baseline LDH level and\nstratification factor using PROC GLM or PROC MIXED of SAS."},
+    {"page": 65, "file": "sap.txt", "quote": "Model Chg = base arm StraGrp1N / solution;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP v3.0 Section 6.2.2 specifies the primary analysis of the second co-primary endpoint (change from baseline in LDH at Week 26) as an ANCOVA on multiply imputed data with treatment as fixed effect, adjusted for baseline LDH and the stratification factor. The sample SAS code confirms base is a continuous covariate (in MODEL, not CLASS). Decided from the SAP alone (S1)."
+}

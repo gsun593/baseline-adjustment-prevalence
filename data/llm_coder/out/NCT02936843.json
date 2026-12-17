@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02936843",
+  "endpoint_coded": "Change from baseline to 12 months in intraepidermal nerve fiber density (IENFD) at the distal thigh",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "The primary outcome is change from baseline to 12 months in IENFD at the distal thigh. A"},
+    {"page": 33, "file": "sap.txt", "quote": "general linear model will be fitted to the change in IENFD score with factors for treatment group,"},
+    {"page": 33, "file": "sap.txt", "quote": "baseline HbA1c (≤8.0% or >8.0%), and baseline IEFND as fixed covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (Section 10.2, Analysis of Primary Outcome) is a general linear model on change in distal-thigh IENFD with treatment group, baseline HbA1c stratum, and baseline IENFD as fixed covariates. Baseline of the outcome enters as a covariate, so ADJ under S1 from the SAP alone."
+}

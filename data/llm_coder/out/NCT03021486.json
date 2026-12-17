@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03021486",
+  "endpoint_coded": "Change in Richmond Agitation Sedation Score (RASS) (0-24h)",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The pre-specified primary objective and analysis are within-arm (change in RASS over 24 h estimated separately in each treatment arm); the between-arm comparison is only a secondary objective, so the primary estimand is not a randomized between-arm comparison.",
+  "evidence": [
+    {"page": 2, "file": "sap.txt", "quote": "Primary objective: Assess the within-arm effect of haloperidol dose escalation, rotation to\nchlorpromazine, and combination therapy on agitation intensity (Richmond Agitation Sedation Scale\n[RASS]) over 24 hours"},
+    {"page": 12, "file": "sap.txt", "quote": "D.2.1. Primary objective. We will perform a 1-way, repeated-measures ANOVA for each\ntreatment arm by fitting a linear mixed-effects model to the RASS scores over time, separately for\neach treatment group."},
+    {"page": 12, "file": "sap.txt", "quote": "D.2.3. Secondary objective #2. We will estimate the effect size between treatment arms by\nadding treatment as a between-subject factor in a linear mixed effects model."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's primary analysis is a one-way repeated-measures ANOVA (linear mixed model) of RASS over time fitted separately within each treatment arm, i.e. a within-arm estimand with no between-arm comparison. The between-arm effect size is explicitly a secondary objective (treatment added as a between-subject factor, no baseline covariate stated), which per §2 is ignored. Coded EXCLUDE because the primary estimand is not a randomized between-arm comparison (S1, SAP alone)."
+}

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAP coder: baseline adjustment</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --ink:#1d1d1b; --mute:#6b6b66; --line:#e2e1dc; --accent:#2f5d8a;
+          --adj:#2e7d4f; --unadj:#b5442f; --unclear:#a07a12; --nom:#6b5aa6; --exc:#7a7a7a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg);
+         display:grid; grid-template-columns:270px 1fr 380px; height:100vh; }
+  aside, main, section { overflow:auto; }
+  aside { border-right:1px solid var(--line); background:var(--panel); display:flex; flex-direction:column; }
+  .side-head { padding:12px; border-bottom:1px solid var(--line); }
+  .side-head h1 { font-size:15px; margin:0 0 8px; }
+  .side-head label { display:block; font-size:12px; color:var(--mute); margin-top:6px; }
+  .side-head select, .side-head input[type=text] { width:100%; padding:4px 6px; font:inherit; border:1px solid var(--line); border-radius:4px; }
+  .progress { height:6px; background:var(--line); border-radius:3px; margin-top:8px; overflow:hidden; }
+  .progress > div { height:100%; background:var(--accent); }
+  .stat { font-size:12px; color:var(--mute); margin-top:4px; }
+  #list { list-style:none; margin:0; padding:0; overflow:auto; flex:1; }
+  #list li { padding:6px 12px; border-bottom:1px solid var(--line); cursor:pointer; display:flex; gap:8px; align-items:center; font-size:13px; }
+  #list li:hover { background:#f0efea; } #list li.active { background:#e6edf5; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--line); flex:none; }
+  .ADJ{background:var(--adj)} .UNADJ{background:var(--unadj)} .UNCLEAR{background:var(--unclear)} .NO_METHODS{background:var(--nom)} .DESCRIPTIVE{background:#3f8f9a} .EXCLUDE{background:var(--exc)}
+  .tag { font-size:11px; padding:1px 6px; border-radius:10px; background:#eceae4; color:var(--mute); white-space:nowrap; }
+  main { padding:18px 24px 60px; }
+  main h2 { font-size:18px; margin:0 0 4px; }
+  .meta { color:var(--mute); font-size:13px; margin-bottom:12px; }
+  .meta a { color:var(--accent); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:12px 14px; margin:12px 0; }
+  .card h3 { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:0 0 8px; }
+  .endpoint { white-space:pre-wrap; }
+  .quote { border-left:3px solid var(--accent); padding:6px 10px; margin:10px 0; background:#fafaf8; }
+  .quote.unverified { border-left-color:var(--unadj); background:#fdf3f1; }
+  .quote .qhead { display:flex; gap:8px; align-items:center; font-size:12px; color:var(--mute); margin-bottom:4px; flex-wrap:wrap; }
+  .quote .qtext { white-space:pre-wrap; }
+  .quote.code .qtext { font-family:ui-monospace, Menlo, monospace; font-size:12px; }
+  .qhead a, .qhead button { font-size:12px; }
+  button.link { background:none; border:none; color:var(--accent); cursor:pointer; padding:0; font:inherit; font-size:12px; }
+  details summary { cursor:pointer; color:var(--mute); font-size:13px; }
+  section { border-left:1px solid var(--line); background:var(--panel); padding:16px; }
+  section h3 { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:14px 0 6px; }
+  .codes { display:grid; gap:6px; }
+  .codes label { display:flex; gap:8px; align-items:flex-start; border:1px solid var(--line); border-radius:5px; padding:6px 8px; cursor:pointer; }
+  .codes label.on { border-color:var(--accent); background:#eef3f8; }
+  .codes kbd { font-size:11px; border:1px solid var(--line); border-radius:3px; padding:0 4px; color:var(--mute); }
+  .codes small { display:block; color:var(--mute); font-size:12px; }
+  select.full, input.full, textarea.full { width:100%; font:inherit; padding:5px 7px; border:1px solid var(--line); border-radius:4px; }
+  textarea.full { min-height:70px; resize:vertical; }
+  .nav { display:flex; gap:8px; margin-top:14px; }
+  .nav button, .io button { flex:1; padding:7px; border:1px solid var(--line); border-radius:5px; background:#f3f2ee; cursor:pointer; font:inherit; }
+  .nav button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .io { display:flex; gap:6px; margin-top:18px; flex-wrap:wrap; }
+  .io button { font-size:12px; }
+  .saved { font-size:12px; color:var(--mute); height:16px; }
+  .warn { color:var(--unadj); font-size:12px; }
+  .help { font-size:12px; color:var(--mute); margin-top:16px; line-height:1.5; }
+</style>
+</head>
+<body>
+<aside>
+  <div class="side-head">
+    <h1>SAP coder</h1>
+    <label>Coder initials <input type="text" id="coder" placeholder="e.g. GS"></label>
+    <label>Block
+      <select id="fBlock"><option value="all">All blocks</option><option value="A_sap_only">A: Ph3/2-3, SAP only (no posted analysis)</option><option value="B_validation">B: Ph3/2-3, posted analysis (classifier validation, blind)</option></select></label>
+    <label>Show
+      <select id="fShow"><option value="main">Main sample</option><option value="all">Main + reserves</option><option value="uncoded">Uncoded (main)</option></select></label>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="stat" id="stat"></div>
+  </div>
+  <ul id="list"></ul>
+</aside>
+
+<main id="view"></main>
+
+<section>
+  <h3>Code (primary analysis, primary change endpoint)</h3>
+  <div class="codes" id="codes"></div>
+
+  <h3>How does baseline enter the model?</h3>
+  <select class="full" id="baseline">
+    <option value="">—</option>
+    <option>covariate</option>
+    <option>constrained time point (cLDA)</option>
+    <option>unconstrained time point (treatment×time)</option>
+    <option>not in model</option>
+    <option>not stated</option>
+    <option>n/a</option>
+  </select>
+
+  <h3>Pattern (tick all that apply)</h3>
+  <div id="flags" style="display:grid;gap:3px;font-size:13px">
+    <label><input type="checkbox" value="conditional_on_imbalance_test"> ANCOVA only if baseline imbalance test rejects</label>
+    <label><input type="checkbox" value="final_values_not_change"> Analyses final values, not change</label>
+    <label><input type="checkbox" value="baseline_cov_sensitivity_only"> Baseline covariate only in sensitivity analysis</label>
+    <label><input type="checkbox" value="writeup_example"> Good example for write-up</label>
+  </div>
+
+  <h3>Confidence</h3>
+  <select class="full" id="confidence"><option value="">—</option><option>sure</option><option>unsure</option></select>
+
+  <h3>Evidence (page + quote)</h3>
+  <input class="full" id="evPage" placeholder="PDF file / page">
+  <textarea class="full" id="evQuote" placeholder="Click 'use as evidence' on a passage, or paste"></textarea>
+
+  <h3>Notes</h3>
+  <textarea class="full" id="notes"></textarea>
+  <div class="saved" id="saved"></div>
+
+  <div class="nav">
+    <button id="prev">← Prev (k)</button>
+    <button id="next" class="primary">Next (j)</button>
+  </div>
+  <div class="io">
+    <button id="exportJson">Export JSON</button>
+    <button id="exportCsv">Export CSV</button>
+    <button id="importJson">Import JSON</button>
+    <input type="file" id="importFile" accept=".json" hidden>
+  </div>
+  <div class="help">
+    Keys: <b>1–6</b> code · <b>j/k</b> next/prev · <b>u</b> next uncoded. Everything autosaves in this browser
+    (per coder initials). Export JSON regularly and save it in <code>analysis/prevalence/data/codes/</code>.
+    <br>Source ladder: (1) SAP, alone if unambiguous; (2) if redacted/vague: other posted documents (protocol, other SAP versions), registry description; (3) if still unresolvable: publications, registry-linked first, then web search. Note the source. Conditional adjustment = UNADJ.<br>Rules: ADJ = baseline of the outcome is a covariate, or a constrained time point (cLDA).
+    UNADJ = no baseline covariate (t-test/Wilcoxon/ANOVA on change; treatment×time mixed model with
+    unconstrained baseline). UNCLEAR = SAP does not say. DESCRIPTIVE = endpoint only summarised, no between-arm test. Ignore power, secondary, safety, PK sections.
+    Replace EXCLUDEs with the next reserve in draw order.
+  </div>
+</section>
+
+<script src="coder_data.js"></script>
+<script src="codes_seed.js"></script>  <!-- optional: corrections written by 06_apply_corrections.py -->
+<script>
+const CODES = [
+  ["ADJ", "Adjusted", "baseline value of the outcome is a covariate, or cLDA"],
+  ["UNADJ", "Unadjusted", "no baseline covariate in the primary analysis"],
+  ["UNCLEAR", "Unclear", "SAP does not say how baseline enters"],
+  ["DESCRIPTIVE", "Descriptive only", "no between-arm test planned for this endpoint (e.g., safety labs)"],
+  ["NO_METHODS", "No methods", "document does not describe the primary analysis"],
+  ["EXCLUDE", "Exclude", "unreadable, wrong document, or endpoint not a change"],
+];
+const T = window.TRIALS || [];
+const $ = id => document.getElementById(id);
+let coder = localStorage.getItem("sapcoder:lastCoder") || "";
+let store = {}, visible = [], cur = 0;
+
+function key() { return "sapcoder:codes:" + (coder || "anon"); }
+function load() { store = JSON.parse(localStorage.getItem(key()) || "{}"); }
+function persist() {
+  localStorage.setItem(key(), JSON.stringify(store));
+  $("saved").textContent = "Saved " + new Date().toLocaleTimeString();
+}
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function pdfLink(pdf, page) { return `../../data/sap_pdf/${encodeURIComponent(pdf)}#page=${page}`; }
+
+function filter() {
+  const b = $("fBlock").value, s = $("fShow").value;
+  visible = T.filter(t => (b === "all" || t.block === b) &&
+    (s === "all" || t.set === "main") && (s !== "uncoded" || !store[t.nct]?.code));
+  if (cur >= visible.length) cur = 0;
+}
+
+function renderList() {
+  $("list").innerHTML = visible.map((t, i) => {
+    const c = store[t.nct]?.code || "";
+    return `<li data-i="${i}" class="${i === cur ? "active" : ""}"><span class="dot ${c}"></span>
+      <span>${t.block[0]}${t.draw_order}</span><span style="flex:1">${t.nct}</span>
+      ${t.set === "reserve" ? '<span class="tag">reserve</span>' : ""}</li>`;
+  }).join("");
+  const main = T.filter(t => t.set === "main" && ($("fBlock").value === "all" || t.block === $("fBlock").value));
+  const done = main.filter(t => store[t.nct]?.code).length;
+  $("bar").style.width = (main.length ? 100 * done / main.length : 0) + "%";
+  $("stat").textContent = `${done} / ${main.length} main-sample trials coded`;
+  const a = $("list").querySelector("li.active"); if (a) a.scrollIntoView({block: "nearest"});
+}
+
+function quoteHtml(q, i) {
+  return `<div class="quote">
+    <div class="qhead"><a href="${pdfLink(q.pdf, q.pdf_page)}" target="_blank">p.${q.pdf_page} · open PDF</a>
+      <button class="link" data-use="${i}">use as evidence</button></div>
+    <div class="qtext">${esc(q.text)}</div></div>`;
+}
+
+function renderView() {
+  const t = visible[cur];
+  if (!t) { $("view").innerHTML = "<p>No trials match this filter.</p>"; return; }
+  $("view").innerHTML = `
+    <h2>${esc(t.title)}</h2>
+    <div class="meta"><a href="https://clinicaltrials.gov/study/${t.nct}" target="_blank">${t.nct}</a> ·
+      ${esc(t.sponsor)} (${esc(t.sponsor_class)}) · ${esc(t.phase)} · n=${esc(t.enrollment)} · ${esc(t.conditions)}<br>
+      Block ${t.block[0]} · ${t.set} #${t.draw_order} · SAP files:
+      ${t.pdfs.map(p => `<a href="${pdfLink(p, 1)}" target="_blank">${esc(p.replace(t.nct + "_", ""))}</a>`).join(", ")}</div>
+    <div class="card"><h3>Primary change endpoint (registry)</h3><div class="endpoint">${esc(t.primary_outcome_full)}</div></div>
+    <div class="card"><details><summary>Keyword-ranked SAP paragraphs (${t.keyword_passages.length})</summary>
+      ${t.keyword_passages.map((q, i) => quoteHtml(q, i)).join("")}</details></div>`;
+  window.scrollTo(0, 0); $("view").scrollTop = 0;
+}
+
+function renderForm() {
+  const t = visible[cur]; const r = (t && store[t.nct]) || {};
+  $("codes").innerHTML = CODES.map(([v, l, d], i) =>
+    `<label class="${r.code === v ? "on" : ""}"><input type="radio" name="code" value="${v}" ${r.code === v ? "checked" : ""}>
+      <span><b>${l}</b> <kbd>${i + 1}</kbd><small>${d}</small></span></label>`).join("");
+  $("baseline").value = r.baseline || ""; $("confidence").value = r.confidence || "";
+  document.querySelectorAll("#flags input").forEach(b => b.checked = (r.flags || []).includes(b.value));
+  $("evPage").value = r.ev_page || ""; $("evQuote").value = r.ev_quote || ""; $("notes").value = r.notes || "";
+  $("saved").textContent = r.updated ? "Last saved " + new Date(r.updated).toLocaleString() : "";
+}
+
+function save() {
+  const t = visible[cur]; if (!t) return;
+  const code = document.querySelector('input[name=code]:checked')?.value || "";
+  const flags = [...document.querySelectorAll("#flags input:checked")].map(b => b.value);
+  store[t.nct] = { code, flags, baseline: $("baseline").value, confidence: $("confidence").value,
+    ev_page: $("evPage").value, ev_quote: $("evQuote").value, notes: $("notes").value,
+    block: t.block, set: t.set, draw_order: t.draw_order, coder, updated: new Date().toISOString() };
+  persist(); renderList(); renderForm();
+}
+
+function go(i) { if (!visible.length) return; cur = (i + visible.length) % visible.length; renderAll(); }
+function renderAll() { renderList(); renderView(); renderForm(); }
+
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; a.click();
+}
+
+// events
+$("coder").value = coder;
+$("coder").addEventListener("change", e => {
+  coder = e.target.value.trim(); localStorage.setItem("sapcoder:lastCoder", coder); load(); filter(); renderAll();
+});
+$("fBlock").onchange = $("fShow").onchange = () => { cur = 0; filter(); renderAll(); };
+$("list").onclick = e => { const li = e.target.closest("li"); if (li) go(+li.dataset.i); };
+$("codes").onchange = save;
+["baseline", "confidence"].forEach(id => $(id).onchange = save);
+$("flags").onchange = save;
+["evPage", "evQuote", "notes"].forEach(id => $(id).oninput = () => { clearTimeout(window._t); window._t = setTimeout(save, 400); });
+$("prev").onclick = () => go(cur - 1);
+$("next").onclick = () => go(cur + 1);
+$("view").onclick = e => {
+  const b = e.target.closest("button[data-use]"); if (!b) return;
+  const q = visible[cur].keyword_passages[+b.dataset.use];
+  $("evPage").value = `${q.pdf} p.${q.pdf_page}`; $("evQuote").value = q.text; save();
+};
+document.addEventListener("keydown", e => {
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+  if (e.key >= "1" && e.key <= "6") { document.querySelectorAll('input[name=code]')[+e.key - 1].checked = true; save(); }
+  else if (e.key === "j") go(cur + 1);
+  else if (e.key === "k") go(cur - 1);
+  else if (e.key === "u") { const i = visible.findIndex((t, j) => j > cur && !store[t.nct]?.code); if (i >= 0) go(i); }
+});
+$("exportJson").onclick = () => download(`codes_${coder || "anon"}_${new Date().toISOString().slice(0, 10)}.json`,
+  JSON.stringify({coder, exported: new Date().toISOString(), codes: store}, null, 1), "application/json");
+$("exportCsv").onclick = () => {
+  const cols = ["nct", "block", "set", "draw_order", "code", "flags", "baseline", "confidence", "ev_page", "ev_quote", "notes", "coder", "updated"];
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const rows = Object.entries(store).map(([nct, r]) => cols.map(c => q(c === "nct" ? nct : r[c])).join(","));
+  download(`codes_${coder || "anon"}.csv`, [cols.join(","), ...rows].join("\n"), "text/csv");
+};
+$("importJson").onclick = () => $("importFile").click();
+$("importFile").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const d = JSON.parse(await f.text());
+  Object.assign(store, d.codes || {}); persist(); filter(); renderAll();
+};
+
+// Merge corrections from codes_seed.js: a seed entry replaces the browser's copy only if it is newer.
+function mergeSeed() {
+  const seed = (window.CODES_SEED || {}).codes || {}; let n = 0;
+  for (const [nct, e] of Object.entries(seed)) {
+    const mine = store[nct];
+    if (!mine || (e.updated || "") > (mine.updated || "")) { store[nct] = e; n++; }
+  }
+  if (n) { persist(); $("saved").textContent = `Loaded ${n} newer code(s) from codes_seed.js`; }
+}
+
+if (!T.length) document.body.innerHTML = "<p style='padding:20px'>coder_data.js not found. Run 05_build_coder.py.</p>";
+else { load(); mergeSeed(); filter(); renderAll(); }
+</script>
+</body>
+</html>

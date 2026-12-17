@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02471339",
+  "endpoint_coded": "Mean Pain Interference Mean Score Change From Baseline to 8 Weeks Between the Acceptance and Commitment Therapy Intervention Group and the Waitlist Group (PROMIS Pain Interference)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 31, "file": "sap.txt", "quote": "The primary objective of the trial is to compare pain interference mean score changes from baseline to 8 weeks between the ACT intervention group and the WL group."},
+    {"page": 31, "file": "sap.txt", "quote": "to detect a difference in change score between the two arms of -0.68, using a t-test with significance level of .05 (two-sided)."},
+    {"page": 31, "file": "sap.txt", "quote": "If there are significant differences between the groups at baseline (for example, with respect to gender or number of patients on pain medication), analysis of covariance (ANCOVA) may be used to control for these differences statistically during follow-up analyses (treating baseline as a covariate)."}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol's statistical section (the posted document) plans a comparison of change scores between ACT and waitlist, with a two-sample t-test on the change score as the stated test. ANCOVA with baseline as a covariate is planned only if the groups differ significantly at baseline, which is conditional adjustment under rule S4, so the code is UNADJ with conditional = true. The registry description reports a repeated-measures ANCOVA, but that describes what was done, and under S1 it does not override the plan."
+}

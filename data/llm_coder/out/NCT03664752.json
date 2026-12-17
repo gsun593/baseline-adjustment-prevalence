@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03664752",
+  "endpoint_coded": "Absolute change from Baseline to Week 12 in lesion counts (inflammatory and non-inflammatory co-primaries)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 49, "file": "sap.txt", "quote": "Specifically, the tests of superiority will be based on an ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a covariate or on ranked data submitted to an ANCOVA with factors of treatment and analysis center and the respective Baseline lesion count as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The posted document (protocol with statistical section) specifies the primary test of superiority for absolute change from Baseline in lesion counts as an ANCOVA (parametric or rank) with treatment and analysis center as factors and the respective Baseline lesion count as a covariate. Either branch of the skewness-driven choice adjusts for baseline, so adjustment is unconditional. Decided from the SAP alone (S1)."
+}

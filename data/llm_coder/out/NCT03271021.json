@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03271021",
+  "endpoint_coded": "The Absolute Change From Baseline in the Inflammatory Lesion Count at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 18, "file": "sap.txt", "quote": "change from baseline in inflammatory lesion\ncount will be analyzed using an ANCOVA model, with treatment as a main effect,\nbaseline inflammatory lesion count as a covariate, and analysis center as a blocking"},
+    {"page": 11, "file": "sap.txt", "quote": "baseline inflammatory lesion count and baseline non-\ninflammatory lesion count will be included as a covariate, respectively, in the ANCOVA for the\nchange in inflammatory lesion count and change in non-inflammatory lesion count."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 8.1 specifies the primary analysis of the co-primary endpoint (absolute change in inflammatory lesion count at Week 12) as an ANCOVA on each multiply imputed dataset with treatment, baseline inflammatory lesion count as a covariate, and analysis center as a blocking factor. Section 6.1.3 confirms baseline lesion count is a covariate. Baseline of the outcome is a continuous covariate, so ADJ under rule S1."
+}

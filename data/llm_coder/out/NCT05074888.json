@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05074888",
+  "endpoint_coded": "Change in the Mean FSS Score after 4 weeks of treatment",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "To evaluate the time changes of the compared indicators - variance (ANOVA) or covariance\n(ANCOVA) analysis in modification with repeated measures (Repeated Measures)."},
+    {"page": 14, "file": "sap.txt", "quote": "Selection of the type of distribution, specification of factor and covariance structures of the\nmodel will be made using fit-statistics such as AIC (Akaike information criterion)."},
+    {"page": 11, "file": "sap.txt", "quote": "Primary Criteria:\nH0: M1- M2 = 0\nHa: M1- M2 ≠ 0"}
+  ],
+  "confidence": "medium",
+  "rationale": "The protocol/SAP gives only a generic menu of methods (ANOVA or ANCOVA with repeated measures, parametric or nonparametric) and never specifies the primary model's terms or whether baseline FSS is a covariate. There are no other posted documents or registry-linked references, and the only matching publication found by web search (Ther. 2022, DOI 10.18565/therapy.2022.8.146-157) is restricted-access with an abstract that names no method. S1-S3 do not resolve the code, so it is UNCLEAR."
+}

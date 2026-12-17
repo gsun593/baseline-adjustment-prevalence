@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04218110",
+  "endpoint_coded": "Change in Bacterial Microflora in the Inguinal Area (log10, cup scrub) at 10 minutes post-application",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 21, "file": "sap.txt", "quote": "be the post treatment bacterial count (log10 CFU/cm2) and predictors will be the treatment as a fixed"},
+    {"page": 21, "file": "sap.txt", "quote": "effect and the Baseline as a covariate. The ATE corrected for Baseline will be estimated from the model"}
+  ],
+  "confidence": "high",
+  "rationale": "The protocol's Efficacy Analysis (section 9.3) specifies a linear regression for each post-treatment time point (30 seconds, 10 minutes) with post-treatment log10 count as the dependent variable, treatment as a fixed effect and Baseline as a covariate. Baseline of the outcome is a continuous covariate in the primary model, so ADJ under S1."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03645057",
+  "endpoint_coded": "Mean Change in Children's PROMIS Pediatric Itch Short-Form (baseline to 12 weeks)",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 26, "file": "sap.txt", "quote": "caregiver burden related to AD. Primary analyses will use ANCOVA, correlative analyses, and"},
+    {"page": 26, "file": "sap.txt", "quote": "%BSA of treatable AD. Two-tailed t-tests will compare changes in itch and pain interference"}
+  ],
+  "confidence": "low",
+  "rationale": "The SAP (§11.2) says the primary analyses will use ANCOVA but never names its covariates, and it also says two-tailed t-tests will compare changes in itch and pain interference between crisaborole and tacrolimus, which would be unadjusted. So the plan doesn't say whether the outcome's baseline adjusts the between-arm comparison, and the two signals conflict, giving no lean. There are no other posted documents or registry-linked references, and a web search found no results publication for this trial, so S2 and S3 leave it unresolved."
+}

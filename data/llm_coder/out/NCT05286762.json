@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05286762",
+  "endpoint_coded": "Mean change from baseline (Visit 2) in ADHD-RS-5 total score to Visit 8 (Week 5)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 67, "file": "sap.txt", "quote": "a mixed-effects model for repeated measures (MMRM) with change from baseline as the"},
+    {"page": 67, "file": "sap.txt", "quote": "group as fixed effects with baseline ADHD-RS-5 as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (protocol section 9.6.2, in the posted document) is an MMRM on change from baseline in ADHD-RS-5 total score with visit, treatment, age group and visit-by-treatment as fixed effects. Baseline ADHD-RS-5 is explicitly included as a covariate, so the code is ADJ under S1."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04308590",
+  "endpoint_coded": "Change in Average 24-hour SBP (24-hour ABPM), Baseline to Week 22",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 33, "file": "sap.txt", "quote": "The MMRM model will include Baseline 24-hour average SBP as a covariate; treatment, visit,\nand treatment by visit interaction, and stratification factor as fixed effects; patients within\ntreatment groups as random effects."},
+    {"page": 33, "file": "sap.txt", "quote": "The primary analysis will determine whether there is a difference between treatment groups in\nterms of change from Baseline to Week 22 in 24-hour average SBP."},
+    {"page": 35, "file": "sap.txt", "quote": "Baseline 24-hour average SBP, a continuous covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from Baseline to Week 22 in 24-hour average SBP is an MMRM with treatment, visit, treatment-by-visit and stratification factor. Baseline 24-hour average SBP is explicitly a continuous covariate. Decided from the SAP alone (S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05223478",
+  "endpoint_coded": "Study Eye Change from Baseline (-1 Hour) Conjunctival Hyperemia Grading (CCLRU scale) (first listed change endpoint)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 26, "file": "sap.txt", "quote": "Additionally, conjunctival hyperemia will be summarized as a continuous variable.\nTreatments will be compared using the same ANCOVA model proposed for the change in\nphotopic pupil diameter from max pupil dilation efficacy endpoint."},
+    {"page": 24, "file": "sap.txt", "quote": "point using ANCOVA, with change from baseline as the dependent variable, treatment as a\nfactor, and the baseline pupil diameter as the covariate."},
+    {"page": 15, "file": "sap.txt", "quote": "Planned covariates include baseline values for the given assessment."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP compares treatments on conjunctival hyperemia (first registered change endpoint) using the same ANCOVA as the pupil-diameter endpoint, which has change from baseline as the dependent variable, treatment as a factor and the baseline value as covariate. The SAP states planned covariates are baseline values for the given assessment, so baseline hyperemia enters as a continuous covariate (S1). Confidence is medium because the hyperemia model is specified by cross-reference rather than spelled out."
+}

@@ -1,0 +1,30 @@
+{
+ "nct": "NCT00946192",
+ "endpoint_coded": "Change in Lumbar Bone Mineral Density (transdermal vs oral vs no estrogen) at 12 months",
+ "code": "UNADJ",
+ "baseline_entry": "time_level_only",
+ "conditional": false,
+ "lean": "none",
+ "source": "publication_registry_linked",
+ "publication": "PMID 30301734; doi:10.1136/bjsports-2018-099723; PMC6686188",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 2,
+   "file": "sap.txt",
+   "quote": "repeated measures ANOVA will be used for\nanalysis. In this model there is a fixed treatment term of primary interest."
+  },
+  {
+   "page": "Methods, Statistical methods",
+   "file": "publication",
+   "quote": "Areal BMC, BMD, and Z-scores were analysed by a mixed model ANOVA."
+  },
+  {
+   "page": "Methods, Statistical methods",
+   "file": "publication",
+   "quote": "We assumed each subject had a different linear trajectory and tested that the mean trajectory was different in PATCH versus PILL and NONE."
+  }
+ ],
+ "confidence": "medium",
+ "rationale": "The SAP specifies only a mixed model / repeated measures ANOVA with a fixed treatment term and no full term list, and the protocol and registry description add nothing, so S1-S2 leave it UNCLEAR. The registry-linked primary results paper (Ackerman 2019 BJSM, same NCT, arms, n=121) describes a mixed model ANOVA with subject-specific linear trajectories testing whether mean trajectories differ by arm, i.e. arm-specific baselines with baseline only as a time point; the listed covariates (age, height, race, ethnicity, weight change) do not include baseline BMD. Coded UNADJ via S3."
+}

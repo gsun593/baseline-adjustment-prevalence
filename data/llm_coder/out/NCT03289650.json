@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03289650",
+  "endpoint_coded": "Change in Kidney Transplant Function (mean eGFR) From 2 Weeks Post Transplant Through 12 Months Post Transplant",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 11, "quote": "A variety of\ncovariance structures (first order regressive, compound symmetry, Toeplitz, variance\ncomponents, unstructured) will be carefully examined and compared using the best fitting\nstatistics, such as Akaike’s Information (AIC) and Bayesian Information Criteria (BIC).", "file": "sap.txt"},
+    {"page": 11, "quote": "If, in spite of\nrandomization, distributions of subjects’ baseline characteristics are found to be different\nbetween the two experimental groups, these variables will be entered as covariates in the\nstatistical analysis.", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of graft function is a repeated-measures model whose covariance structures are listed but whose fixed terms are not, and no baseline eGFR covariate is pre-specified. The only covariate adjustment is for baseline characteristics found to differ between arms despite randomization, which is conditional adjustment. Under rule S4 this is coded UNADJ with conditional = true."
+}

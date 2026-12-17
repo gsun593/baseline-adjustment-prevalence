@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03761784",
+  "endpoint_coded": "Change From Baseline in Inflammatory Lesion Counts on the Face at Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 29, "file": "sap.txt", "quote": "the tests of\nsuperiority will be based on an ANCOVA with factors of treatment and analysis center and the\nrespective Baseline lesion count as a covariate or on ranked data submitted to an ANCOVA with\nfactors of treatment and analysis center and the respective Baseline lesion count as a covariate."},
+    {"page": 17, "file": "sap.txt", "quote": "Baseline lesion count will be a covariate for the primary efficacy endpoint for acne lesion counts."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP (v2) primary efficacy analysis of absolute change in inflammatory lesion count is an ANCOVA (parametric or rank, chosen by a skewness test) with treatment and analysis center as factors and the respective baseline lesion count as a continuous covariate. Baseline adjustment is unconditional in both the parametric and ranked options, so code ADJ under S1."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05126901",
+  "endpoint_coded": "Change in Hemoglobin Concentration from baseline to Week 12",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 20, "file": "sap.txt", "quote": "The efficacy of ferric maltol will be assessed via the change in Hb concentration from baseline to Week 12 using a mixed model for repeated measures (MMRM) approach. The analysis will include fixed effects for treatment, visit, and treatment-by-visit interaction, along with a covariate of the baseline value as a continuous covariate."},
+    {"page": 28, "file": "sap.txt", "quote": "model CHG=TREATMENT BASE VISIT TREATMENT*VISIT / solution cl;"}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP primary analysis (3.4.1) of change in Hb to Week 12 is an MMRM with treatment, visit, treatment-by-visit and baseline Hb as a continuous covariate (BASE in MODEL, not in CLASS), so ADJ under S1. Confidence is medium because the stated hypothesis test (3.1.5) concerns the within-arm ferric maltol change > 0 and the model pools non-randomized assigned ferric maltol subjects, though the model includes the comparator arm with LS-mean treatment differences."
+}

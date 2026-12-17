@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03829241",
+  "endpoint_coded": "Change From Baseline in the HAM-A Total Score at Week 8",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 19, "quote": "The model will include treatment, visit (Weeks\n2, 4, 6, and 8), and the treatment-by-visit interaction as fixed effects, and baseline total HAM-A\nscore and baseline-by-visit interaction as covariates."},
+    {"file": "sap.txt", "page": 13, "quote": "The analysis of the primary endpoint and other continuous\nchange from baseline efficacy endpoints will be adjusted by the baseline value of the endpoint\nas a covariate in statistical models."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline in HAM-A total score at Week 8 is an MMRM with treatment, visit and treatment-by-visit as fixed effects. Baseline total HAM-A score and baseline-by-visit are explicit covariates, and SAP section 4.2.3 confirms baseline adjustment for the primary endpoint. Decided from the SAP alone (S1)."
+}

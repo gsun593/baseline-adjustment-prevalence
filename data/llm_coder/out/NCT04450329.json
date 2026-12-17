@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04450329",
+  "endpoint_coded": "Change From Baseline in Best Corrected Visual Acuity (BCVA) at Week 8",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "The primary efficacy analysis will be performed for the FAS with the change from baseline in BCVA at Week 8 using ANCOVA model with the baseline BCVA as a covariate and country and treatment group as factors."},
+    {"page": 20, "file": "sap.txt", "quote": "change from baseline in BCVA at Week 8 using ANCOVA model with the baseline BCVA as a covariate and country and treatment group as factors."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 7.1.1 specifies the primary analysis as an ANCOVA of change from baseline in BCVA at Week 8 (after MI under MAR) with baseline BCVA as a covariate and country and treatment as factors. The EMA-submission variant uses the same model. Baseline of the outcome is an explicit continuous covariate, so ADJ under S1."
+}

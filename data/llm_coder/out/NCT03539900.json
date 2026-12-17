@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03539900",
+  "endpoint_coded": "Change in Binge Eating Frequency (baseline to post-treatment, 3 months)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 28, "file": "sap.txt", "quote": "In models for each outcome in Aims 1 & 2, we will include obesity status (obese vs. non-obese) and treatment (NB vs. placebo) as between-subject effects, time (see Aim-specific study time points) as a withinsubjects factor, and subject as the clustering factor."},
+    {"page": 29, "file": "sap.txt", "quote": "All possible interactions will be modeled and the following primary a priori contrast will be tested: 1) placebo NB vs. active NB."},
+    {"page": 29, "file": "sap.txt", "quote": "Primary Aim 1. We will use the mixed models described above to test the effectiveness of NB medication for BED patients with and without obesity."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of binge-eating frequency is a mixed-effects model with treatment and obesity status as between-subject effects, time as a within-subject factor, and all interactions. Baseline enters only as a time point (treatment main effect present), with no baseline-of-outcome covariate. Coded UNADJ from the SAP/protocol statistical section (S1); confidence medium because it is not stated explicitly that baseline is one of the modeled time levels."
+}

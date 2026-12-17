@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02374060",
+  "endpoint_coded": "Proportion of Baseline Central Subfield Thickness Observed at 8 Weeks (change in central subfield thickness from baseline to 8 weeks on a relative/log scale)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 32, "file": "sap.txt", "quote": "Evaluation of continuous outcomes over time (such as log change in retinal thickness or best corrected visual acuity) and binary outcomes over time (such as normal/abnormal IOP) will use a repeated measures analysis with Gaussian or logit links that account for the nested correlations between observations over time and between eyes of the same patient."},
+    {"page": 32, "file": "sap.txt", "quote": "A saturated mean model, including visit and visit by treatment interaction terms, will be used."},
+    {"page": 32, "file": "sap.txt", "quote": "All analyses will be performed both unadjusted, except for the stratification variable, and adjusted for potential confounders."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis (protocol 6.2) models log change in retinal thickness with a repeated-measures model whose mean terms are visit and visit-by-treatment, with significance from the week-8 interaction term; baseline thickness is not listed as a covariate. The only other adjustment is the randomization stratification variable (concomitant systemic therapy) and unspecified 'potential confounders', which do not count as baseline adjustment per the rules. Coded UNADJ from the SAP (S1); confidence medium because the 'adjusted for potential confounders' analysis is unspecified."
+}

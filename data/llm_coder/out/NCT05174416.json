@@ -1,0 +1,30 @@
+{
+  "nct": "NCT05174416",
+  "endpoint_coded": "Change From Baseline to Week 30 in Valsalva Left Ventricular Outflow Tract (LVOT) Peak Gradient",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "other_posted_document",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 1,
+      "file": "sap.txt",
+      "quote": "MYK-461-005 (EXPLORER-HCM)"
+    },
+    {
+      "page": 95,
+      "file": "other_docs/Prot_000.txt",
+      "quote": "groups using Mixed-Effect Model for Repeated Measures (MMRM). The models will"
+    },
+    {
+      "page": 95,
+      "file": "other_docs/Prot_000.txt",
+      "quote": "include baseline LVOT gradient value and stratification factor as a covariate (current"
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The posted sap.txt is the SAP for a different trial (MYK-461-005, EXPLORER-HCM), not this Chinese study (LB2001-301, EXPLORER-CN), so it cannot settle the code under S1. Under S2 the trial's own protocol (v3.0) specifies the primary analysis as an MMRM of Valsalva LVOT peak gradient change from baseline at Week 30 that includes baseline LVOT gradient value as a covariate. That makes the code ADJ, with baseline entered as a continuous covariate."
+}

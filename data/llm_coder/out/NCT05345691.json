@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05345691",
+  "endpoint_coded": "Percentage change from baseline in lumbar spine BMD at Week 52",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 34, "file": "sap.txt", "quote": "with stratification variables (Region, age and prior use of bisphosphonates) included as classification factors, baseline BMD included as a continuous covariate and treatment. The primary efficacy analysis (Estimand 1a-US FDA) will be based on the FAS."},
+    {"page": 35, "file": "sap.txt", "quote": "The MMRM will include stratification variables (Region, age and prior use of bisphosphonates) included as classification factors, baseline BMD included as a continuous covariate and visit by treatment."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analyses of % change from baseline in lumbar spine BMD at Week 52 are an ANCOVA (Estimand 1a-US FDA, Section 8.5.1) and an MMRM (Estimand 1a-EMA, Section 8.5.2.1). Both explicitly include baseline BMD as a continuous covariate. Decided from the SAP alone (S1)."
+}

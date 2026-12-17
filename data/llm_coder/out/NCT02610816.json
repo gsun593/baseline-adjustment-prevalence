@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02610816",
+  "endpoint_coded": "Change From Baseline in Pediatric EoE Symptom Score Version 2.0 (PEESS V2.0, parent-proxy) at 12 Weeks",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_UNADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 8, "file": "sap.txt", "quote": "assumption is approximately valid, a linear mixed effect model will be applied to the primary efficacy variable,"},
+    {"page": 9, "file": "sap.txt", "quote": "account for site random effect, and other potentially important covariates, e.g. gender, race, and PPI use etc."},
+    {"page": 46, "file": "other_docs/Prot_000.txt", "quote": "account for site random effect, and other potentially important covariates, e.g. gender, race, and PPI use etc."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis of the change in PEESS is a linear mixed model with a site random effect and an open-ended list of 'potentially important covariates, e.g. gender, race, and PPI use etc.'. Baseline PEESS is never named, but the covariate set is not fully specified; the protocol (S2) uses identical wording, and the registry-linked refs were empty while the web-found primary paper (Kliewer et al., JACI 2025, PMID 39233016) had no accessible methods text (S3). The code is therefore UNCLEAR, leaning UNADJ because the only named covariates are not the outcome's baseline."
+}

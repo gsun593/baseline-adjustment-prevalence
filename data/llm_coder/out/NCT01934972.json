@@ -1,0 +1,17 @@
+{
+  "nct": "NCT01934972",
+  "endpoint_coded": "Change From Baseline in Cognitive Functioning (MATRICS MCCB overall composite score) at 26 weeks",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 6, "file": "sap.txt", "quote": "The interaction between time (i.e., baseline vs. 6-month)\nand treatment condition (DCS vs. placebo) on our primary\noutcome variable (MCCB composite cognition score) will\nbe assessed using a repeated measures ANOVA."},
+    {"page": 6, "file": "sap.txt", "quote": "Should we find a statistically significant time X treatment condition interaction, post-hoc probing of the interaction will be completed using t-tests with Bonferroni\ncorrections to maintain an alpha of 0.05."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (protocol 'Proposed analyses') is a repeated measures ANOVA testing the time (baseline vs. 6-month) x treatment interaction on the MCCB composite. Baseline enters only as a time level with arm-specific baseline means, and no baseline covariate is specified, so the comparison is of mean change (UNADJ). Decided from the SAP/protocol text alone (S1)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03984188",
+  "endpoint_coded": "Change in St. George Respiratory Questionnaire (SGRQ) Scores [Baseline, 1 year]",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 5, "file": "sap.txt", "quote": "Outcomes\nwere analyzed by both the intention-to-treat and per-protocol analysis method using linear\nmixed-effects regression methods for the primary and secondary continuous outcomes"},
+    {"page": 5, "file": "sap.txt", "quote": "All analyses were adjusted for arm, baseline outcome\nscores summarize."}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary SGRQ analysis is a linear mixed-effects regression, and the SAP states unconditionally that all analyses were adjusted for arm and baseline outcome scores, so baseline SGRQ is a covariate (ADJ under S1). The wording is garbled and the separate sentence on adjusting for 'baseline imbalances' is vague, but the unconditional baseline-outcome adjustment statement settles it from the SAP alone; confidence medium given the terse text."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03303079",
+  "endpoint_coded": "Mean Change From Baseline in the Monthly (28 Day) Average Number of Headache Days of at Least Moderate Severity During the 12-week Period After the First Dose of IMP",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "file": "sap.txt", "quote": "The model will include treatment, sex, country, and baseline preventive\nmedication use as fixed effects and baseline number of headache days of at least\nmoderate severity and years since onset of migraines as covariates."},
+    {"page": 15, "file": "sap.txt", "quote": "model CHG = BASE TTMIG PRVMBASE SEX TREATMENT CONTRY /s;"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 8.1.1 specifies the primary analysis as an ANCOVA on change from baseline. Baseline number of headache days of at least moderate severity is a continuous covariate (BASE in MODEL, not in CLASS). Decided from the SAP alone (S1)."
+}

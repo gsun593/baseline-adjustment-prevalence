@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02527200",
+  "endpoint_coded": "Change in BMI SDS from baseline to 16 weeks (first co-primary; the 52-week co-primary uses the same approach)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The hypothesis mentioned in section 2 will be tested using an analysis of covariance (ANCOVA)"},
+    {"page": 15, "file": "sap.txt", "quote": "Table 5-1 Factors and covariates for the analysis of the primary endpoints"},
+    {"page": 15, "file": "sap.txt", "quote": "BMI SDS Age Covariate Covariate"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis of both co-primary change-in-BMI-SDS endpoints is an ANCOVA with the factors and covariates in Table 5-1. That table lists baseline BMI SDS (and age) as continuous covariates, alongside treatment, sex, region, glycaemic category and Tanner stage. Decided from the SAP alone under rule S1."
+}

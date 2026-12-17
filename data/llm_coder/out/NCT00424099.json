@@ -1,0 +1,17 @@
+{
+  "nct": "NCT00424099",
+  "endpoint_coded": "Change in FACIT-F Fatigue Subscale Score between Baseline and Day 15",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "The primary endpoint of the study is the difference between the FACIT-F Fatigue Sub Score at"},
+    {"page": 22, "file": "sap.txt", "quote": "be tested using ANCOVA in SAS (SAS Institute, Cary, NC). The fatigue outcome variable will be regressed\nonto the treatment group variables (two main effects of RN phone call and methylphenidate, each with two\nsubgroups) with covariance adjustment for the baseline value of the outcome variable."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's statistical section specifies the effect of the interventions on fatigue (primary endpoint: FACIT-F change baseline to day 15) is tested by ANCOVA regressing the fatigue outcome on the two factorial treatment factors with covariance adjustment for the baseline value of the outcome, so baseline is a continuous covariate (S1). A later four-arm ANOVA/Kruskal-Wallis comparison (which the registry description echoes) is described as an additional comparison and the mixed-model ANCOVA as additional analyses; under S1 the unambiguous SAP ANCOVA decides the code, with confidence medium because of these competing descriptions."
+}

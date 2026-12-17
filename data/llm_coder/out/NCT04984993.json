@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04984993",
+  "endpoint_coded": "Change From Baseline in the IIEF-EF Domain, in Patients Randomised to MED3000, at Week 24",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Primary estimand is not a randomized between-arm comparison: the primary hypothesis is a within-arm test of mean change from baseline in the MED3000 arm only (vs zero and vs MCID of 4).",
+  "evidence": [
+    {"page": 51, "file": "sap.txt", "quote": "The primary and secondary effectiveness objectives will be assessed by testing hypotheses that only use the results from the MED3000 treatment group, that is, by considering this single arm only."},
+    {"page": 29, "file": "sap.txt", "quote": "To demonstrate an improvement compared to baseline of the EF domain of the IIEF in patients randomised to MED3000, assessed at 24 weeks post-randomisation by rejecting the null hypothesis that the mean change from baseline is less than or equal to zero."}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary and the plan's primary hypothesis concern the within-arm mean change from baseline in the MED3000 arm only, tested against zero and against the MCID of 4. The plan states explicitly that primary objectives use only the MED3000 arm and that other analyses are descriptive, so there is no randomized between-arm estimand (EXCLUDE, decided from the SAP under S1)."
+}

@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02666430",
+  "endpoint_coded": "Change in Hemoglobin A1c (HbA1c) From Baseline (Baseline to 36 weeks)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 21, "file": "sap.txt", "quote": "ANCOVA will be performed on the primary outcome variable and the model will include region and sequence group"},
+    {"page": 21, "file": "sap.txt", "quote": "as fixed effect and baseline value (52 weeks in MYL-GAI-3001) as covariate using mITT population."},
+    {"page": 17, "file": "sap.txt", "quote": "Two-sided 95% CI will be derived using ANCOVA model which includes region, treatment sequence as fixed effects,"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's primary analysis of change in HbA1c at week 36 (section 15.1.3, mITT) is an ANCOVA with region and sequence group as fixed effects and baseline HbA1c value as a covariate. Baseline of the outcome enters as a continuous covariate, so the code is ADJ from the SAP alone (rule S1)."
+}

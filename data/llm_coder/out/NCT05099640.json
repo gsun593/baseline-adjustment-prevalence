@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05099640",
+  "endpoint_coded": "Part 2 Double-blind Phase: Mean Change From Baseline in Blood Phe Level to Weeks 5 and 6 (Averaged Over a 2-week Period) in Participants With Phe Reduction From Baseline >=30% During Part 1",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 25, "file": "sap.txt", "quote": "response variable is the change from baseline in blood Phe measured at post-baseline"},
+    {"page": 25, "file": "sap.txt", "quote": "effects for treatment, baseline blood Phe, baseline Phe level (<600 μmol/L or ≥600 μmol/L), visit"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 5.1 specifies the primary analysis as an MMRM on change from baseline in blood Phe with fixed effects for treatment, baseline blood Phe, a baseline Phe category, visit and visit-by-treatment. Baseline blood Phe enters as a continuous covariate, so the code is ADJ from the SAP alone (S1)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03956355",
+  "endpoint_coded": "Percent of subjects achieving PGA score of 0 or 1 with a minimum 2-grade improvement from baseline at Week 12",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is a binary responder proportion (PGA 0/1 with >=2-grade improvement), not a continuous change-from-baseline comparison.",
+  "evidence": [
+    {"page": 18, "quote": "The primary efficacy endpoint is the proportion of subjects who achieve a Physician Global\nAssessment (PGA) treatment response, defined as a PGA score of clear (0) or almost clear (1)\nwith a minimum 2-grade improvement from Baseline at Week 12.", "file": "sap.txt"},
+    {"page": 22, "quote": "The primary efficacy endpoint will be analyzed using a Cochran–Mantel–Haenszel (CMH) test\nstratified by PGA score at Baseline (PGA scores of 2, 3 or 4)", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary is a dichotomous PGA treatment-response proportion, not a continuous change from baseline, so it is out of scope (EXCLUDE). For reference, the SAP's primary analysis is a CMH test stratified by baseline PGA."
+}

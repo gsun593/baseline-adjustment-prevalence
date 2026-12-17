@@ -1,0 +1,16 @@
+{
+  "nct": "NCT02512068",
+  "endpoint_coded": "Change From Baseline in HbA1c at the End of Treatment Period I",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 24, "file": "sap.txt", "quote": "based on an analysis of covariance (ANCOVA) model for the\nchange in HbA1c at the end of Treatment Period I from Week 0 with\nfactors of treatment group and HbA1c at Week 0."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 2.1.1 (Primary Analysis) specifies an ANCOVA on change in HbA1c at end of Treatment Period I with treatment group and HbA1c at Week 0 (baseline) as terms. Baseline of the outcome enters as a covariate, so ADJ under S1."
+}

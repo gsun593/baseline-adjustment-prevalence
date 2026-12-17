@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02543944",
+  "endpoint_coded": "Detoxification Phase: Changes in Percent of Illicit Opioid-positive Urine Samples Over Time (Week 1 day 1 through Week 4 day 1)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": true,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 2, "file": "sap.txt", "quote": "Our primary outcome is changes in opioid positive urines over time during the detox phase."},
+    {"page": 2, "file": "sap.txt", "quote": "also known as hierarchical linear models (HLMs), to determine whether scores change differentially across"},
+    {"page": 2, "file": "sap.txt", "quote": "If there are any significant baseline differences, the variable will be added as a"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis is a longitudinal random regression (HLM; GLIMMIX for dichotomous urine results) of repeated urine results from study entry, testing whether outcomes change differentially across treatment groups, so baseline enters only as a time point. No baseline covariate is pre-specified; covariates are added only if significant baseline differences are found, which is conditional adjustment and so UNADJ with conditional = true under rule S4. The full term list is not given, so confidence is medium (the registry-linked paper, used only as a check, describes GEE repeated-measures logistic regression with no baseline covariate)."
+}

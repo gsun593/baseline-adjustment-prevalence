@@ -1,0 +1,18 @@
+{
+  "nct": "NCT05686044",
+  "endpoint_coded": "Change From Baseline to Week 12 in ADAS-Cog11",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "For the co-primary endpoint ADAS-Cog11 score and secondary endpoints, MMRM will be applied with change from Baseline score as the response (dependent variable) and with Baseline value as a covariate and treatment, timepoint, treatment-by-timepoint interaction as fixed effects (independent variables)."},
+    {"page": 15, "file": "sap.txt", "quote": "The model for the co-primary endpoint ADAS-Cog11 score will include treatment, timepoint, treatment-by-timepoint interaction as the fixed effects and baseline as the covariate."},
+    {"page": 22, "file": "sap.txt", "quote": "Baseline value will be used as a covariate in the MMRM analyses for the co-primary endpoint ADASCog11 score"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change from baseline in ADAS-Cog11 at Week 12 is an MMRM (ITT) with treatment, visit, treatment-by-visit and baseline ADAS-Cog11 as a continuous covariate (<Endpoint>= intercept + Base + T + V + T*V). Baseline of the outcome is an unconditional covariate, so ADJ under S1 from the SAP alone."
+}

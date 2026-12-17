@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04206020",
+  "endpoint_coded": "Change of Ocular Discomfort Scale from baseline to Day 57 (first listed primary change endpoint)",
+  "code": "NO_METHODS",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "quote": "10.4.5 Primary Efficacy Analyses", "file": "sap.txt"},
+    {"page": 48, "quote": "Other safety endpoints will be summarized by treatment group and visit", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The document is the protocol with integrated SAP, but the statistical section (10.1-10.4.8, pages 41-47 per the table of contents) is blank in the provided text, so the primary analysis is not described; only the TOC and the tail of the safety section (page 48) are visible. There are no other posted documents and refs.json is empty (S2), and web searches found no VISTA-2 results publication (S3). Coded NO_METHODS."
+}

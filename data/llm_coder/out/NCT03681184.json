@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03681184",
+  "endpoint_coded": "Percent Change in 24-hour Urinary Oxalate Excretion Corrected for BSA From Baseline to Month 6 (average across Months 3-6)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 22, "file": "sap.txt", "quote": "The primary analysis will be performed using a restricted maximum likelihood (REML) based"},
+    {"page": 22, "file": "sap.txt", "quote": "placebo) and scheduled visits (months 3, 4, 5 and 6), as well as continuous, fixed covariate of"},
+    {"page": 22, "file": "sap.txt", "quote": "baseline 24-hour urinary oxalate corrected for BSA (mmol/24hr/1.73m2) level and patient as a"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v2.0 section 7.1) is an MMRM on percent change from baseline in BSA-corrected 24-hour urinary oxalate at Months 3-6. It includes fixed effects of treatment arm and visit plus baseline 24-hour urinary oxalate as a continuous fixed covariate. The SAP alone decides the code (S1)."
+}

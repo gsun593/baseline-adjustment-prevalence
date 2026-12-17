@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04523129",
+  "endpoint_coded": "Change From Baseline in Total Corneal Fluorescein Staining (tCFS, NEI scale) at Day 29",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 49, "file": "sap.txt", "quote": "will be analyzed separately using an ANCOVA model with terms for baseline value and treatment."},
+    {"page": 8, "file": "sap.txt", "quote": "standard deviation, median, min, and max) and analyzed using an ANCOVA model with terms"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (Section 10.4.5) of CFB in tCFS at Day 29 is an ANCOVA with terms for baseline value and treatment; t-tests, Wilcoxon and MMRM are supportive/sensitivity. Baseline of the outcome is an unconditional continuous covariate, so ADJ under rule S1."
+}

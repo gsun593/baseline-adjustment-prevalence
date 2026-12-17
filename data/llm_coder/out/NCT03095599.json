@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03095599",
+  "endpoint_coded": "Geometric Mean Fold Change of Serum HAI Antibody Titer (Day 22/Day 1), Overall and by Age Group",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 286, "file": "sap.txt", "quote": "GMFRs of serum (HAI) antibodies (post-vaccination / pre-vaccination) for each of the 3 antigens will be\nsummarized by treatment group along with the corresponding two-sided 95% CIs, by exponentiating the\ncorresponding difference in log-transformed means between post-vaccination and pre-vaccination\nantibodies and their 95% CIs obtained via paired t-test method."},
+    {"page": 279, "file": "sap.txt", "quote": "No adjustment for covariates will be made."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP (final Quintiles SAP section) plans only within-group summaries of the GMFR by treatment group with paired t-test CIs of post vs pre log titers; no vaccine-vs-placebo test or estimate of GMFR is specified, and the study hypothesis is about meeting licensure thresholds in vaccine recipients. With no between-arm comparison planned for this endpoint, it is coded DESCRIPTIVE under S1 (and the SAP states no covariate adjustment)."
+}

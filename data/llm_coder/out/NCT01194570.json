@@ -1,0 +1,17 @@
+{
+  "nct": "NCT01194570",
+  "endpoint_coded": "Time to Onset of Clinical Disability Progression (CDP) Sustained for at Least 12 Weeks During the Double-Blind Treatment Period",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is a time-to-event outcome (time to 12-week confirmed disability progression, with progression defined relative to baseline EDSS), not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 13, "file": "sap.txt", "quote": "The primary efficacy endpoint is the time to onset of 12-week CDP during the blinded"},
+    {"page": 28, "file": "sap.txt", "quote": "The time to onset of CDP for the ocrelizumab arm and the placebo arm will be compared\nusing a two-sided log-rank test stratified by geographic region (U.S. vs. ROW) and age"}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary endpoint is time to onset of 12-week confirmed disability progression, a time-to-event outcome where the event is defined relative to baseline EDSS. The SAP's primary analysis is a stratified log-rank test with a stratified Cox model, so there is no continuous change-from-baseline comparison. Per §4, time-to-event outcomes defined relative to baseline are EXCLUDE."
+}

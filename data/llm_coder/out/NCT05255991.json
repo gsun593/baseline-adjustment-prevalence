@@ -1,0 +1,30 @@
+{
+ "nct": "NCT05255991",
+ "endpoint_coded": "Change in Absolute FVC From Baseline to Week 52",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "SAP",
+ "publication": "",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 26,
+   "file": "sap.txt",
+   "quote": "d e p e n d e nt v ari a bl e ; tr e at m e nt, w e e k, a n d tr e at m e nt b y w e e k i nt er a cti o n as fi x e d eff e cts; a n d"
+  },
+  {
+   "page": 26,
+   "file": "sap.txt",
+   "quote": "b as eli n e F V C a n d I P F b a c k gr o u n d t h er a p y ( wit h 3 l e v els: ni nt e d a ni b, pirf e ni d o n e , or n o"
+  },
+  {
+   "page": 26,
+   "file": "sap.txt",
+   "quote": "M O D E L C H G = B G T X B A S E T R T 0 1 P A VI SI T N T R T 0 1 P * A VI SI T N / D D F M = K R;"
+  }
+ ],
+ "confidence": "high",
+ "rationale": "The primary efficacy analysis (SAP Amendment 3, Section 11.1.2) is an MMRM on change from baseline in FVC with treatment, week and treatment-by-week as fixed effects and baseline FVC and IPF background therapy as covariates. The SAS code places BASE in the MODEL statement but not in CLASS, so baseline FVC is a continuous covariate. Coded ADJ from the SAP alone (S1)."
+}

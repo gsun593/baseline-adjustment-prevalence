@@ -1,0 +1,18 @@
+{
+  "nct": "NCT02955329",
+  "endpoint_coded": "Mean Delivered and Retained Doses (THC and nicotine), Study Day 1-3",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is not a change-from-baseline comparison of a participant outcome: 'change' refers to the change in e-cigarette device weight used to compute the delivered dose, a level-only quantity, in a within-subject crossover with no baseline value of the outcome.",
+  "evidence": [
+    {"page": 32, "file": "sap.txt", "quote": "Delivered and Retained Doses: Delivered THC and nicotine doses are estimated as the change in e-cigarette weight × concentration of THC or nicotine in e-liquid."},
+    {"page": 6, "file": "sap.txt", "quote": "The study is designed as a within-subjects single-blinded crossover study."},
+    {"page": 33, "file": "sap.txt", "quote": "we will use mixed model analysis of variance (ANOVA) to assess differences in these variables between e-liquids type. Models will include sex as a covariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The registered primary (delivered/retained THC and nicotine dose) is a dose computed from the change in device weight, not a change from baseline of a participant outcome, so it has no outcome baseline to adjust for. The study is a within-subject crossover comparing product conditions with a mixed-model ANOVA adjusted only for sex. Coded EXCLUDE under §4 (level-only endpoint that was picked up because the description says 'change' in another sense)."
+}

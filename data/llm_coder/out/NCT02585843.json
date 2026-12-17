@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02585843",
+  "endpoint_coded": "Change in Body Weight: change in body weight (kg) between baseline and 7 days",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 2, "quote": "The primary endpoint for the study was defined as change in total body weight at day 7 of the study period."},
+    {"file": "sap.txt", "page": 2, "quote": "Paired t-tests and the Wilcoxon rank sum test was used to compare continuous variables pre vs. post intervention within treatment arms. ANOVA was performed to compare continuous variables post-intervention."}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP's only between-arm method for continuous variables (including the primary weight-change endpoint) is ANOVA on post-intervention values, with paired t-tests/Wilcoxon used only within arms. No baseline covariate is mentioned anywhere, so ANOVA without the outcome's baseline is UNADJ under S1. Confidence is medium because the statistical section is generic rather than endpoint-specific."
+}

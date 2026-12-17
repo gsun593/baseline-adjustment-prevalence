@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03242252",
+  "endpoint_coded": "Change From Baseline in HbA1c at Week 26",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 40, "file": "sap.txt", "quote": "The primary efficacy endpoint of change in HbA1c from baseline to Week 26 will be analyzed by\nan ANCOVA model using HbA1c values measured at baseline and Week 26 (observed or\nimputed)."},
+    {"page": 42, "file": "sap.txt", "quote": "randomization stratum of CKD stage (3A, 3B), and country as fixed effects, and\nbaseline HbA1c value as a covariate (see sample code Part 4a in Appendix B)."}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP (Version 3) primary analysis of change in HbA1c from baseline to Week 26 is an ANCOVA on each multiply-imputed dataset with treatment, randomization strata and country as fixed effects and baseline HbA1c as a continuous covariate. Baseline of the outcome is therefore a covariate in the primary model; decided from the SAP alone (S1)."
+}

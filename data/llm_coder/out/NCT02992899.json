@@ -1,0 +1,25 @@
+{
+ "nct": "NCT02992899",
+ "endpoint_coded": "Level of Interleukin-6 (IL6): change in IL6 level from baseline to post emotional stress testing (up to 4 hours)",
+ "code": "UNCLEAR",
+ "baseline_entry": "unstated",
+ "conditional": false,
+ "lean": "leans_UNADJ",
+ "source": "publication_web_search",
+ "publication": "PMC8474180; doi:10.1016/j.bbih.2020.100138 (Bremner et al., Brain Behav Immun Health 2020;9:100138)",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "file": "sap.txt",
+   "page": 19,
+   "quote": "We will use analysis of variance models with change in blood flow as dependent variable and absolute blood flow during control task as well as study group as explanatory variables."
+  },
+  {
+   "file": "publication",
+   "page": "Methods, 2.6 Statistical analysis",
+   "quote": "We used ANOVA and linear regression models to measure the association between the cytokine levels and PTSD status, with or without tcVNS treatment effect. The beta coefficients (ß) from the mixed models indicate the adjusted average percent or absolute differences in the changes of parameters from the corresponding rest values, comparing active vs. sham device types."
+  }
+ ],
+ "confidence": "low",
+ "rationale": "The SAP/protocol (no other posted documents) gives a statistical model only for PET blood-flow change (baseline-adjusted ANOVA) and never specifies an analysis for IL-6, and the registry-linked publications cover sympathetic, brain and cardiovascular outcomes, not IL-6. The IL-6 results paper (matched by stated NCT02992899, same arms and design) says only that mixed models of change from rest values gave adjusted active-vs-sham differences, with no term list and no mention of baseline IL-6 as a covariate, so S1-S3 do not resolve it (NO_METHODS is the alternative code). The lean is UNADJ because the description is a change-score model with day x diagnosis x device effects and no baseline covariate."
+}

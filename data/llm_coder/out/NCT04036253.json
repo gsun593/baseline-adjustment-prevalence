@@ -1,0 +1,18 @@
+{
+  "nct": "NCT04036253",
+  "endpoint_coded": "Efficacy Evaluation Through Change in Hemoglobin Levels: change in hemoglobin from baseline to the mean of weeks 8-12, HEMAX PFS vs EPREX/ERYPO",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 15, "quote": "Inferential statistics will be performed through intergroup analysis analysis using ANCOVA\ncovariance analysis comparing each treatment group (patients treated with HEMAX PFS versus those\ntreated with EPREX/ ERYPO®) or the statistical “t” Student test for independent samples considering\n5% significance level."},
+    {"file": "sap.txt", "page": 15, "quote": "An additional intragroup analysis evaluating the variations in hemoglobin (increase from baseline to\nthe average of the visits between weeks 8 and 12) adjusted for the baseline value"},
+    {"file": "other_docs/Prot_000.txt", "page": 38, "quote": "inferential statistics will be performed through intergroup analysis (ANCOVA covariance analysis)comparing each treatment group"}
+  ],
+  "confidence": "low",
+  "rationale": "The SAP's primary between-arm analysis is 'ANCOVA ... or the statistical t Student test' with no covariates named. The phrase 'adjusted for the baseline value' is attached to a separate intragroup analysis. The protocol (S2) also names ANCOVA without saying what the covariate is, the registry lists no references, and a web search (S3) found no results publication, so the code is UNCLEAR, leaning ADJ because ANCOVA is named and baseline adjustment is mentioned close by."
+}

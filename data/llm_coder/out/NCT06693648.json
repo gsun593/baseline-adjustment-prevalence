@@ -1,0 +1,18 @@
+{
+  "nct": "NCT06693648",
+  "endpoint_coded": "Change From Baseline in the WOMAC Pain Sub-score in the Target Knee at Week 2",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 77, "file": "sap.txt", "quote": "be ANCOVA of change from baseline at the corresponding visit with baseline as covariate and"},
+    {"page": 78, "file": "sap.txt", "quote": "For each imputed dataset, the endpoint (assessment at Week 2) will be analyzed using an"},
+    {"page": 78, "file": "sap.txt", "quote": "ANCOVA model of change from baseline that contains baseline value as covariate, and"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary estimand analysis (Section 8.5.2.1) of change from baseline in WOMAC pain at Week 2 is an ANCOVA with baseline value as a covariate and treatment group and pooled center as factors, run on each multiply imputed dataset. Baseline of the outcome enters as a continuous covariate unconditionally. Decided from the SAP alone (S1)."
+}

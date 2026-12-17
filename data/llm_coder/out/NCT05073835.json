@@ -1,0 +1,30 @@
+{
+ "nct": "NCT05073835",
+ "endpoint_coded": "Percentage Weight Change from baseline to week 68",
+ "code": "ADJ",
+ "baseline_entry": "continuous_covariate",
+ "conditional": false,
+ "lean": "none",
+ "source": "SAP",
+ "publication": "",
+ "exclude_reason": "",
+ "evidence": [
+  {
+   "page": 8,
+   "quote": "The mean difference in %WL at 68 weeks (primary outcome) between the\ngroups will be analysed using linear regression, adjusting for stratification\nvariables and any baseline variables which are not balanced between the\ngroups.",
+   "file": "sap.txt"
+  },
+  {
+   "page": 9,
+   "quote": "Specifically, the following linear regression model will be fitted:\n%𝑊𝐿𝑖=𝛽0+𝛽1𝑇𝑅𝑇𝑖+𝛽2𝐵𝑎𝑠𝑒𝑙𝑖𝑛𝑒_𝑤𝑒𝑖𝑔ℎ𝑡𝑖+ 𝛽3𝑇𝑦𝑝𝑒𝑖+𝛽4𝑇2𝐷𝑖+𝜖𝑖",
+   "file": "sap.txt"
+  },
+  {
+   "page": 9,
+   "quote": "• 𝐵𝑎𝑠𝑒𝑙𝑖𝑛𝑒_𝑤𝑒𝑖𝑔ℎ𝑡𝑖 is the weight at baseline for the ith patient",
+   "file": "sap.txt"
+  }
+ ],
+ "confidence": "high",
+ "rationale": "The SAP's primary analysis is a linear regression of %WL at 68 weeks on treatment, baseline weight, surgery type and T2D status. Baseline weight (the baseline value of the outcome measure, body weight) is an explicit continuous covariate in the specified model, so the code is ADJ under S1; the additional conditional adjustment for imbalanced variables does not affect this since baseline weight is unconditionally included."
+}

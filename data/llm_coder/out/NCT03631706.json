@@ -1,0 +1,16 @@
+{
+  "nct": "NCT03631706",
+  "endpoint_coded": "Progression-Free Survival (PFS) according to RECIST 1.1 assessed by IRC",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "Registered primary is a time-to-event endpoint (PFS), not a continuous change-from-baseline comparison; 'baseline' appears only in the RECIST progression definition.",
+  "evidence": [
+    {"page": 57, "file": "sap.txt", "quote": "Progression Free Survival (PFS) time is defined as the time from randomization to the date of\nthe first documentation of objective PD as assessed by IRC or death due to any cause, whichever\noccurs first."}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary picked up is PFS, a time-to-event outcome defined from randomization to progression or death. It was flagged only because the RECIST progression definition references the baseline/nadir SLD, so it is not a between-arm change-from-baseline comparison. Coded EXCLUDE per §4."
+}

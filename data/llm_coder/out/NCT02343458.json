@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02343458",
+  "endpoint_coded": "Change From Baseline in Morning Pre-dose Trough FEV1 at Week 24 of Treatment (US/China Approach)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 39, "quote": "The change from baseline in morning pre-dose trough FEV1 will be analyzed using a repeated\nmeasures (RM) linear model."},
+    {"file": "sap.txt", "page": 39, "quote": "The linear RM model will include baseline FEV1 and reversibility to Ventolin (albuterol sulfate)\nHFA as continuous covariates and visit, treatment, and the treatment by visit interaction as\ncategorical covariates."}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 6.4.1.1 (Primary Efficacy Analyses) specifies a repeated measures linear model for change from baseline in morning pre-dose trough FEV1, with the Week 24 contrast as the US/China primary. Baseline FEV1 is explicitly a continuous covariate, so the code is ADJ under rule S1."
+}

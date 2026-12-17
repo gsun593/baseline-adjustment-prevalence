@@ -1,0 +1,18 @@
+{
+  "nct": "NCT01959347",
+  "endpoint_coded": "Change From Baseline UDI Total Score (3, 6, and 12 months; primary comparison at 1 year)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 37, "file": "sap.txt", "quote": "a general linear mixed model will be constructed to model change from baseline in UDI scores using scores recorded at time points up to 1 year following MUS."},
+    {"page": 37, "file": "sap.txt", "quote": "The model will include fixed effects for treatment group, time, request for additional treatment, and interactions between those variables. It will also be adjusted for the design effects of stratification by center and by baseline urge IE group."},
+    {"page": 17, "file": "sap.txt", "quote": "If these analyses suggest that substantial differences exist among arms, the use as covariates of these parameters on which the arms differ will be explored in secondary exploratory analyses of the efficacy data."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP v2.2 section 9.3) is a general linear mixed model of change from baseline in UDI total score with fixed effects for treatment, time, request for additional treatment and their interactions, plus the stratification factors center and baseline urge incontinence episode group. The baseline urge IE group is a categorization of bladder-diary UUI episodes, not of the UDI outcome, and baseline UDI is never listed as a covariate; any imbalance-driven covariates are relegated to exploratory analyses. Decided from the SAP alone (S1)."
+}

@@ -1,0 +1,16 @@
+{
+  "nct": "NCT04916470",
+  "endpoint_coded": "Change in KCCQ Clinical Summary Score from baseline (week 0) to end of treatment (week 52)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "The change from baseline to week 52 will be analysed using an analysis of covariance (ANCOVA)\nwith randomised treatment and stratification (BMI <35.0 kg/m2, BMI ≥35.0 kg/m2) as factors, and\nbaseline KCCQ-CSS as covariate for each of the 1000 complete data sets."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of the first registered change endpoint (KCCQ-CSS, primary estimand, section 5.3.2.1) is an ANCOVA on multiply imputed data with treatment and BMI stratum as factors and baseline KCCQ-CSS as a covariate. Baseline of the outcome enters as a continuous covariate, so the code is ADJ from the SAP alone (S1); the MI wrapper does not affect the classification."
+}

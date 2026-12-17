@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02984644",
+  "endpoint_coded": "Study 1: Change from baseline to the last hour of the study (240-300 minutes) in plasma glucose concentration (first listed change endpoint)",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_UNADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 3, "file": "sap.txt", "quote": "The difference in EGP during the last hour of the study (240-300 minute) between subjects receiving dapagliflzin and subjects receiving placebo represents the increase in EGP caused by dapagliflozin (glucosuria-stimulated increase in EGP)."},
+    {"page": 3, "file": "sap.txt", "quote": "The glucosuria-stimulated increase in EGP will be compared among the three studies with ANOVA. Post hoc testing will be performed with a Bonferroni correction for multiple comparisons."}
+  ],
+  "confidence": "low",
+  "rationale": "The SAP's only analysis section describes a simple dapagliflozin-minus-placebo difference in EGP and an ANOVA across the three studies, with no model terms and no analysis at all for the coded plasma-glucose change endpoint; no baseline covariate is mentioned, hence leans_UNADJ. No other posted documents or registry-linked references exist, and the only publication found by web search (PMC7085246) lists a different registration (NCT02592421) and a different completer count, so it was not accepted under S3."
+}

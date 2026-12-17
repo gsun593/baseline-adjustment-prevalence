@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03772041",
+  "endpoint_coded": "Change From Baseline in Body Weight at time of final IMP administration (Day 6)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "file": "sap.txt", "quote": "Main analysis is an analysis of the primary endpoint using an ANCOVA model with\ntreatment as a fixed effect factor and baseline body weight as a covariate."},
+    {"page": 15, "file": "sap.txt", "quote": "model CHG= TRTP BASE;"}
+  ],
+  "confidence": "high",
+  "rationale": "The SAP's main analysis of the primary endpoint (change in body weight at final IMP administration) is an ANCOVA with treatment as a fixed factor and baseline body weight as a covariate. The SAS code confirms BASE is a continuous covariate in the MODEL statement (not in CLASS). Decided from the SAP alone (S1)."
+}

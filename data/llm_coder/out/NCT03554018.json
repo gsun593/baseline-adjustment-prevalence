@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03554018",
+  "endpoint_coded": "Change in Functional Impairment as Measured by the Roland Morris Disability Questionnaire (baseline to one week after ED discharge)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 5, "file": "sap.txt", "quote": "The primary outcome will be a comparison of the change in RMDQ between baseline and"},
+    {"page": 5, "file": "sap.txt", "quote": "The mean difference between groups will be reported with 95%CI"}
+  ],
+  "confidence": "medium",
+  "rationale": "The primary analysis is a between-group comparison of mean change in RMDQ (baseline minus one week), reported as a raw mean difference with 95% CI. No model, covariates, or baseline adjustment is mentioned anywhere in the analysis section, so the comparison is an unadjusted difference in mean change scores. Decided from the SAP alone (S1); no other posted documents or registry-linked references were available."
+}

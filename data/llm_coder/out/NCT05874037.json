@@ -1,0 +1,17 @@
+{
+  "nct": "NCT05874037",
+  "endpoint_coded": "Change in Total Symptom Scores (average of trouble concentrating, anxiety, depression, fatigue; baseline lead-in vs endpoint weeks)",
+  "code": "UNADJ",
+  "baseline_entry": "time_level_only",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 12, "file": "sap.txt", "quote": "Appropriate contrasts in the mixed effect model will then compute the average across the weeks in the placebo group during the lead-in period and for the endpoint period weeks in order to estimate the average change. Similarly, the average in the treatment group will be estimated."},
+    {"page": 13, "file": "sap.txt", "quote": "In the models, we will also include covariates sex and participation type (in-person vs remote) since these variables were stratified in the randomization protocol."}
+  ],
+  "confidence": "high",
+  "rationale": "The final (May 2026) SAP specifies a mixed model for repeated measures with categorical weeks including the lead-in (baseline) weeks, and the primary test is a contrast of change from the lead-in average to the endpoint average between arms, so each arm has its own baseline mean. The only covariates are sex and participation type (randomization strata), not the outcome's baseline. This matches the UNADJ worked example and is decided from the SAP alone (S1)."
+}

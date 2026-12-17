@@ -1,0 +1,18 @@
+{
+  "nct": "NCT06854601",
+  "endpoint_coded": "Mean change in the total score on the SNAP-IV inattention and hyperactivity/impulsivity subscales after 6 weeks of therapy vs. baseline",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 23, "file": "sap.txt", "quote": "Testing of the null statistical hypothesis can be done using one-factor analysis of variance with Dunnett's posterior criterion and evaluation of contrasts or similar applicable statistical analysis method."},
+    {"page": 23, "file": "sap.txt", "quote": "μT - mean change in SNAP-IV score in the experimental group (group 1 Mexidol®, 125 mg OD, or group 2 (Mexidol®, 125 mg BID);"},
+    {"page": 32, "file": "sap.txt", "quote": "T-test for independent samples or Mann-Whitney test depending on the type of distribution of the indicator"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis compares mean change in SNAP-IV total score between arms via one-factor ANOVA with Dunnett contrasts (and t-test/Mann-Whitney in the primary endpoint table template), with no baseline covariate. The only covariate-adjusted model (GLM with Site) is a sensitivity analysis and does not include baseline. Coded UNADJ from the SAP alone (S1)."
+}

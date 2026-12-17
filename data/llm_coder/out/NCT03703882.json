@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03703882",
+  "endpoint_coded": "Change From Baseline in North Star Ambulatory Assessment (NSAA) Total Score at Week 52",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 30, "file": "sap.txt", "quote": "The primary efficacy endpoint analysis will be an MMRM ANCOVA. The MMRM model will"},
+    {"page": 30, "file": "sap.txt", "quote": "Baseline NSAA score (as a continuous variable)"},
+    {"page": 30, "file": "sap.txt", "quote": "The primary efficacy analysis will test the difference between the edasalonexent versus placebo"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis (SAP Section 4.10.1) is an MMRM ANCOVA with CFB in NSAA Total Score as the dependent variable. Baseline NSAA score is listed as a continuous covariate, along with a Baseline NSAA score x Visit interaction. Decided from the SAP alone (rule S1)."
+}

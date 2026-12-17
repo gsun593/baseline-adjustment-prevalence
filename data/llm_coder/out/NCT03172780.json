@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03172780",
+  "endpoint_coded": "Mean Change in the Total WOMAC Pain Subscale Score (baseline to Week 4), equivalence of Test vs Reference",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 23, "file": "sap.txt", "quote": "To this end, first an ANCOVA model will be fit with change from baseline to Week 4 in the\nWOMAC Pain Subscale score as outcome, baseline WOMAC Pain Subscale score as covariate\nand treatment, center and treatment-by-center interaction as factors"},
+    {"page": 14, "file": "sap.txt", "quote": "Analysis of Covariance (ANCOVA) of the Test and Reference results, using a statistical model\ncontaining fixed effects for treatment and center and baseline WOMAC Pain Subscale score as\ncovariate."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary equivalence analysis (and the co-primary superiority analysis) of change from baseline to Week 4 in WOMAC pain is an ANCOVA with baseline WOMAC Pain Subscale score as a continuous covariate. The SAP is explicit, so rule S1 decides ADJ."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT04655586",
+  "endpoint_coded": "Proportional (percent) change in D-dimer level from baseline to Day 8, or Day of Discharge if prior to Day 8 (Phase 2b)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 19, "file": "sap.txt", "quote": "A Wilcoxon rank sum test will be used to compare proportional change from baseline to Day 8, or Day of Discharge if prior to Day 8, between treatment groups. The between treatment group rank sum test is considered the primary analysis of the primary endpoint."},
+    {"page": 16, "file": "sap.txt", "quote": "Where indicated analyses will include a covariate for study stratification ‘D-dimer level at screening’"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 7.1.1 specifies an unstratified Wilcoxon rank sum test on percent change in D-dimer as the primary analysis of the primary endpoint. Baseline D-dimer does not enter that test; the generic 'where indicated' screening D-dimer stratum covariate (section 5.4) is not applied to the primary rank sum test and would be conditional anyway (S4). Coded from the SAP alone (S1)."
+}

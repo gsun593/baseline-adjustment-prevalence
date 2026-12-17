@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02413398",
+  "endpoint_coded": "Adjusted Mean Change From Baseline in Hemoglobin A1c (HbA1c) at Week 24",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 48, "file": "sap.txt", "quote": "The primary analysis for the change in HbA1c from baseline at Week 24 will be based on\nlongitudinal repeated measures analysis as described in Section 4.1.6.1."},
+    {"page": 37, "file": "sap.txt", "quote": "The preferred model for this analysis will include the fixed categorical effects of treatment,\nweek, randomization stratification factor (i.e. anti-diabetic treatment strata), and treatment-byweek interaction, as well as the continuous fixed covariates of baseline measurement and\nbaseline measurement-by-week interaction."}
+  ],
+  "confidence": "high",
+  "rationale": "The primary analysis of change in HbA1c to Week 24 is an MMRM (SAP Section 4.1.6.1). The model includes baseline HbA1c and baseline-by-week as continuous fixed covariates, and even the backup models keep baseline as a covariate. Decided from the SAP alone (S1)."
+}

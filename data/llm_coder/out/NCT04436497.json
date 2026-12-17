@@ -1,0 +1,30 @@
+{
+  "nct": "NCT04436497",
+  "endpoint_coded": "Disease Progression as Assessed by the ALSFRS-R Total Score (change from baseline through 24 weeks, Bayesian repeated measures model accounting for mortality)",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "publication_web_search",
+  "publication": "https://cdn.clinicaltrials.gov/large-docs/83/NCT04297683/Prot_000.pdf (HEALEY Master Protocol v6.0, Sec 11.2.2); results paper PMC11833520 (Paganoni et al., JAMA Netw Open 2025)",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "file": "sap.txt",
+      "page": 24,
+      "quote": "The primary analysis for RGA is a Bayesian shared-parameter, repeated-measures model of\nALSFRS-R that accounts for loss of follow-up due to mortality. Details of the model, including\ndocumentation of operating characteristics under a range of scenarios, are provided in the \"ALS\nMaster Protocol Recommended Statistical Analysis, Design and Simulation Report\""
+    },
+    {
+      "file": "publication",
+      "page": "Master Protocol Section 11.2.2 Primary Efficacy Analysis",
+      "quote": "The ALSFRS-R repeated measures model is based on a linear rate of progression in ALSFRS-R\nfor placebo participants and a proportional slowing in the rate of progression for active treatment\nparticipants at each time point."
+    },
+    {
+      "file": "publication",
+      "page": "Master Protocol Section 11.2.2 Primary Efficacy Analysis",
+      "quote": "The model incorporates participant-level random effects in the baseline value of the ALSFRS-R\n(intercept) and in the rate of progression (slope); covariate effects to account for covariate-\nexplainable differences in rates of progression based on participant-specific baseline covariates;"
+    }
+  ],
+  "confidence": "medium",
+  "rationale": "The R-SAP names the primary analysis (Bayesian shared-parameter repeated-measures model of ALSFRS-R and mortality) but defers all model terms to Appendix 1 of the Master Protocol; the regimen protocol and the results paper (PMC11833520, matched by drug, HEALEY Regimen A, 162 randomized, 3:1) say only that it 'adjusts for baseline covariates'. The HEALEY Master Protocol (parent record NCT04297683, found by web search) specifies that treatment acts only as a proportional slowing of the ALSFRS-R rate of progression (DRR), with participant-level random intercepts for baseline ALSFRS-R and no treatment effect on the baseline level, i.e. arms share a common baseline mean (constrained/shared-baseline structure, consistent with the R-SAP version history referring to a 'shared-baseline assumption'). Coded ADJ/shared_baseline under S3; medium confidence because the full Appendix I equations were not accessible."
+}

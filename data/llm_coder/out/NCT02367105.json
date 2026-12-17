@@ -1,0 +1,17 @@
+{
+  "nct": "NCT02367105",
+  "endpoint_coded": "Change in the Physical Performance Test (modified PPT) score from baseline to 6 months",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "publication_web_search",
+  "publication": "PMID 33351921; doi:10.1210/clinem/dgaa917; https://academic.oup.com/jcem/article/106/3/e1096/6041721",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 9, "file": "sap.txt", "quote": "constitute the primary factors to be evaluated and potential covariates may include baseline values"},
+    {"page": "Methods, Statistical analysis", "file": "publication", "quote": "mixed model repeated-measures analyses of covariance, adjusting for baseline values,"}
+  ],
+  "confidence": "medium",
+  "rationale": "The SAP (protocol G2) specifies a mixed-model repeated-measures ANCOVA with group-time interaction, but says only that covariates 'may include baseline values', so S1-S2 do not settle it (no other posted documents; the registry description is silent). The registry-linked paper is a cognition secondary analysis, so the primary results paper (Barnouin 2021 JCEM, matched by design, arms, n=83 and the PPT primary) was found by web search; it describes the primary MMRM ANCOVA as adjusting for baseline values (S3). The fetch tool returned only a verbatim fragment of that sentence plus a summary, hence medium confidence."
+}

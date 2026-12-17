@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03263494",
+  "endpoint_coded": "Change in HbA1c From Baseline to 26 Weeks Adjusted for Baseline",
+  "code": "ADJ",
+  "baseline_entry": "shared_baseline",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 61, "quote": "Primary analysis will be done using direct likelihood. A longitudinal linear regression model\nwill be fit with the central laboratory HbA1c value at baseline, 13 weeks and 26 weeks as the\ndependent variable."},
+    {"file": "sap.txt", "page": 61, "quote": "This model adjusts for\nbaseline HbA1c by forcing the treatment groups to have the same mean value at baseline."}
+  ],
+  "confidence": "high",
+  "rationale": "The latest SAP (Phase 1 SAP V1.1, section 7.2) specifies the primary analysis as a longitudinal linear regression with HbA1c at baseline, 13 and 26 weeks as the dependent variable, treatment-by-time interaction, and site as a random effect. It explicitly constrains the treatment groups to a common baseline mean (cLDA), which counts as baseline adjustment. Decided from the SAP alone (S1)."
+}

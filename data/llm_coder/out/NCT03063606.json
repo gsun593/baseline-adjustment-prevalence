@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03063606",
+  "endpoint_coded": "Change in Body Mass Index at 4 Months Post-Treatment From Baseline (reported as percent of baseline weight)",
+  "code": "UNADJ",
+  "baseline_entry": "none",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 29, "quote": "In models for each outcome, we will include fixed effects of time, BWL, NB and all possible interactions, and random participant-level effects.", "file": "sap.txt"},
+    {"page": 29, "quote": "In the mixed models, the dependent variables will be (a) reduction in binge eating frequency, and (b) Percent weight loss.", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The Stage 1 primary analysis of percent weight loss is a mixed-effects model with fixed effects of time, BWL, NB and all interactions plus random participant effects. The full term list includes treatment main effects and no baseline weight/BMI covariate, matching the UNADJ longitudinal pattern; decided from the SAP alone (S1). Confidence is medium because the model description is brief and the dependent variable is a percent change rather than raw BMI."
+}

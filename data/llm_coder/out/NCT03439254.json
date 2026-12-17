@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03439254",
+  "endpoint_coded": "OLE Phase: Change From Baseline to Month 12 in Liver Stiffness Measurement (LSM)",
+  "code": "DESCRIPTIVE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 39, "quote": "A subset of efficacy assessments conducted in the DB phase will be repeated in the OLE Phase.\nDescriptive summaries will be provided by treatment group and scheduled visit.", "file": "sap.txt"},
+    {"page": 14, "quote": "To evaluate and summarize the longer-term safety and tolerability of OCA treatment", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The registered primary change endpoint is the OLE-phase LSM change to Month 12, in which all subjects receive open-label OCA; the SAP's OLE efficacy section (Section 8) plans only descriptive summaries by treatment group and scheduled visit, with no between-arm test or estimate. The baseline-adjusted MMRM on page 30 applies to the DB-phase Month 18 liver stiffness endpoint, not the OLE endpoint coded here. Coded DESCRIPTIVE from the SAP alone (S1); EXCLUDE (non-randomized open-label period) is a plausible alternative."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT01697566",
+  "endpoint_coded": "To Evaluate the Participant Body Weight in Pounds (Lbs) [Visit 2 (1 week), 4 months, and 1 year]",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is a body-weight level at several visits, not a between-arm change-from-baseline comparison; it was picked up only because the description mentions 'changes in the biomarkers'. The SAP/protocol's actual primary endpoint is endometrial Ki-67.",
+  "evidence": [
+    {"page": 3, "quote": "1.2.1 The primary endpoint biomarker that will be investigated is proliferation Ki67.", "file": "sap.txt"},
+    {"page": 28, "quote": "We will analyze differences in Ki-67 and other outcomes using 2x2 ANOVA models.", "file": "sap.txt"}
+  ],
+  "confidence": "medium",
+  "rationale": "The registered primary outcome is participant body weight measured at visits (a level), and its description's 'changes' refers to endometrial biomarkers, so it is not a genuine change-from-baseline between-arm endpoint (EXCLUDE). The SAP's primary endpoint is Ki-67, and weight (a biobehavioral outcome) would be analyzed with 2x2 ANOVA models with no baseline covariate; if the endpoint were treated as in scope, the code would be UNADJ."
+}

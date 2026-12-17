@@ -1,0 +1,18 @@
+{
+  "nct": "NCT03764735",
+  "endpoint_coded": "Central Corneal Staining Change From Baseline (corneal fluorescein staining, central region) to Day 57",
+  "code": "UNCLEAR",
+  "baseline_entry": "unstated",
+  "conditional": false,
+  "lean": "leans_ADJ",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 15, "quote": "10.4.5 Primary Efficacy Analyses", "file": "sap.txt"},
+    {"page": 17, "quote": "ANCOVA", "file": "sap.txt"},
+    {"page": 41, "quote": "The primary and secondary efficacy analyses will be performed", "file": "sap.txt"}
+  ],
+  "confidence": "low",
+  "rationale": "The statistical-methods pages (PAGE 42-46, incl. 10.4.5 Primary Efficacy Analyses) are empty in sap.txt because they are image-only; there are no other posted documents, no registry-linked references, and web search found no VISTA-1 results paper, so S1-S3 do not resolve the code. OCR of the posted PDF (saved to out/NCT03764735_ocr.txt, not machine-checkable against sap.txt) shows 'The primary efficacy endpoints will be analyzed using an analysis of covariance (ANCOVA) model' with the covariate list not visible (apparently redacted), which is a named model with unspecified terms. Hence UNCLEAR leaning ADJ; if image-page content is out of scope, NO_METHODS would apply instead."
+}

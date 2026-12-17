@@ -1,0 +1,18 @@
+{
+  "nct": "NCT06588504",
+  "endpoint_coded": "Time to Plasma Glucose (PG) Recovery in Adults: First Increase in PG of >=20 mg/dL (1.1 mmol/L) From Baseline",
+  "code": "EXCLUDE",
+  "baseline_entry": "not_applicable",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "The registered primary is a time-to-event outcome (time to PG recovery) where the event is defined relative to baseline, not a continuous change-from-baseline comparison between arms.",
+  "evidence": [
+    {"page": 14, "file": "sap.txt", "quote": "The primary endpoint that will be used to address the primary objective is time to PG recovery."},
+    {"page": 14, "file": "sap.txt", "quote": "recovery is defined as the first increase in PG of ≥20 mg/dL (1.1 mmol/L) from baseline."},
+    {"page": 14, "file": "sap.txt", "quote": "using a linear mixed effects model with treatment and period as fixed effects and participant as a"}
+  ],
+  "confidence": "high",
+  "rationale": "The only registered primary is time to PG recovery, a time-to-event outcome whose event (PG increase of >=20 mg/dL) is defined relative to baseline, so it is not a change-from-baseline endpoint and is excluded under §4 EXCLUDE. For reference, the SAP's primary crossover mixed model includes only treatment, period and participant (no baseline covariate)."
+}

@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03802344",
+  "endpoint_coded": "Percentage change in mPASI score from baseline to Week 8",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"page": 21, "quote": "The primary endpoint, percentage change in mPASI on the body (trunk and/or limbs) from baseline to\nWeek 8, will be analysed for superiority and non-inferiority by means of ANCOVA as described in Section\n5.4.2.", "file": "sap.txt"},
+    {"page": 20, "quote": "Comparisons will be done using an ANCOVA model including treatment, analysis site and baseline PGA\nas factors, and the baseline value of the respective endpoint as covariate.", "file": "sap.txt"}
+  ],
+  "confidence": "high",
+  "rationale": "SAP Section 5.5.1 specifies the primary analysis of % change in mPASI at Week 8 as the ANCOVA of Section 5.4.2. That model includes the baseline value of the respective endpoint (baseline mPASI) as a continuous covariate alongside treatment, site and baseline PGA. Decided from the SAP alone (S1)."
+}

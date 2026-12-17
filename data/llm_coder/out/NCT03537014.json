@@ -1,0 +1,17 @@
+{
+  "nct": "NCT03537014",
+  "endpoint_coded": "Change From Baseline to Primary Endpoint in Clinician Administered PTSD Scale for DSM-V (CAPS-5) Total Severity Score (Baseline to 18 weeks)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {"file": "sap.txt", "page": 18, "quote": "model are the continuous baseline CAPS-5 Total Severity Score and the binary variable"},
+    {"file": "sap.txt", "page": 19, "quote": "model CAPS = X T X*T Baseline_CAPS DS Site / s DDFM=SATTERTH ;"}
+  ],
+  "confidence": "high",
+  "rationale": "The primary efficacy analysis (SAP 8.7.1) is an MMRM on change from baseline in CAPS-5 Total Severity with treatment, visit, treatment x visit, baseline CAPS-5, dissociative subtype and site. Baseline_CAPS is in the MODEL statement but not in CLASS, so it is a continuous covariate. Decided from the SAP alone (S1)."
+}

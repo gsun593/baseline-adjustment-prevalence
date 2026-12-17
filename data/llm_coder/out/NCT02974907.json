@@ -1,0 +1,25 @@
+{
+  "nct": "NCT02974907",
+  "endpoint_coded": "Change from baseline in ocular discomfort change from pre-CAE to post-CAE at Day 29 (Visit 5), Ora Calibra Ocular Discomfort Scale",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 22,
+      "file": "sap.txt",
+      "quote": "Analysis of Covariance (ANCOVA) models will be used to compare the change from baseline to Day 29"
+    },
+    {
+      "page": 22,
+      "file": "sap.txt",
+      "quote": "The ANCOVA models will include terms for baseline change from pre­ to post­CAESM ocular discomfort and study site."
+    }
+  ],
+  "confidence": "high",
+  "rationale": "SAP section 14.1 specifies an ANCOVA (LOCF, ITT) as the primary analysis of the change from baseline in the pre- to post-CAE ocular discomfort change at Day 29. The model includes the baseline pre- to post-CAE ocular discomfort change as a covariate (BASE in MODEL, not in CLASS) plus study site. The outcome is itself a difference with its baseline value as covariate, so ADJ under S1."
+}

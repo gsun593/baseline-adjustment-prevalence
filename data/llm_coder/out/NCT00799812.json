@@ -1,0 +1,25 @@
+{
+  "nct": "NCT00799812",
+  "endpoint_coded": "log10 Reductions From Baseline for Each Test Parameter in CFU/cm2 on Inguinal and Abdominal Sites (10 minutes and 6 hours after application)",
+  "code": "ADJ",
+  "baseline_entry": "continuous_covariate",
+  "conditional": false,
+  "lean": "none",
+  "source": "SAP",
+  "publication": "",
+  "exclude_reason": "",
+  "evidence": [
+    {
+      "page": 1,
+      "file": "sap.txt",
+      "quote": "Differences between the test products will be evaluated at the 10-minute and\n6-hour post treatment evaluations using analysis of covariance techniques with\nthe average combined screening baseline and treatment day baseline logio CFU\nas the covariate."
+    },
+    {
+      "page": 1,
+      "file": "sap.txt",
+      "quote": "Log reductions\nwill be calculated by subtracting the post treatment log counts from the treatment day\nbaseline counts obtained."
+    }
+  ],
+  "confidence": "high",
+  "rationale": "The protocol's statistical section (15.4.1.4 Between-Treatment Analysis) specifies that differences between test products at 10 minutes and 6 hours are evaluated by ANCOVA with the baseline log10 CFU (combined screening/treatment-day average, and alternatively treatment-day baseline) as the covariate. Baseline of the outcome is a continuous covariate in the between-arm comparison, so ADJ under S1; the paired t-tests are within-treatment analyses and not the between-arm comparison."
+}
