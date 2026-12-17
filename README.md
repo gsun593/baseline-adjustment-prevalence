@@ -26,6 +26,7 @@ data/                  inputs and intermediate files shared by the three parts
 | 6 | `06_apply_corrections.py` | applies `data/codes/code_overrides.csv` (code corrections) and `data/codes/evidence_additions.csv` (coder-approved evidence); writes `data/codes.csv` |
 | 7 | `07_vr_arms.py` | `data/vr_arms.csv`, per-arm baseline / follow-up / change SDs |
 | 8 | `08_condition_areas.py` | `data/condition_areas.csv`, top-level MeSH disease areas of each trial (from the live API) |
+| 9 | `09_locate_quotes.py` | `data/codes/quote_locations.csv`: the document and page of each evidence quote, found in the posted documents (for Additional file 3) |
 | – | `tools/ocr_pages.py` | not part of the pipeline: OCR of selected SAP pages, used once to read garbled passages whose quotes the coder then approved |
 
 ## Part 2: LLM second coder (`2_llm_coder/`)

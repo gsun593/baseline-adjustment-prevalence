@@ -19,6 +19,7 @@ trials <- read_csv("../data/trials.csv", show_col_types = FALSE)
 codes <- read_csv("../data/codes.csv", show_col_types = FALSE)
 llm <- read_csv("../data/llm_codes.csv", show_col_types = FALSE)
 exclusions <- read_csv("../data/codes/exclusion_reasons.csv", show_col_types = FALSE)
+locations <- read_csv("../data/codes/quote_locations.csv", show_col_types = FALSE)
 sample_A <- read_csv("../data/sample_blockA.csv", show_col_types = FALSE)
 sample_B <- read_csv("../data/sample_blockB.csv", show_col_types = FALSE)
 
@@ -56,7 +57,8 @@ write_csv(trial_table, "output/trial_table.csv")
 # ---- Additional file 3: the same table in the paper's terms ----------------------------
 # No internal sample labels; codes in words; the coders called the author and the LLM; the
 # author's code before reconciliation alongside the final code; for excluded trials, the
-# author's stated reason (data/codes/exclusion_reasons.csv).
+# author's stated reason (data/codes/exclusion_reasons.csv); evidence locations as found in the
+# posted documents (data/codes/quote_locations.csv).
 code_words <- c(ADJ = "Adjusted", UNADJ = "Unadjusted", UNCLEAR = "Unclear",
                 NO_METHODS = "No methods", DESCRIPTIVE = "Descriptive", EXCLUDE = "Excluded")
 class_words <- c(adj = "Adjusted", unadj = "Unadjusted", ambiguous = "Ambiguous", other = "Other")
@@ -67,6 +69,12 @@ stopifnot(setequal(trial_table$nct[trial_table$code == "EXCLUDE"], exclusions$nc
 additional_file_3 <- trial_table |>
   left_join(codes |> select(nct, code_before_reconciliation), by = "nct") |>
   left_join(exclusions |> select(nct, exclusion_reason), by = "nct") |>
+  # location of the quote shown, found in the posted documents (1_registry_to_coder/09); where
+  # it could not be found, the location the coder recorded, if any
+  mutate(quote_coder = if_else(evidence_source == "human coder", "author", "llm")) |>
+  left_join(locations |> filter(match != "not found") |> select(nct, quote_coder = coder, located = location),
+            by = c("nct", "quote_coder")) |>
+  mutate(evidence_location = coalesce(located, evidence_location)) |>
   transmute(nct_id = nct, sponsor_type, lead_sponsor = sponsor, phase, enrollment, conditions,
             primary_outcome,
             posted_analysis = if_else(posted_analysis_class == "", "None posted",
